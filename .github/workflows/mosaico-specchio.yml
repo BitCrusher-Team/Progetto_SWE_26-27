@@ -1,9 +1,8 @@
 # Mosaico: lo specchio OpenProject -> GitHub. GitHub LEGGE OpenProject e lo copia: una issue per
 # carta (titolo, stato di lavoro, tipo, ruolo, categoria, priorita', documento, stima, avanzamento, date, artefatti, tutti
 # i legami fra le carte e la gerarchia), una milestone per sprint (obiettivo e date), gli assegnatari, aperta o chiusa.
-# OpenProject non chiama mai GitHub. Una issue speculare porta un marcatore nascosto; le modifiche fatte qui si riscrivono al giro
+# OpenProject non chiama mai GitHub (tranne il bot eventi). Una issue speculare porta un marcatore nascosto; le modifiche fatte qui si riscrivono al giro
 # dopo, i commenti restano.
-# I login GitHub vengono da .github/mosaico/membri.yml.
 name: Mosaico, specchio
 
 on:
@@ -124,4 +123,6 @@ jobs:
           MOSAICO_PROGETTO: ${{ vars.MOSAICO_PROGETTO }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROVA: ${{ inputs.prova && '--prova' || '' }}
+          MOSAICO_BOARD: ${{ vars.MOSAICO_BOARD }}
+          MOSAICO_BOARD_TOKEN: ${{ secrets.MOSAICO_BOARD_TOKEN }}
         run: python -m mosaico specchio --membri .github/mosaico/membri.yml $PROVA
