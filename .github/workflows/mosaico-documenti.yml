@@ -23,6 +23,8 @@ on:
     paths:
       - "docs/tex/**"
       - "docs/compiled/**"
+      - "docs/sorgenti/**" # introduzione per la ristrutturazione di docs
+      - "docs/compilati/**"
       - "assets/images/LogoVerbali/**"
   workflow_dispatch:
 
@@ -49,7 +51,7 @@ jobs:
       - name: Ci sono documenti?
         id: tocca
         run: |
-          if git diff --quiet "$BASE" HEAD -- docs/tex docs/compiled assets/images/LogoVerbali; then
+          if git diff --quiet "$BASE" HEAD -- docs/tex docs/compiled docs/sorgenti docs/compilati assets/images/LogoVerbali; then
             echo "si=no" >> "$GITHUB_OUTPUT"
             echo "niente documenti in questa modifica: niente da controllare"
           else
@@ -72,7 +74,7 @@ jobs:
       - name: Mosaico
         if: steps.tocca.outputs.si == 'si'
         run: |
-          python -m pip install --quiet ./strumenti
+          python -m pip install --quiet ./strumenti "doorstop==3.2"
           rm -rf strumenti
 
       # Lo stesso TeX di Mosaico sul server: latex base, recommended, extra, l'italiano e cm-super (la codifica T1)
@@ -133,7 +135,7 @@ jobs:
 
       - name: Mosaico
         run: |
-          python -m pip install --quiet ./strumenti
+          python -m pip install --quiet ./strumenti "doorstop==3.2"
           rm -rf strumenti
 
       - name: Il TeX
@@ -148,7 +150,11 @@ jobs:
 
       - name: Il commit
         run: |
-          git add -A -- docs/compiled README.md assets/js/content.js
+          percorsi=()
+          for p in docs/compiled docs/compilati README.md assets/js/content.js; do
+            if [ -e "$p" ] || [ -n "$(git ls-files -- "$p")" ]; then percorsi+=("$p"); fi
+          done
+          git add -A -- "${percorsi[@]}"
           if git diff --cached --quiet; then
             echo "niente da pubblicare"
             exit 0
