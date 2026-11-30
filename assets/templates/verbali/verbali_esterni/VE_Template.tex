@@ -1,0 +1,275 @@
+% Titolo:
+% ==================================================================================================================
+% MODELLO DEL VERBALE ESTERNO
+% - La riga «% Titolo:» qui sopra va completata: il sito e il README prendono da lì il titolo della riunione, e senza
+%   il controllo «Mosaico, documenti» della PR è rosso.
+% - XX è il numero del verbale: nell'intestazione, nel titolo e nei codici delle decisioni. Lo scrive il bot alla
+%   pubblicazione; a mano, si sostituisce ovunque. Il titolo («Riunione Esterna \#XX») sta da solo sulla sua riga:
+%   il bot riscrive la riga dal numero in poi.
+% - Ogni decisione ha il codice V<M>D<N> (M = numero del verbale, N = numero della decisione, da 1), che è anche
+%   un'ancora del PDF compilato (Norme: bur:decisioni, cnv:ancore). Un codice non si riusa e non si rinumera; i
+%   collegamenti alle decisioni puntano al PDF compilato, non al firmato.
+% - Le parti in rosso (\dacompletare) si completano prima dell'approvazione; poi il verbale si fa firmare.
+% ==================================================================================================================
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI E CONFIGURAZIONE ---
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{longtable}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Esterno N. XX}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Dati da completare prima dell'approvazione (in rosso)
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+
+% Nomi dei revisori per le firme (se non già definiti altrove)
+\providecommand{\revinterno}{\dacompletare{Nome Cognome}}
+\providecommand{\revesterno}{\dacompletare{Nome Cognome}}
+
+% ==========================================
+% \RifDecisione{codice}: collegamento a una decisione di un verbale
+% (Norme di Progetto, bur:colonnadecisionale e cnv:ancore; ADR 0032).
+%   \RifDecisione{V3D2}   -> Verbale_esterno_03.pdf#nameddest=V3D2
+%   \RifDecisione{VI10D1} -> Verbale_interno_10.pdf#nameddest=VI10D1
+% Il codice dev'essere un codice vero: con le lettere al posto dei numeri (VXXD1) il comando non si compila.
+% ==========================================
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\begin{titlepage}
+    \centering
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Esterna \#XX} % INSERIRE NUMERO
+
+    \vspace{0.3cm}
+    {\large con \dacompletare{Azienda o ente}}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v0.1.0 \\
+        \textbf{Data della riunione:} \dacompletare{AAAA-MM-GG} \\
+        \textbf{Data ultima modifica:} \dacompletare{GG mese AAAA}
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% (dalla versione più recente; all'approvazione: 1.0.0 la prima volta, poi i+1.0.0)
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{3.5cm}|X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+0.1.0 & \dacompletare{Inserire data} & \dacompletare{Nome Cognome} & - & Prima stesura del verbale. \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+\tableofcontents
+\newpage
+
+% ==================================================================
+% 1 Informazioni generali
+% ==================================================================
+\section{Informazioni Generali}
+
+\begin{itemize}
+  \item \textbf{Luogo/Piattaforma:} \dacompletare{Presenza o piattaforma}
+  \item \textbf{Data:} \dacompletare{AAAA-MM-GG}
+  \item \textbf{Orario di inizio:} \dacompletare{HH:MM}
+  \item \textbf{Orario di fine:} \dacompletare{HH:MM}
+  \item \textbf{Responsabile:} \dacompletare{Nome Cognome}
+  \item \textbf{Scriba:} \dacompletare{Nome Cognome}
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+\dacompletare{Nome Cognome} & \dacompletare{Matricola} \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+\dacompletare{Nome Cognome} & \dacompletare{Matricola} \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{0.5cm}
+\textbf{Partecipanti per l'azienda:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|}
+\hline
+\textbf{Nome e Cognome} \\ \hline
+\dacompletare{Nome Cognome} \\ \hline
+\end{tabularx}
+\end{center}
+
+% ==================================================================
+% 2 Ordine del giorno
+% ==================================================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+
+I punti da coprire durante la riunione sono:
+\begin{enumerate}
+  \item \dacompletare{Argomento}
+\end{enumerate}
+
+% ==================================================================
+% 3 Resoconto
+% (una sottosezione per punto dell'ordine del giorno)
+% ==================================================================
+\vspace{0.5cm}
+\section{Resoconto della Riunione}
+
+\dacompletare{Lo scopo dell'incontro e come si è svolto.}
+
+\subsection{Punto 1: \dacompletare{Argomento}}
+\dacompletare{Che cosa ha detto l'azienda, che cosa ha chiesto o confermato il gruppo, che cosa resta da verificare.}
+
+% ==================================================================
+% 4 Conclusioni
+% ==================================================================
+\section{Conclusioni}
+
+\dacompletare{Che cosa ha permesso di definire la riunione, e che cosa resta da approfondire.}
+\newline
+La riunione si è conclusa alle ore \dacompletare{HH:MM}.
+
+% Una riga per decisione; il codice V<M>D<N> è l'ancora: \hypertarget{V3D1}{V3D1}
+\subsection*{Tabella di tracciamento}
+\renewcommand{\arraystretch}{1.4}
+
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{3.6cm}|
+>{\raggedright\arraybackslash}p{3.5cm}|
+>{\raggedright\arraybackslash}p{2.6cm}|
+>{\raggedright\arraybackslash}p{2.6cm}|
+}
+\hline
+\textbf{Codice} &
+\textbf{Decisione} &
+\textbf{Azione associata} &
+\textbf{Assegnatario in OpenProject} &
+\textbf{Scadenza} \\ \hline
+\endfirsthead
+
+\hline
+\textbf{Codice} &
+\textbf{Decisione} &
+\textbf{Azione associata} &
+\textbf{Assegnatario in OpenProject} &
+\textbf{Scadenza} \\ \hline
+\endhead
+
+\hypertarget{VXXD1}{\dacompletare{VXXD1}}
+& \dacompletare{La decisione presa}
+& \dacompletare{Che cosa si fa}
+& \dacompletare{Ruolo}
+& \dacompletare{AAAA-MM-GG} \\ \hline
+
+\end{longtable}
+
+% ==================================================================
+% 5 Firme
+% ==================================================================
+\section{Firme dei Rappresentanti della Riunione}
+
+\vspace{2.5cm}
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
+  \textbf{Revisore interno}\\
+  \revinterno
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
+  \textbf{Revisore esterno}\\
+  \revesterno
+\end{minipage}
+
+\end{document}

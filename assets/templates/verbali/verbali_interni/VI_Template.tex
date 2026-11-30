@@ -1,0 +1,266 @@
+% Titolo:
+% ==================================================================================================================
+% MODELLO DEL VERBALE INTERNO
+% - La riga «% Titolo:» qui sopra va completata: il sito e il README prendono da lì il titolo della riunione, e senza
+%   il controllo «Mosaico, documenti» della PR è rosso.
+% - XX è il numero del verbale: nell'intestazione, nel titolo e nei codici delle decisioni. Lo scrive il bot alla
+%   pubblicazione; a mano, si sostituisce ovunque.
+% - Ogni decisione ha il codice VI<M>D<N> (M = numero del verbale, N = numero della decisione, da 1), che è anche
+%   un'ancora del PDF compilato (Norme: bur:decisioni, cnv:ancore). Un codice non si riusa e non si rinumera.
+% - Ogni azione riporta nella colonna «Corroborazione decisionale» il campo omonimo della sua carta: \RifDecisione{...}
+%   per una decisione di un verbale, oppure l'etichetta di una norma (\cod{bur:verbale}) o l'identificativo di un
+%   requisito (Norme: org:corrdecisionale, bur:colonnadecisionale).
+% - Le parti in rosso (\dacompletare) si completano prima dell'approvazione.
+% ==================================================================================================================
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% --- CONFIGURAZIONE HEADER E FOOTER ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Interno N. XX} % INSERIRE NUMERO
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Configurazione link indice
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Dati da completare prima dell'approvazione (in rosso)
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+% Codice o percorso in monospazio, che va a capo dopo - / _ : (come nelle Norme)
+\ExplSyntaxOn
+\tl_new:N \l__vi_cod_tl
+\NewDocumentCommand{\cod}{m}
+  {
+    \tl_set:Nn \l__vi_cod_tl {#1}
+    \tl_replace_all:Nnn \l__vi_cod_tl { - } { -\allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { / } { /\allowbreak }
+    \tl_replace_all:NVn \l__vi_cod_tl \c_colon_str { \c_colon_str \allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { \_ } { \_\allowbreak }
+    \texttt { \tl_use:N \l__vi_cod_tl }
+  }
+\ExplSyntaxOff
+
+% ==========================================
+% \RifDecisione{codice}: collegamento a una decisione di un verbale
+% (Norme di Progetto, bur:colonnadecisionale e cnv:ancore; ADR 0032).
+%   \RifDecisione{V3D2}   -> Verbale_esterno_03.pdf#nameddest=V3D2
+%   \RifDecisione{VI10D1} -> Verbale_interno_10.pdf#nameddest=VI10D1
+% Il codice dev'essere un codice vero: con le lettere al posto dei numeri (VIXXD1) il comando non si compila.
+% ==========================================
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\begin{titlepage}
+    \centering
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Interna \#XX}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v0.1.0 \\
+        \textbf{Data della riunione:} \dacompletare{AAAA-MM-GG} \\
+        \textbf{Data ultima modifica:} \dacompletare{GG mese AAAA}
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% (dalla versione più recente; all'approvazione: 1.0.0 la prima volta, poi i+1.0.0)
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|l|l|X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+0.1.0 & \dacompletare{Inserire data} & \dacompletare{Nome Cognome} & - & Prima stesura del verbale. \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+
+% ==========================================
+% INDICE
+% ==========================================
+\tableofcontents
+\newpage
+
+% ==========================================
+% 1. INFORMAZIONI GENERALI
+% ==========================================
+\section{Informazioni Generali}
+\begin{itemize}
+    \item \textbf{Luogo/Piattaforma:} \dacompletare{Riunione Discord}
+    \item \textbf{Data:} \dacompletare{AAAA-MM-GG}
+    \item \textbf{Orario di inizio:} \dacompletare{HH:MM}
+    \item \textbf{Orario di fine:} \dacompletare{HH:MM}
+    \item \textbf{Responsabile:} \dacompletare{Nome Cognome}
+    \item \textbf{Scriba:} \dacompletare{Nome Cognome}
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+\dacompletare{Nome Cognome} & \dacompletare{Matricola} \\ \hline
+\end{tabularx}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+\dacompletare{Nome Cognome} & \dacompletare{Matricola} \\ \hline
+\end{tabularx}
+
+% ==========================================
+% 2. ORDINE DEL GIORNO
+% ==========================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+Gli argomenti previsti per la riunione odierna sono:
+\begin{enumerate}
+    \item \dacompletare{Argomento}
+\end{enumerate}
+
+% ==========================================
+% 3. RESOCONTO DELLA RIUNIONE
+% (una sottosezione per argomento dell'ordine del giorno; le decisioni si citano col loro codice,
+% es. \RifDecisione{VI11D1})
+% ==========================================
+\newpage
+\section{Resoconto della Riunione}
+
+\subsection{\dacompletare{Argomento}}
+\dacompletare{Che cosa si è discusso, quali alternative, e che cosa si è deciso e perché.}
+
+% ==========================================
+% 4. DECISIONI
+% (una riga per decisione; il codice VI<M>D<N> è l'ancora: \hypertarget{VI11D1}{VI11D1})
+% ==========================================
+\section{Decisioni}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.6cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+}
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endhead
+
+\hypertarget{VIXXD1}{\dacompletare{VIXXD1}}
+& \dacompletare{La decisione presa.}
+& \dacompletare{Perche' si è decisa: il problema che risolve, le alternative scartate.} \\ \hline
+\end{longtable}
+
+% ==========================================
+% 5. AZIONI DA SVOLGERE (TO-DO)
+% (una riga per azione; «Codice Rif.» è la carta in OpenProject, OP\#n, o «da creare» finche' non c'è:
+% la carta si crea entro 24 ore, Norma bur:decisioni)
+% ==========================================
+\section{Azioni da Svolgere (To-Do)}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{4.3cm}|
+>{\raggedright\arraybackslash}p{2.7cm}|
+>{\raggedright\arraybackslash}p{2.0cm}|
+>{\raggedright\arraybackslash}p{3.0cm}|
+}
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endhead
+
+da creare & \dacompletare{Che cosa si fa} & \dacompletare{Ruolo o Nome Cognome} & \dacompletare{AAAA-MM-GG} & \dacompletare{codice della decisione o etichetta} \\ \hline
+da creare & Redazione del Verbale Interno \#XX & \dacompletare{Nome Cognome} & entro 24 ore & \cod{bur:verbale} \\ \hline
+da creare & Verifica del Verbale Interno \#XX & \dacompletare{Nome Cognome} & dopo la redazione & \cod{org:indipendenza} \\ \hline
+\end{longtable}
+
+% ==========================================
+% 6. PROSSIMA RIUNIONE
+% ==========================================
+\section{Prossima Riunione}
+\begin{itemize}
+    \item \textbf{Data:} \dacompletare{AAAA-MM-GG}
+    \item \textbf{Ora:} \dacompletare{HH:MM}
+    \item \textbf{OdG preliminare:} \dacompletare{Argomenti}
+\end{itemize}
+
+\end{document}

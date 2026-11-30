@@ -1,0 +1,49 @@
+{
+ "compilati": {
+  "docs/compilati/documenti/glossario/Glossario.pdf": {
+   "impronta": "a0b014d0deb017801c819ddc0a2f77f2a19c80d29fb329e47b0b2be5f33dfa90",
+   "sorgente": "docs/sorgenti/documenti/glossario/Glossario.tex"
+  },
+  "docs/compilati/documenti/norme_di_progetto/Norme_di_progetto.pdf": {
+   "impronta": "fee553dd3c19ff5fb94ec206a5d06b688a415b59f309c6a1471425e008dffb63",
+   "sorgente": "docs/sorgenti/documenti/norme_di_progetto/Norme_di_progetto.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_01.pdf": {
+   "impronta": "639acbf4cbda841bca1dbebfe59220b19a0da413a4a449e6e4c13af2b996c515",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_01.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_02.pdf": {
+   "impronta": "a13ad5ea840d2d39906c1f08e5913aca6d41672890f66889f5f019006098346d",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_02.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_03.pdf": {
+   "impronta": "694d88f67447ad861d2e41ad4b4800c36707ec4586355f007b8263dadfdf033e",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_03.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_04.pdf": {
+   "impronta": "f92805dde234ffb1511ebdd5d137aa12ba50a6c981d4c8d6645b1905c8e3e9f9",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_04.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_05.pdf": {
+   "impronta": "580358ae9619c5f49c664f541ca74023453af4df071739d6b9d8839bbe195ffa",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_05.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_06.pdf": {
+   "impronta": "331525711b72d6465c51da5006145d8380db873e16afaf218237fb17a2e6a903",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_06.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_07.pdf": {
+   "impronta": "c0e36ce0306e8f1c7984ca2209f5e4416e2f9556748cd7b4b17215e1cd2dead8",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_07.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_08.pdf": {
+   "impronta": "7fbe60687abede6e80a2462d0943f978041c3d30900a249133060c662e8b4315",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_08.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_09.pdf": {
+   "impronta": "5a28ddcc5d9f221ffebfb0884b6d5cba5bf9d44180751affe82f4a1c1a33f7f5",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_09.tex"
+  }
+ },
+ "versione": 1
+}
