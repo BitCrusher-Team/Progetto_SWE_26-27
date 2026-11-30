@@ -159,7 +159,11 @@ window.BC_CONTENT = {
     { id: "I09", tipo: "interno", data: "2026-11-16", titolo: "Mosaico e pianificazione sprint",
       versione: "v1.0.0", redattore: "Riccardo Pozzato",
       verificatore: "-",
-      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_09.pdf" }
+      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_09.pdf" },
+    { id: "I10", tipo: "interno", data: "2026-11-26", titolo: "Discussione casi d'uso ed introduzione Doorstop",
+      versione: "v1.0.0", redattore: "Alexandru Mitu",
+      verificatore: "-",
+      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_10.pdf" }
   ],
 
   // Diari di bordo: il numero si legge dal nome del file. La data è quella

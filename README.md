@@ -97,6 +97,11 @@
   </thead>
   <tbody>
     <tr>
+      <td>2026-11-26</td>
+      <td>Discussione casi d'uso ed introduzione Doorstop</td>
+      <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_10.pdf">Verbale I10</a></td>
+    </tr>
+    <tr>
       <td>2026-11-16</td>
       <td>Mosaico e pianificazione sprint</td>
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_09.pdf">Verbale I09</a></td>
