@@ -97,6 +97,11 @@
   </thead>
   <tbody>
     <tr>
+      <td>\dacompletare{AAAA-MM-GG}</td>
+      <td>Cammino dal commit alla decisione e nuovo layout dei documenti</td>
+      <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_11.pdf">Verbale I11</a></td>
+    </tr>
+    <tr>
       <td>2026-11-26</td>
       <td>Discussione casi d'uso ed introduzione Doorstop</td>
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_10.pdf">Verbale I10</a></td>
