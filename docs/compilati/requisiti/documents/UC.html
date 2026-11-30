@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html>
+<head><title>doc-UC</title>
+  <meta charset="utf-8" />
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" href="../template/bootstrap.min.css" />
+  <link rel="stylesheet" href="../template/general.css" />
+  <link type="text/css" rel="stylesheet" href="../template/doorstop.css" />
+  <!-- Load MathJax 3 from the template directory -->
+  <script src="../template/tex-mml-chtml.js" id="MathJax-script" async></script>
+  <!-- MathJax 3 Configuration -->
+  <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+</head>
+<body>
+
+  <header class="navbar navbar-expand-lg navbar-dark bd-navbar sticky-top text-bg-secondary">
+  <nav class="container-xxl bd-gutter flex-wrap flex-lg-nowrap" aria-label="Document attributes">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Documents</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../traceability.html">Traceability</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contents
+            </a>
+            <ul class="dropdown-menu" style="max-height: 70vh; overflow-y: auto;">
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#toc"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="toc">Table of Contents</a>
+                </li>
+                    <ul>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-01"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-01">1.1 Ottenere la risposta a una richiesta di primo turno (UC-01)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-02"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-02">2.1 Impostare il riuso per le proprie richieste (UC-02)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-03"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-03">2.2 Impostare la conservazione delle proprie risposte (UC-03)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-04"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-04">2.3 Consultare i propri elementi conservati (UC-04)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-05"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-05">2.4 Eliminare propri elementi conservati (UC-05)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-06"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-06">2.5 Ottenere una nuova generazione al posto di una risposta riusata (UC-06)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-07"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-07">3.1 Impostare il riuso per un team o un utente (UC-07)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-08"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-08">3.2 Impostare la conservazione per un team o un utente (UC-08)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-09"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-09">3.3 Consentire l&#039;ambito globale agli elementi di un team (UC-09)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-10"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-10">3.4 Impostare la retention predefinita (UC-10)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-11"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-11">3.5 Consultare gli elementi conservati (UC-11)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-12"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-12">3.6 Far scadere elementi conservati (UC-12)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-13"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-13">3.7 Prolungare la retention di elementi conservati (UC-13)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-14"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-14">3.8 Attivare il lettore in ombra (UC-14)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-15"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-15">3.9 Giudicare le coppie registrate dal lettore in ombra (UC-15)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-16"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-16">3.10 Regolare il compromesso tra costo evitato e correttezza (UC-16)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-17"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-17">3.11 Consultare costi e risparmio (UC-17)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-18"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-18">3.12 Consultare l&#039;efficacia del riuso (UC-18)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-19"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-19">3.13 Impostare un budget (UC-19)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#UC-20"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="UC-20">3.14 Consultare la previsione di spesa (UC-20)</a>
+                </li>
+                </ul>
+                </ul>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <!-- Insert logotype. -->
+            <img src="../template/logo-black-white.png" alt="Doorstop" height="128"
+              class="d-inline-block align-text-top">
+          </div>
+        </div>
+        <div class="col-6 align-self-center">
+          <div class="bd-lead text-nowrap text-center">
+            <span class="text-monospace"><strong>doc-UC</strong></span>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">Ref</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">By</span>
+            <p><span class="text-monospace">-</span></p>
+            <span class="text-muted">Issue</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </nav>
+</header>
+<div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+  <main class="bd-main order-1">
+    <div class="bd-intro ps-lg-4">
+      <H1><p>Test document for development of <em>Doorstop</em></p></H1>
+      <h2 id="UC-01">1.1 Ottenere la risposta a una richiesta di primo turno <small>(UC-01)</small></h2>
+<p><strong>Obiettivo.</strong> Il <a href="gls:client-claude">client Claude</a> ottiene una risposta a una <a href="gls:richiesta-di-primo-turno">richiesta di primo turno</a> inviata per conto di un <a href="gls:utente">utente</a>.</p>
+<p><strong>Precondizioni.</strong>
+<ul>
+<li>Il client Claude invia le proprie <a href="gls:richiesta-di-generazione">richieste di generazione</a> al sistema.</li>
+<li>L'utente è registrato in <a href="gls:litellm">LiteLLM</a> e appartiene a un <a href="gls:team">team</a>.</p></li>
+</ul>
+<p><strong>Trigger.</strong> Il client Claude invia una richiesta di primo turno.</p>
+<p><strong>Postcondizioni.</strong>
+<ul>
+<li>Il client Claude ha ricevuto una risposta alla richiesta, oppure un errore che ne indica la causa.</li>
+<li>Il <a href="gls:costo-sostenuto">costo sostenuto</a> o il <a href="gls:costo-evitato">costo evitato</a> della richiesta è registrato e attribuito all'utente e al suo team.</li>
+<li>Se la richiesta era ammessa alla <a href="gls:conservazione">conservazione</a> e la risposta è arrivata dal <a href="gls:provider">provider</a>, la risposta è riusabile fino alla sua <a href="gls:scadenza">scadenza</a>.</p></li>
+</ul>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>Il client Claude invia la richiesta.</li>
+<li>Il sistema inoltra la richiesta al provider.</li>
+<li>Il provider restituisce la risposta.</li>
+<li>Il sistema restituisce la risposta al client Claude.</li>
+<li>Il sistema registra la risposta come <a href="gls:elemento-conservato">elemento conservato</a>.</li>
+<li>Il sistema registra il costo sostenuto.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>1a.</strong> La credenziale della richiesta non è valida: il sistema rifiuta la richiesta. Fine.</li>
+<li><strong>2a.</strong> Il sistema riconosce (<a href="gls:riconoscimento-di-equivalenza">riconoscimento di equivalenza</a>) la richiesta come equivalente alla <a href="gls:richiesta-d-origine">richiesta d'origine</a> di un <a href="gls:elemento-valido">elemento valido</a>, il cui <a href="gls:ambito-di-condivisione">ambito di condivisione</a> comprende l'utente, e l'<a href="gls:impostazione-effettiva">impostazione effettiva</a> di riuso dell'utente è attiva: il sistema restituisce il contenuto dell'elemento con la <a href="gls:segnalazione-di-riuso">segnalazione di riuso</a>, senza interpellare il provider, e registra il costo evitato. Fine.</li>
+<li><strong>2b.</strong> Il sistema non riesce a stabilire se esiste un elemento riusabile, per un guasto o perché supererebbe il limite di <a href="gls:latenza-aggiunta">latenza aggiunta</a>: si prosegue dal passo 2 come se non esistesse.</li>
+<li><strong>3a.</strong> Il provider restituisce un errore o interrompe la risposta: il sistema restituisce l'errore al client Claude, non conserva nulla e registra il costo sostenuto. Fine.</li>
+<li><strong>5a.</strong> La richiesta ha <a href="gls:accesso-differenziato">accesso differenziato</a>, oppure l'impostazione effettiva di conservazione dell'utente è disattiva: il sistema non conserva la risposta. Si prosegue dal passo 6.</li>
+<li><strong>5b.</strong> La richiesta è <a href="gls:richiesta-non-permanente">non permanente</a>: il sistema conserva la risposta con una scadenza non successiva a 1 settimana dalla conservazione. Si prosegue dal passo 6.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-001">BIS-001 Pagare una sola volta le domande equivalenti</a>, <a href="BIS.html#BIS-002">BIS-002 Sapere chi spende</a>, <a href="BIS.html#BIS-009">BIS-009 Solo il primo turno</a>, <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a>, <a href="BIS.html#BIS-011">BIS-011 Risposte che dipendono dagli accessi</a>, <a href="BIS.html#BIS-014">BIS-014 Domande non permanenti</a>, <a href="BIS.html#BIS-015">BIS-015 Soglia e invalidazione</a>, <a href="BIS.html#BIS-017">BIS-017 Latenza</a>, <a href="BIS.html#BIS-018">BIS-018 Risparmio e accuratezza</a>, <a href="BIS.html#BIS-022">BIS-022 Riconoscere il riuso</a>, <a href="BIS.html#BIS-023">BIS-023 Continuità del servizio</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Client Claude</td>
+</tr>
+<tr>
+<td>attori_secondari</td>
+<td>Provider (Anthropic)</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Le richieste di generazione che non sono di primo turno attraversano il sistema senza riuso né conservazione (RF-003): non hanno un caso d'uso proprio perché il sistema non vi aggiunge comportamento.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-02">2.1 Impostare il riuso per le proprie richieste <small>(UC-02)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:utente">utente</a> decide se alle proprie <a href="gls:richiesta-di-primo-turno">richieste di primo turno</a> può essere restituito il contenuto di un <a href="gls:elemento-conservato">elemento conservato</a>, così da ricevere risposte immediate oppure sempre generate dal modello.</p>
+<p><strong>Precondizioni.</strong> L'utente è autenticato presso il sistema.</p>
+<p><strong>Trigger.</strong> L'utente apre le proprie impostazioni.</p>
+<p><strong>Postcondizioni.</strong> L'<a href="gls:impostazione-di-riuso">impostazione di riuso</a> dell'utente ha il valore scelto.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>Il sistema mostra l'impostazione di riuso dell'utente e l'<a href="gls:impostazione-effettiva">impostazione effettiva</a> di riuso.</li>
+<li>L'utente attiva o disattiva l'impostazione di riuso.</li>
+<li>Il sistema registra il nuovo valore e mostra l'impostazione effettiva risultante.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>1a.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> ha disattivato il riuso per l'utente o per il suo team: il sistema lo indica insieme all'impostazione effettiva. L'utente può comunque cambiare la propria impostazione, che avrà effetto quando l'amministratore revocherà la disattivazione.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="BIS.html#BIS-008">BIS-008 Precedenza dell'amministratore</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Utente</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>desiderabile</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Gli appunti chiedono il caching selettivo per utente senza dire chi lo imposta: che sia l'utente stesso è un'ipotesi interna.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-03">2.2 Impostare la conservazione delle proprie risposte <small>(UC-03)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:utente">utente</a> decide se le risposte alle proprie <a href="gls:richiesta-di-primo-turno">richieste di primo turno</a> possono diventare <a href="gls:elemento-conservato">elementi conservati</a>, così da non lasciare nel sistema ciò che chiede.</p>
+<p><strong>Precondizioni.</strong> L'utente è autenticato presso il sistema.</p>
+<p><strong>Trigger.</strong> L'utente apre le proprie impostazioni.</p>
+<p><strong>Postcondizioni.</strong> L'<a href="gls:impostazione-di-conservazione">impostazione di conservazione</a> dell'utente ha il valore scelto; vale per le richieste successive.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>Il sistema mostra l'impostazione di conservazione dell'utente e l'<a href="gls:impostazione-effettiva">impostazione effettiva</a> di conservazione.</li>
+<li>L'utente attiva o disattiva l'impostazione di conservazione.</li>
+<li>Il sistema registra il nuovo valore e mostra l'impostazione effettiva risultante.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>1a.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> ha disattivato la conservazione per l'utente o per il suo team: il sistema lo indica insieme all'impostazione effettiva. L'utente può comunque cambiare la propria impostazione.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="BIS.html#BIS-008">BIS-008 Precedenza dell'amministratore</a>, <a href="BIS.html#BIS-027">BIS-027 Dati personali conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Utente</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>desiderabile</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Come per UC-02: che sia l'utente a impostarla è un'ipotesi interna.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-04">2.3 Consultare i propri elementi conservati <small>(UC-04)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:utente">utente</a> vede quali risposte alle proprie richieste sono conservate, per decidere quali eliminare.</p>
+<p><strong>Precondizioni.</strong> L'utente è autenticato presso il sistema.</p>
+<p><strong>Trigger.</strong> L'utente chiede l'elenco dei propri elementi conservati.</p>
+<p><strong>Postcondizioni.</strong> Nessuna modifica.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'utente chiede l'elenco.</li>
+<li>Il sistema mostra gli <a href="gls:elemento-conservato">elementi conservati</a> di cui l'utente è l'utente d'origine (<a href="gls:richiesta-d-origine">richiesta d'origine</a>), con richiesta d'origine, istante di conservazione e <a href="gls:scadenza">scadenza</a>.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>2a.</strong> L'utente non ha elementi conservati: il sistema lo indica. Fine.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-027">BIS-027 Dati personali conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Utente</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>desiderabile</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-05">2.4 Eliminare propri elementi conservati <small>(UC-05)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:utente">utente</a> toglie dal sistema risposte alle proprie richieste che non vuole siano conservate.</p>
+<p><strong>Precondizioni.</strong> L'utente è autenticato presso il sistema.</p>
+<p><strong>Trigger.</strong> L'utente sceglie di eliminare elementi.</p>
+<p><strong>Postcondizioni.</strong> Gli <a href="gls:elemento-conservato">elementi conservati</a> scelti non sono più <a href="gls:elemento-valido">validi</a> e non compaiono più nell'elenco.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'utente seleziona, tra i propri elementi conservati (UC-04, incluso), quelli da eliminare.</li>
+<li>L'utente conferma l'eliminazione.</li>
+<li>Il sistema elimina gli elementi e conferma l'esito.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>2a.</strong> L'utente annulla: nessuna modifica. Fine.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-027">BIS-027 Dati personali conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Utente</td>
+</tr>
+<tr>
+<td>include</td>
+<td>UC-04</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>desiderabile</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-06">2.5 Ottenere una nuova generazione al posto di una risposta riusata <small>(UC-06)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:utente">utente</a> che ha ricevuto una risposta con <a href="gls:riuso">riuso</a> ottiene, per la stessa richiesta, una risposta generata dal modello.</p>
+<p><strong>Precondizioni.</strong> L'utente ha ricevuto una risposta con la <a href="gls:segnalazione-di-riuso">segnalazione di riuso</a>.</p>
+<p><strong>Trigger.</strong> L'utente chiede di rigenerare la risposta.</p>
+<p><strong>Postcondizioni.</strong> L'utente ha ricevuto una risposta generata dal <a href="gls:provider">provider</a>; il <a href="gls:costo-sostenuto">costo sostenuto</a> è registrato.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'utente chiede di rigenerare la risposta.</li>
+<li>Il sistema inoltra la richiesta al provider senza riuso.</li>
+<li>Il provider restituisce la risposta.</li>
+<li>Il sistema restituisce la risposta e registra il costo sostenuto.</p></li>
+</ol>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-034">BIS-034 Rigenerazione</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Utente</td>
+</tr>
+<tr>
+<td>attori_secondari</td>
+<td>Provider (Anthropic)</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>opzionale</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Var Group lo indica come sviluppo futuro. Va definito come il client Claude comunica al sistema la richiesta di rigenerazione.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-07">3.1 Impostare il riuso per un team o un utente <small>(UC-07)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> esclude dal <a href="gls:riuso">riuso</a> un <a href="gls:team">team</a> o un <a href="gls:utente">utente</a>, oppure revoca l'esclusione, per controllare dove il riuso è ammesso.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore sceglie di cambiare l'esclusione.</p>
+<p><strong>Postcondizioni.</strong> La disattivazione del riuso per il team o l'utente scelto ha il valore indicato; le <a href="gls:impostazione-effettiva">impostazioni effettive</a> degli utenti interessati lo riflettono.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore seleziona un team o un utente.</li>
+<li>Il sistema mostra se il riuso è disattivato per il team o per l'utente e, per un utente, anche la sua <a href="gls:impostazione-di-riuso">impostazione di riuso</a> e quella effettiva.</li>
+<li>L'amministratore disattiva il riuso o revoca la disattivazione.</li>
+<li>Il sistema registra la scelta e mostra le impostazioni effettive risultanti.</p></li>
+</ol>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="BIS.html#BIS-008">BIS-008 Precedenza dell'amministratore</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-08">3.2 Impostare la conservazione per un team o un utente <small>(UC-08)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> impedisce che le risposte di un <a href="gls:team">team</a> o di un <a href="gls:utente">utente</a> diventino <a href="gls:elemento-conservato">elementi conservati</a>, oppure revoca il divieto, per controllare quali dati restano nel sistema.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore sceglie di cambiare il divieto.</p>
+<p><strong>Postcondizioni.</strong> La disattivazione della conservazione per il team o l'utente scelto ha il valore indicato; vale per le richieste successive.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore seleziona un team o un utente.</li>
+<li>Il sistema mostra se la conservazione è disattivata per il team o per l'utente e, per un utente, anche la sua <a href="gls:impostazione-di-conservazione">impostazione di conservazione</a> e quella <a href="gls:impostazione-effettiva">effettiva</a>.</li>
+<li>L'amministratore disattiva la conservazione o revoca la disattivazione.</li>
+<li>Il sistema registra la scelta e mostra le impostazioni effettive risultanti.</p></li>
+</ol>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="BIS.html#BIS-008">BIS-008 Precedenza dell'amministratore</a>, <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-09">3.3 Consentire l'ambito globale agli elementi di un team <small>(UC-09)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> decide se gli <a href="gls:elemento-conservato">elementi conservati</a> nati in un <a href="gls:team">team</a> possono essere riusati da utenti di altri team, per estendere il risparmio alle domande di interesse generale.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore sceglie di cambiare l'<a href="gls:ambito-di-condivisione">ambito di condivisione</a> consentito per un team.</p>
+<p><strong>Postcondizioni.</strong> La scelta vale per gli elementi conservati da quel momento; gli elementi già conservati mantengono il loro ambito.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore seleziona un team.</li>
+<li>Il sistema mostra se al team è consentito l'ambito globale.</li>
+<li>L'amministratore lo consente o lo nega.</li>
+<li>Il sistema registra la scelta.</p></li>
+</ol>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>opzionale</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Ipotesi interna: Var Group non ha chiesto un ambito globale. Da presentare come opzione, con il rischio che comporta.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-10">3.4 Impostare la retention predefinita <small>(UC-10)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> stabilisce per quanto tempo restano riusabili i nuovi <a href="gls:elemento-conservato">elementi conservati</a>, per tutti i team o per un singolo <a href="gls:team">team</a>.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore sceglie di cambiare la <a href="gls:retention">retention</a> predefinita.</p>
+<p><strong>Postcondizioni.</strong> La nuova retention predefinita vale per gli elementi conservati da quel momento.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore sceglie se impostare la retention per tutti i team o per un team.</li>
+<li>L'amministratore inserisce la durata.</li>
+<li>Il sistema registra la durata.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>2a.</strong> La durata non è positiva: il sistema la rifiuta e lo indica. Si torna al passo 2.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="BIS.html#BIS-015">BIS-015 Soglia e invalidazione</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Che ogni elemento abbia una retention è dichiarato; che la imposti l'amministratore, per tutti o per team, è un'ipotesi interna.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-11">3.5 Consultare gli elementi conservati <small>(UC-11)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> individua gli <a href="gls:elemento-conservato">elementi conservati</a> da esaminare, ad esempio quelli con la maggiore <a href="gls:confidenza-di-sensibilita">confidenza di sensibilità</a>.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore chiede l'elenco degli elementi conservati.</p>
+<p><strong>Postcondizioni.</strong> Nessuna modifica.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore chiede l'elenco.</li>
+<li>Il sistema mostra gli <a href="gls:elemento-valido">elementi validi</a> con, per ciascuno, la <a href="gls:richiesta-d-origine">richiesta d'origine</a>, la risposta, il team d'origine, l'<a href="gls:ambito-di-condivisione">ambito di condivisione</a>, l'istante di conservazione, la <a href="gls:scadenza">scadenza</a>, la <a href="gls:confidenza-di-sensibilita">confidenza di sensibilità</a> e il numero di riusi.</li>
+<li>L'amministratore restringe o ordina l'elenco.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>2a.</strong> Non ci sono elementi validi: il sistema lo indica. Fine.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="BIS.html#BIS-013">BIS-013 Confidenza di sensibilità</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-12">3.6 Far scadere elementi conservati <small>(UC-12)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> impedisce subito il <a href="gls:riuso">riuso</a> di <a href="gls:elemento-conservato">elementi conservati</a>, ad esempio perché contengono <a href="gls:dato-sensibile">dati sensibili</a>.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore sceglie di far scadere elementi.</p>
+<p><strong>Postcondizioni.</strong> La <a href="gls:scadenza">scadenza</a> degli elementi scelti è trascorsa: non sono più riusati.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore seleziona gli elementi (UC-11, incluso).</li>
+<li>L'amministratore chiede la scadenza immediata e la conferma.</li>
+<li>Il sistema porta la scadenza degli elementi all'istante presente e conferma l'esito.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>2a.</strong> L'amministratore annulla: nessuna modifica. Fine.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>include</td>
+<td>UC-11</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-13">3.7 Prolungare la retention di elementi conservati <small>(UC-13)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> mantiene riusabili più a lungo <a href="gls:elemento-conservato">elementi conservati</a> che ritiene ancora corretti.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore sceglie di prolungare la <a href="gls:retention">retention</a> di elementi.</p>
+<p><strong>Postcondizioni.</strong> La <a href="gls:scadenza">scadenza</a> degli elementi scelti è spostata in avanti.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore seleziona gli elementi (UC-11, incluso).</li>
+<li>L'amministratore indica la nuova scadenza.</li>
+<li>Il sistema registra la nuova scadenza e conferma l'esito.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>3a.</strong> Un elemento è nato da una <a href="gls:richiesta-non-permanente">richiesta non permanente</a> e la nuova scadenza supererebbe le 24 ore dalla conservazione: il sistema non la applica a quell'elemento e lo indica.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="BIS.html#BIS-014">BIS-014 Domande non permanenti</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>include</td>
+<td>UC-11</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-14">3.8 Attivare il lettore in ombra <small>(UC-14)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> raccoglie dati su ciò che il sistema riuserebbe, senza riusarlo, per valutarne la correttezza prima di attivare il <a href="gls:riuso">riuso</a>.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore sceglie di attivare o disattivare il <a href="gls:lettore-in-ombra">lettore in ombra</a>.</p>
+<p><strong>Postcondizioni.</strong> Il lettore in ombra è attivo, o disattivo, per i team scelti.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore sceglie un <a href="gls:team">team</a> o tutti i team.</li>
+<li>L'amministratore attiva il lettore in ombra.</li>
+<li>Il sistema registra la scelta.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>2a.</strong> L'amministratore disattiva il lettore in ombra: il sistema registra la scelta. Fine.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-019">BIS-019 Il punto di equilibrio</a>, <a href="BIS.html#BIS-020">BIS-020 Lettore in ombra</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>desiderabile</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-15">3.9 Giudicare le coppie registrate dal lettore in ombra <small>(UC-15)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> indica, per le coppie registrate dal <a href="gls:lettore-in-ombra">lettore in ombra</a>, se l'<a href="gls:elemento-conservato">elemento conservato</a> individuato sarebbe stato una risposta corretta, così che il sistema possa stimarne la correttezza.</p>
+<p><strong>Precondizioni.</strong> Il lettore in ombra ha registrato almeno una coppia.</p>
+<p><strong>Trigger.</strong> L'amministratore chiede le coppie da giudicare.</p>
+<p><strong>Postcondizioni.</strong> Le coppie giudicate hanno un giudizio registrato.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>Il sistema mostra una coppia non giudicata: la richiesta, la risposta dell'elemento individuato e la risposta generata dal <a href="gls:provider">provider</a>.</li>
+<li>L'amministratore la giudica corretta o non corretta.</li>
+<li>Il sistema registra il giudizio. Si torna al passo 1 finché l'amministratore non smette.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>1a.</strong> Non ci sono coppie da giudicare: il sistema lo indica. Fine.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-020">BIS-020 Lettore in ombra</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>desiderabile</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Da chiedere a Var Group chi giudica le coppie: l'amministratore, gli utenti, un altro modello?</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-16">3.10 Regolare il compromesso tra costo evitato e correttezza <small>(UC-16)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> sceglie la <a href="gls:severita-del-riconoscimento">severità del riconoscimento</a> che dà il compromesso preferito tra <a href="gls:costo-evitato">costo evitato</a> e correttezza del <a href="gls:riuso">riuso</a>.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore chiede di regolare la severità.</p>
+<p><strong>Postcondizioni.</strong> La severità scelta vale per i riconoscimenti successivi.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>Il sistema mostra la severità in vigore e, per ciascun livello di severità, la quota di richieste che avrebbero ricevuto riuso e la quota di riusi giudicati corretti, stimate sulle coppie giudicate del <a href="gls:lettore-in-ombra">lettore in ombra</a>.</li>
+<li>L'amministratore sceglie un livello di severità.</li>
+<li>Il sistema lo registra.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>1a.</strong> Non ci sono coppie giudicate: il sistema mostra solo la severità in vigore e indica che mancano i dati. Si prosegue dal passo 2.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-015">BIS-015 Soglia e invalidazione</a>, <a href="BIS.html#BIS-018">BIS-018 Risparmio e accuratezza</a>, <a href="BIS.html#BIS-019">BIS-019 Il punto di equilibrio</a>, <a href="BIS.html#BIS-020">BIS-020 Lettore in ombra</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-17">3.11 Consultare costi e risparmio <small>(UC-17)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> conosce quanto si è speso e quanto si è evitato di spendere, per <a href="gls:utente">utente</a>, per <a href="gls:team">team</a> e in totale, per governare la spesa.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore chiede i costi di un intervallo di date.</p>
+<p><strong>Postcondizioni.</strong> Nessuna modifica.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore sceglie l'intervallo di date.</li>
+<li>Il sistema mostra il <a href="gls:costo-sostenuto">costo sostenuto</a>, il <a href="gls:costo-evitato">costo evitato</a> e il <a href="gls:risparmio-netto">risparmio netto</a>, per team e in totale, giorno per giorno.</li>
+<li>L'amministratore sceglie un team.</li>
+<li>Il sistema mostra gli stessi valori per gli utenti del team.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>2a.</strong> Nell'intervallo non ci sono richieste: il sistema lo indica. Fine.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-002">BIS-002 Sapere chi spende</a>, <a href="BIS.html#BIS-003">BIS-003 Misurare il risparmio reale</a>, <a href="BIS.html#BIS-006">BIS-006 Dati di costo aggiornati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-18">3.12 Consultare l'efficacia del riuso <small>(UC-18)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> capisce se il <a href="gls:riuso">riuso</a> funziona, e per quali <a href="gls:team">team</a>.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore chiede l'efficacia del riuso in un intervallo di date.</p>
+<p><strong>Postcondizioni.</strong> Nessuna modifica.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore sceglie l'intervallo di date.</li>
+<li>Il sistema mostra, per ciascun team e in totale, l'<a href="gls:hit-rate">hit rate</a>, il numero di richieste servite con riuso, il <a href="gls:costo-evitato">costo evitato</a>, la <a href="gls:latenza-aggiunta">latenza aggiunta</a> e, se esistono coppie giudicate del <a href="gls:lettore-in-ombra">lettore in ombra</a>, la quota di riusi giudicati corretti.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>2a.</strong> Nell'intervallo non ci sono richieste: il sistema lo indica. Fine.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-021">BIS-021 Le ottimizzazioni funzionano?</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-19">3.13 Impostare un budget <small>(UC-19)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> fissa un limite mensile di spesa per un <a href="gls:utente">utente</a> o un <a href="gls:team">team</a>, per essere avvisato quando viene superato.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore sceglie di impostare un <a href="gls:budget">budget</a>.</p>
+<p><strong>Postcondizioni.</strong> Il budget è registrato e vale dal mese in corso.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>L'amministratore seleziona un utente o un team.</li>
+<li>L'amministratore inserisce l'importo mensile.</li>
+<li>Il sistema registra il budget.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>2a.</strong> L'importo non è positivo: il sistema lo rifiuta e lo indica. Si torna al passo 2.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-004">BIS-004 Budget e avvisi</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>LiteLLM gestisce già un budget per persona: verificare sulla v1.106.7 che cosa resta da realizzare.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="UC-20">3.14 Consultare la previsione di spesa <small>(UC-20)</small></h2>
+<p><strong>Obiettivo.</strong> L'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> stima la spesa del mese in corso, per <a href="gls:team">team</a> e in totale, per pianificare il <a href="gls:budget">budget</a>.</p>
+<p><strong>Precondizioni.</strong> L'amministratore è autenticato come amministratore di LiteLLM.</p>
+<p><strong>Trigger.</strong> L'amministratore chiede la previsione.</p>
+<p><strong>Postcondizioni.</strong> Nessuna modifica.</p>
+<p><strong>Scenario principale.</strong>
+<ol>
+<li>Il sistema mostra la previsione (<a href="gls:forecast">forecast</a>) della spesa a fine mese, per ciascun team e in totale, con la spesa già sostenuta nel mese.</p></li>
+</ol>
+<p><strong>Scenari alternativi.</strong>
+<ul>
+<li><strong>1a.</strong> Mancano i dati per una previsione: il sistema lo indica. Fine.</p></li>
+</ul>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-005">BIS-005 Prevedere la spesa</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>attore_primario</td>
+<td>Amministratore LiteLLM</td>
+</tr>
+<tr>
+<td>importanza</td>
+<td>obbligatorio</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+    </div>
+  </main>
+</div>
+<script src="../template/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

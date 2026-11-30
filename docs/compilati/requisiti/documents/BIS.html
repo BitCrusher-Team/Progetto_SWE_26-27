@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html>
+<head><title>doc-BIS</title>
+  <meta charset="utf-8" />
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" href="../template/bootstrap.min.css" />
+  <link rel="stylesheet" href="../template/general.css" />
+  <link type="text/css" rel="stylesheet" href="../template/doorstop.css" />
+  <!-- Load MathJax 3 from the template directory -->
+  <script src="../template/tex-mml-chtml.js" id="MathJax-script" async></script>
+  <!-- MathJax 3 Configuration -->
+  <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+</head>
+<body>
+
+  <header class="navbar navbar-expand-lg navbar-dark bd-navbar sticky-top text-bg-secondary">
+  <nav class="container-xxl bd-gutter flex-wrap flex-lg-nowrap" aria-label="Document attributes">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Documents</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../traceability.html">Traceability</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contents
+            </a>
+            <ul class="dropdown-menu" style="max-height: 70vh; overflow-y: auto;">
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#toc"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="toc">Table of Contents</a>
+                </li>
+                    <ul>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-001"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-001">1.1 Pagare una sola volta le domande equivalenti (BIS-001)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-002"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-002">1.2 Sapere chi spende (BIS-002)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-003"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-003">1.3 Misurare il risparmio reale (BIS-003)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-004"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-004">1.4 Budget e avvisi (BIS-004)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-005"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-005">1.5 Prevedere la spesa (BIS-005)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-006"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-006">1.6 Dati di costo aggiornati (BIS-006)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-007"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-007">1.7 Riuso selettivo (BIS-007)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-008"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-008">1.8 Precedenza dell&#039;amministratore (BIS-008)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-009"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-009">1.9 Solo il primo turno (BIS-009)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-010"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-010">1.10 Nessuna fuga di dati tra team (BIS-010)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-011"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-011">1.11 Risposte che dipendono dagli accessi (BIS-011)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-012"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-012">1.12 Retention e controllo (BIS-012)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-013"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-013">1.13 Confidenza di sensibilità (BIS-013)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-014"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-014">1.14 Domande non permanenti (BIS-014)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-015"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-015">1.15 Soglia e invalidazione (BIS-015)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-016"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-016">1.16 Le informazioni interne cambiano (BIS-016)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-017"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-017">1.17 Latenza (BIS-017)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-018"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-018">1.18 Risparmio e accuratezza (BIS-018)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-019"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-019">1.19 Il punto di equilibrio (BIS-019)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-020"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-020">1.20 Lettore in ombra (BIS-020)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-021"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-021">1.21 Le ottimizzazioni funzionano? (BIS-021)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-022"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-022">1.22 Riconoscere il riuso (BIS-022)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-023"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-023">1.23 Continuità del servizio (BIS-023)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-024"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-024">1.24 Client e percorso delle richieste (BIS-024)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-025"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-025">1.25 LiteLLM (BIS-025)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-026"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-026">1.26 Esclusioni dal perimetro</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-027"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-027">1.27 Dati personali conservati (BIS-027)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-028"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-028">1.28 Vincoli dell&#039;ambiente Anthropic (BIS-028)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-029"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-029">1.29 Qualità contrattuale (BIS-029)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-030"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-030">1.30 Logica originale (BIS-030)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-031"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-031">1.31 Dati nell&#039;Unione Europea (BIS-031)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-032"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-032">1.32 Dove si può ottimizzare il ragionamento (BIS-032)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-033"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-033">1.33 Ottimizzare parti dell&#039;agente (BIS-033)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-034"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-034">1.34 Rigenerazione (BIS-034)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-035"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-035">1.35 Gestione nella dashboard di LiteLLM (BIS-035)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-036"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-036">1.36 FinOps in LiteLLM (BIS-036)</a>
+                </li>
+                </ul>
+                </ul>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <!-- Insert logotype. -->
+            <img src="../template/logo-black-white.png" alt="Doorstop" height="128"
+              class="d-inline-block align-text-top">
+          </div>
+        </div>
+        <div class="col-6 align-self-center">
+          <div class="bd-lead text-nowrap text-center">
+            <span class="text-monospace"><strong>doc-BIS</strong></span>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">Ref</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">By</span>
+            <p><span class="text-monospace">-</span></p>
+            <span class="text-muted">Issue</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </nav>
+</header>
+<div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+  <main class="bd-main order-1">
+    <div class="bd-intro ps-lg-4">
+      <H1><p>Test document for development of <em>Doorstop</em></p></H1>
+      <h2 id="BIS-001">1.1 Pagare una sola volta le domande equivalenti <small>(BIS-001)</small></h2>
+<p>Var Group paga a consumo ogni richiesta ai modelli, anche quando una domanda equivalente ha già ricevuto risposta, e vuole evitare di pagare più volte la stessa risposta.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 3, p. 7</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-002">1.2 Sapere chi spende <small>(BIS-002)</small></h2>
+<p>Var Group vuole attribuire costi e consumi dell'IA a chi li genera. Il capitolato indica team, progetto e utente; nell'incontro del 2026-11-23 Var Group ha ristretto le dimensioni a utente e team, escludendo organizzazione e progetto perché richiederebbero una configurazione manuale.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 8; DT-G §Informazioni; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Modifica del capitolato: va registrata in un verbale esterno approvato.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-003">1.3 Misurare il risparmio reale <small>(BIS-003)</small></h2>
+<p>Var Group vuole misurare il risparmio reale prodotto dalla cache. Il monitoraggio dei costi spetta agli amministratori di LiteLLM; per l'utente il dato è accessorio.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 8; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>La seconda frase è dichiarata (DT-A), non scritta nel capitolato.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-004">1.4 Budget e avvisi <small>(BIS-004)</small></h2>
+<p>Var Group vuole definire budget di spesa e ricevere avvisi automatici quando la spesa li supera.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-19">UC-19 Impostare un budget</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 8</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>LiteLLM gestisce già un budget per persona (DT-G §Informazioni): verificare che cosa offre la v1.106.7 prima di stabilire che cosa resta da realizzare.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-005">1.5 Prevedere la spesa <small>(BIS-005)</small></h2>
+<p>Var Group vuole una previsione della spesa mensile, non solo la fattura a posteriori.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-20">UC-20 Consultare la previsione di spesa</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 8-9</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-006">1.6 Dati di costo aggiornati <small>(BIS-006)</small></h2>
+<p>I dati di costo devono essere aggiornati «near real-time»; Var Group intende con questo un ritardo di al più un giorno.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 9; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>La voce near-real-time del Glossario di progetto parla di pochi secondi: va corretta.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-007">1.7 Riuso selettivo <small>(BIS-007)</small></h2>
+<p>Il caching deve poter essere attivato o disattivato per un singolo team o per un singolo utente.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione delle proprie risposte</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Caching semantico</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Gli appunti non dicono chi attiva e disattiva: per team è l'amministratore; per il singolo utente può essere l'amministratore, l'utente stesso o entrambi.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-008">1.8 Precedenza dell'amministratore <small>(BIS-008)</small></h2>
+<p>Quando l'amministratore disattiva il caching per un team o un utente, la sua scelta prevale su quella dell'utente; l'amministratore non può invece attivarlo al posto dell'utente.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione delle proprie risposte</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-A (2026-11-25)</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Da confermare se la regola vale separatamente per riuso e conservazione.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-009">1.9 Solo il primo turno <small>(BIS-009)</small></h2>
+<p>Il caching riguarda soltanto il primo turno delle conversazioni (prompt one-shot); le conversazioni a più turni sono affidate a un altro gruppo.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Caching semantico; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Da chiarire se le richieste che proseguono il primo turno dopo l'uso di uno strumento rientrano nel perimetro.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-010">1.10 Nessuna fuga di dati tra team <small>(BIS-010)</small></h2>
+<p>Una risposta non deve mai raggiungere un utente che non ha accesso ai dati su cui si basa: un elemento nato nel team HR non deve arrivare a un altro reparto.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a>, <a href="UC.html#UC-09">UC-09 Consentire l'ambito globale agli elementi di un team</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Sicurezza e accessi; DT-A; CAP p. 10</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-011">1.11 Risposte che dipendono dagli accessi <small>(BIS-011)</small></h2>
+<p>Se la stessa domanda può avere risposte diverse per utenti con accessi diversi ai dati privati, la risposta non va conservata.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Sicurezza e accessi</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Da chiedere a Var Group come sono rappresentati oggi i permessi sui dati.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-012">1.12 Retention e controllo <small>(BIS-012)</small></h2>
+<p>Ogni elemento in cache deve avere una retention. Un amministratore della cache deve poter far scadere gli elementi o prolungarne la retention, anche per eliminare un dato sensibile finito in cache. La retention deve essere verificabile alla fine del flusso, in produzione.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Retention e controllo della cache; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-013">1.13 Confidenza di sensibilità <small>(BIS-013)</small></h2>
+<p>Per ogni elemento in cache deve essere visibile la confidenza che contenga dati sensibili.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Retention e controllo della cache</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-014">1.14 Domande non permanenti <small>(BIS-014)</small></h2>
+<p>Le domande di natura non permanente, come «che tempo fa oggi», non vanno conservate, oppure vanno conservate con una retention di un giorno o meno.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Retention e controllo della cache</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-015">1.15 Soglia e invalidazione <small>(BIS-015)</small></h2>
+<p>Il capitolato chiede una soglia di similarità configurabile e l'invalidazione per TTL e per versioning.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 9</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Sono soluzioni proposte: nei requisiti compaiono come severità del riconoscimento, retention e scadenza. Il versioning resta da definire (BIS-016).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-016">1.16 Le informazioni interne cambiano <small>(BIS-016)</small></h2>
+<p>Quando cambiano le informazioni interne su cui si basa una risposta, cambia anche ciò che si può riusare.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Nessun requisito per ora: serve sapere da Var Group quali cambiamenti il sistema può osservare. Doorstop segnala che il bisogno non ha figli: è voluto.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-017">1.17 Latenza <small>(BIS-017)</small></h2>
+<p>Il sistema non deve aggiungere più di 500 ms al tempo di risposta normale.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Prestazioni; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Da concordare il percentile e il punto di misura.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-018">1.18 Risparmio e accuratezza <small>(BIS-018)</small></h2>
+<p>Il risparmio non deve essere totale: va bilanciato con l'accuratezza. Un risparmio del 50% è più che buono con un'accuratezza alta: almeno l'80% secondo gli appunti di gruppo, 90 casi giusti su 100 secondo gli appunti di Alex Singh.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Prestazioni; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Contraddizione tra 80% e 90%: va risolta con Var Group prima di fissare RQ-01.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-019">1.19 Il punto di equilibrio <small>(BIS-019)</small></h2>
+<p>Var Group vuole scegliere il punto di equilibrio sulla curva tra costo e precisione. Una risposta riusata che non c'entra è inutile; una risposta imprecisa ma pertinente fa meno danni.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-020">1.20 Lettore in ombra <small>(BIS-020)</small></h2>
+<p>Var Group suggerisce un «lettore in ombra» per stimare la confidenza e calibrare le soglie sul ragionamento.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-021">1.21 Le ottimizzazioni funzionano? <small>(BIS-021)</small></h2>
+<p>La dashboard deve far capire se le ottimizzazioni funzionano, e se funzionano solo per certe categorie di utenti.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Dashboard</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Da chiarire se «categorie di utenti» significa team.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-022">1.22 Riconoscere il riuso <small>(BIS-022)</small></h2>
+<p>Deve essere visibile subito se una risposta proviene dalla cache, ad esempio con un testo all'inizio o alla fine della risposta.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Interfaccia utente; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Gli appunti di gruppo dicono «inizio o fine», quelli di Alex Singh «alla fine».</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-023">1.23 Continuità del servizio <small>(BIS-023)</small></h2>
+<p>Var Group vuole continuità del servizio: il caching è un processo di supporto e non deve impedire alle richieste di ricevere risposta.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-024">1.24 Client e percorso delle richieste <small>(BIS-024)</small></h2>
+<p>Gli utenti usano l'agente di Anthropic nell'applicativo Claude; tutte le richieste passano dagli endpoint di LiteLLM.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Da confermare che Claude Desktop sia configurato in modalità di inferenza di terze parti, con LiteLLM come gateway.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-025">1.25 LiteLLM <small>(BIS-025)</small></h2>
+<p>LiteLLM non è obbligatorio, ma è preferito: va sostituito solo se impone limiti strutturali al progetto. Il fork di Var Group è modificabile; la versione fissata è la v1.106.7.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Informazioni; DT-A; CAP p. 10</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Attenua il vincolo del capitolato «LiteLLM come proxy base (non reinventarlo)».</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-026">1.26 Esclusioni dal perimetro <small>(BIS-026)</small></h2>
+<p>Non rientrano nel progetto la classificazione dei dati in Gold, Silver e Bronze e le organizzazioni e i progetti come dimensioni di attribuzione.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Informazioni; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Voce informativa: delimita il perimetro e non genera requisiti.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-027">1.27 Dati personali conservati <small>(BIS-027)</small></h2>
+<p>Le richieste conservate possono contenere dati personali: l'interessato ha diritto di accedervi e di ottenerne la cancellazione, e il capitolato richiede un responsabile del trattamento.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-03">UC-03 Impostare la conservazione delle proprie risposte</a>, <a href="UC.html#UC-04">UC-04 Consultare i propri elementi conservati</a>, <a href="UC.html#UC-05">UC-05 Eliminare propri elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>NOR-GDPR artt. 15 e 17; CAP p. 5</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Ipotesi interna: va confermata con Var Group e con il responsabile del trattamento.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-028">1.28 Vincoli dell'ambiente Anthropic <small>(BIS-028)</small></h2>
+<p>Nei modelli Claude attuali un blocco di ragionamento è legato a tutto ciò che lo precede: istruzioni di sistema, strumenti e messaggi. Se cambia, il blocco non è più valido. Il prompt caching di Anthropic riconosce solo prefissi identici.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DOM-ANT</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-029">1.29 Qualità contrattuale <small>(BIS-029)</small></h2>
+<p>Il capitolato richiede test con copertura del codice di almeno il 70% e la separazione tra test deterministici e valutazione probabilistica.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 10</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-030">1.30 Logica originale <small>(BIS-030)</small></h2>
+<p>Il capitolato richiede logica originale sostanziale su cache semantica e FinOps.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 10</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-031">1.31 Dati nell'Unione Europea <small>(BIS-031)</small></h2>
+<p>Il capitolato presenta la conformità al GDPR come garantita dal fatto che tutto il flusso dei dati resta in regioni europee.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 5-6</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-032">1.32 Dove si può ottimizzare il ragionamento <small>(BIS-032)</small></h2>
+<p>Var Group chiede di individuare dove si può ottimizzare il ragionamento nei prompt one-shot, con un elenco delle aree.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Da confermare se è un'analisi da consegnare o una funzione del prodotto.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-033">1.33 Ottimizzare parti dell'agente <small>(BIS-033)</small></h2>
+<p>Opzionale: ottimizzare singole parti dell'attività dell'agente, ad esempio ridurre le <a href="gls:skill">skill</a> e gli <a href="gls:strumento">strumenti</a> considerati in base alla domanda, così da usare meno contesto e meno ragionamento. Var Group suggerisce una RAG.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Parti opzionali; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Nessun requisito per ora: serve prima uno studio di fattibilità. Doorstop segnala che il bisogno non ha figli: è voluto.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-034">1.34 Rigenerazione <small>(BIS-034)</small></h2>
+<p>Sviluppo futuro: l'utente può chiedere di rigenerare una risposta riusata («se non ti va bene, rigenera»).</p>
+<p><em>Child links:</em> <a href="UC.html#UC-06">UC-06 Ottenere una nuova generazione al posto di una risposta riusata</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Parti opzionali</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-035">1.35 Gestione nella dashboard di LiteLLM <small>(BIS-035)</small></h2>
+<p>Opzionale: integrare la gestione della cache nella dashboard di LiteLLM, così che l'amministratore della cache coincida con l'amministratore di LiteLLM e i controlli di accesso esistano già.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-G §Parti opzionali; DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-036">1.36 FinOps in LiteLLM <small>(BIS-036)</small></h2>
+<p>Opzionale: integrare la dashboard FinOps in LiteLLM.</p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+    </div>
+  </main>
+</div>
+<script src="../template/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
