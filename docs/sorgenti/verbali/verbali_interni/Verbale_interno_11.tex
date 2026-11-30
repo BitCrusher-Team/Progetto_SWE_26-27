@@ -1,0 +1,327 @@
+% Titolo: Cammino dal commit alla decisione e nuovo layout dei documenti
+% Commit: Refs OP#70, Refs OP#71
+% Commit: Co-Authored-by: hipietro <hipietro@users.noreply.github.com>
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% --- CONFIGURAZIONE HEADER E FOOTER ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Interno N. 11}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Configurazione link indice
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Dati da completare prima dell'approvazione (in rosso)
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+% Codice o percorso in monospazio, che va a capo dopo - / _ : (come nelle Norme)
+\ExplSyntaxOn
+\tl_new:N \l__vi_cod_tl
+\NewDocumentCommand{\cod}{m}
+  {
+    \tl_set:Nn \l__vi_cod_tl {#1}
+    \tl_replace_all:Nnn \l__vi_cod_tl { - } { -\allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { / } { /\allowbreak }
+    \tl_replace_all:NVn \l__vi_cod_tl \c_colon_str { \c_colon_str \allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { \_ } { \_\allowbreak }
+    \texttt { \tl_use:N \l__vi_cod_tl }
+  }
+\ExplSyntaxOff
+
+% ==========================================
+% \RifDecisione{codice}: collegamento a una decisione di un verbale
+% (Norme di Progetto, bur:colonnadecisionale e cnv:ancore; ADR 0032).
+%   \RifDecisione{V3D2}   -> Verbale_esterno_03.pdf#nameddest=V3D2
+%   \RifDecisione{VI10D1} -> Verbale_interno_10.pdf#nameddest=VI10D1
+% ==========================================
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\begin{titlepage}
+    \centering
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Interna \#11}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v0.1.0 \\
+        \textbf{Data della riunione:} \dacompletare{AAAA-MM-GG} \\
+        \textbf{Data ultima modifica:} 28 Novembre 2026
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|l|l|X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+0.1.0 & 2026-11-28 & Alex Singh & \dacompletare{Nome Cognome} & Prima stesura: codici e corroborazione decisionale, Norme di Progetto v1.0.1, layout di \cod{docs/}, sito, azioni. \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+
+% ==========================================
+% INDICE
+% ==========================================
+\tableofcontents
+\newpage
+
+% ==========================================
+% 1. INFORMAZIONI GENERALI
+% ==========================================
+\section{Informazioni Generali}
+\begin{itemize}
+    \item \textbf{Luogo/Piattaforma:} \dacompletare{Riunione Discord}
+    \item \textbf{Data:} \dacompletare{AAAA-MM-GG}
+    \item \textbf{Orario di inizio:} \dacompletare{HH:MM}
+    \item \textbf{Orario di fine:} \dacompletare{HH:MM}
+    \item \textbf{Responsabile:} Erik Giuliano
+    \item \textbf{Scriba:} Alex Singh
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Alex Singh & 2148621 \\ \hline
+\dacompletare{Nome Cognome} & \dacompletare{Matricola} \\ \hline
+\end{tabularx}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+\dacompletare{Nome Cognome} & \dacompletare{Matricola} \\ \hline
+\end{tabularx}
+
+% ==========================================
+% 2. ORDINE DEL GIORNO
+% ==========================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+Gli argomenti previsti per la riunione odierna sono:
+\begin{enumerate}
+    \item Il cammino dal commit alla decisione motivata: codici delle decisioni e corroborazione decisionale delle carte.
+    \item Aggiornamento delle Norme di Progetto.
+    \item Nuovo layout della cartella \cod{docs/}.
+    \item Restyle del sito sui nuovi percorsi.
+    \item Creazione delle carte per le azioni.
+\end{enumerate}
+
+% ==========================================
+% 3. RESOCONTO DELLA RIUNIONE
+% ==========================================
+\newpage
+\section{Resoconto della Riunione}
+
+\subsection{Il cammino dal commit alla decisione motivata}
+Oggi un commit cita la sua carta (\cod{Refs OP\#n} o \cod{Closes OP\#n}), ma la carta non dice perché esiste: il collegamento con la decisione che l'ha originata resta nella memoria di chi era presente. Il gruppo ha deciso di completare il cammino così:
+\begin{center}
+commit \cod{Refs OP\#n} $\rightarrow$ carta \cod{OP\#n} $\rightarrow$ campo «Corroborazione decisionale» $\rightarrow$ decisione nel verbale, con la sua motivazione
+\end{center}
+
+Ogni decisione scritta a mano in un verbale riceve un codice unico nel progetto: \cod{V<M>D<N>} nei verbali esterni e \cod{VI<M>D<N>} in quelli interni, dove \cod{M} è il numero del verbale e \cod{N} quello della decisione (\RifDecisione{VI11D1}). I due prefissi servono perché verbali interni ed esterni hanno numerazioni separate: senza, \cod{V3D2} potrebbe indicare due decisioni diverse. Un numero di decisione non si riusa e non si rinumera; il codice vale dalla pubblicazione, che fissa il numero del verbale.
+
+Il codice è anche un'ancora del PDF compilato: un collegamento \cod{...Verbale\_esterno\_03.pdf\#nameddest=V3D2} apre il verbale sulla decisione. I collegamenti puntano al PDF compilato e non al firmato, che, essendo messo a mano, può non conservare le ancore. I verbali esterni 2 e 3 hanno già codici e ancore nella versione 1.0.1.
+
+La carta dichiara la propria origine in un campo nuovo di OpenProject, «Corroborazione decisionale», con uno o più codici: decisione di un verbale esterno o interno, ADR, etichetta di una norma o identificativo di un requisito (\RifDecisione{VI11D2}). Il campo è distinto da «Corroborazione», che resta la forma di verifica del lavoro: il primo risponde a «perché si fa», il secondo a «come sapremo che è fatto bene». I verbali interni riportano il campo nella colonna «Corroborazione decisionale» della tabella delle azioni, con il comando \cod{\textbackslash RifDecisione}, come in questo verbale. La fonte resta la carta: la colonna la copia.
+
+\subsection{Aggiornamento delle Norme di Progetto}
+Le modifiche di processo valgono solo se verbalizzate e scritte nelle Norme. La versione 1.0.1 delle Norme di Progetto (\RifDecisione{VI11D3}) recepisce le decisioni precedenti:
+\begin{itemize}
+    \item \cod{bur:decisioni}: codici \cod{V<M>D<N>} e \cod{VI<M>D<N>}, numerazione stabile, decisioni revocate che restano con «revocata da»;
+    \item \cod{cnv:ancore}: codici come ancore del PDF compilato; il verbale esterno 1, che esiste solo firmato, si cita senza ancora; i verbali interni già pubblicati non si riscrivono;
+    \item \cod{org:corrdecisionale} e \cod{bur:colonnadecisionale}: campo della carta, tabella dei codici e colonna nei verbali interni;
+    \item ogni norma ha un'ancora con la propria etichetta, stampata alla fine della norma: fuori dalle Norme una norma si cita per etichetta (es.\ \cod{org:fatto}), perché il numero cambia quando si inserisce una norma;
+    \item \cod{bur:tracciamento}: la fonte di un requisito che viene da un incontro è il codice \cod{V<M>D<N>};
+    \item ADR 0032, che raccoglie queste decisioni.
+\end{itemize}
+Restano da definire il bloccante di Mosaico per la corroborazione decisionale mancante e la scrittura della colonna da parte della Conferma, segnati nelle Norme come punti aperti.
+
+\subsection{Nuovo layout della cartella docs/}
+L'attuale \cod{docs/} divide i file per formato (\cod{tex/}, \cod{compiled/}, \cod{pptx/}), e le Norme di Progetto stanno fra i modelli in \cod{assets/latex\_templates/}. Il gruppo ha deciso di dividerli per significato (\RifDecisione{VI11D4}): ciò che si scrive, ciò che si genera e ciò che viene da fuori.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{5.3cm}|X|}
+\hline
+\textbf{Cartella} & \textbf{Contenuto} \\ \hline
+\cod{docs/sorgenti/} & Si scrive solo qui \\ \hline
+\cod{\ \ documenti/} & \cod{norme\_di\_progetto/}, \cod{glossario/} (i tre glossari), poi Analisi dei Requisiti, Piano di Progetto, Piano di Qualifica e gli altri documenti \\ \hline
+\cod{\ \ verbali/} & \cod{verbali\_interni/}, \cod{verbali\_esterni/} \\ \hline
+\cod{\ \ diari\_di\_bordo/} & I \cod{.pptx} dei diari di bordo \\ \hline
+\cod{\ \ requisiti/} & Gli elementi YAML di Doorstop \\ \hline
+\cod{docs/compilati/} & Solo file generati \\ \hline
+\cod{\ \ documenti/}, \cod{verbali/} & PDF a specchio dei sorgenti, compilati dal runner, e firmati messi a mano \\ \hline
+\cod{\ \ requisiti/} & HTML prodotto da \cod{doorstop publish all docs/compilati/requisiti} \\ \hline
+\cod{\ \ diari\_di\_bordo/} & PDF dei \cod{.pptx}, se si aggiunge l'esportazione \\ \hline
+\cod{\ \ consegne/<consegna>/} & Copie congelate di ciò che si è consegnato \\ \hline
+\cod{docs/riferimenti/capitolati/} & Documenti ricevuti da fuori, a partire dai capitolati \\ \hline
+\end{tabularx}
+\end{center}
+
+I percorsi dei documenti sono scritti in più posti: le Norme (\cod{cnv:verbale}, \cod{cnv:voce}, \cod{cvs:compilati} e la tabella della struttura del repository), il runner dei documenti, il bot dei verbali, il controllo «Mosaico, documenti», il comando \cod{\textbackslash RifDecisione}, il README e il sito. Lo spostamento li cambia tutti insieme. I PDF già pubblicati contengono collegamenti ai percorsi vecchi (Glossario, verbali) e vanno ricompilati dopo lo spostamento.
+
+\subsection{Restyle del sito}
+Il sito legge i percorsi da \cod{assets/js/content.js}, che oggi punta a \cod{docs/compiled/}. Il gruppo ha deciso di rifarne l'impaginazione sui nuovi percorsi (\RifDecisione{VI11D5}), così che le sezioni del sito seguano le cartelle: documenti, verbali, diari di bordo, requisiti, consegne.
+
+\subsection{Creazione delle carte}
+Le azioni di questo verbale non hanno ancora una carta: ciascuna la riceve entro 24 ore, come vuole la Norma \cod{bur:decisioni}, e il suo numero sostituisce «da creare» nella tabella delle azioni. Ogni carta nasce con la corroborazione decisionale già scritta nella colonna corrispondente.
+
+% ==========================================
+% 4. DECISIONI
+% ==========================================
+\section{Decisioni}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.6cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+}
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endhead
+
+\hypertarget{VI11D1}{VI11D1}
+& Le decisioni scritte a mano nei verbali hanno un codice: \cod{V<M>D<N>} negli esterni, \cod{VI<M>D<N>} negli interni. Il codice non si riusa né si rinumera ed è un'ancora del PDF compilato.
+& Rendere ogni decisione raggiungibile con un collegamento stabile; distinguere verbali interni ed esterni, che hanno numerazioni separate. \\ \hline
+
+\hypertarget{VI11D2}{VI11D2}
+& Ogni carta ha il campo «Corroborazione decisionale» con i codici da cui nasce (decisione, ADR, norma, requisito); i verbali interni lo riportano nella colonna omonima.
+& Completare il cammino dal commit alla decisione motivata, tenendo OpenProject come fonte unica: il verbale copia la carta, non il contrario. \\ \hline
+
+\hypertarget{VI11D3}{VI11D3}
+& Le Norme di Progetto v1.0.1 recepiscono \RifDecisione{VI11D1} e \RifDecisione{VI11D2}, rendono le norme citabili per etichetta e aggiungono l'ADR 0032.
+& Una modifica al processo vale solo se scritta nelle Norme; il numero di una norma cambia quando se ne inserisce un'altra, l'etichetta no. \\ \hline
+
+\hypertarget{VI11D4}{VI11D4}
+& La cartella \cod{docs/} si divide in \cod{sorgenti/}, \cod{compilati/} e \cod{riferimenti/}, come nella tabella della Sezione 3.3; le Norme di Progetto passano in \cod{docs/sorgenti/documenti/norme\_di\_progetto/}.
+& Separare ciò che si scrive da ciò che si genera e da ciò che arriva da fuori, invece di dividere per formato; dare alle Norme un sorgente che il runner compila. \\ \hline
+
+\hypertarget{VI11D5}{VI11D5}
+& Il sito si reimpagina sui nuovi percorsi, con sezioni che seguono le cartelle.
+& Il sito legge i percorsi da \cod{content.js}: senza aggiornarlo, i collegamenti si rompono con lo spostamento. \\ \hline
+\end{longtable}
+
+% ==========================================
+% 5. AZIONI DA SVOLGERE (TO-DO)
+% ==========================================
+\section{Azioni da Svolgere (To-Do)}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{4.3cm}|
+>{\raggedright\arraybackslash}p{2.7cm}|
+>{\raggedright\arraybackslash}p{2.0cm}|
+>{\raggedright\arraybackslash}p{3.0cm}|
+}
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endhead
+
+da creare & Creare in OpenProject il campo «Corroborazione decisionale» e compilarlo sulle carte aperte & Amministratore & 2026-11-30 & \RifDecisione{VI11D2} \\ \hline
+da creare & Aggiungere \cod{\textbackslash RifDecisione} e la colonna «Corroborazione decisionale» al modello del verbale interno in Mosaico & Amministratore & 2026-11-30 & \RifDecisione{VI11D2} \\ \hline
+da creare & Verificare le Norme di Progetto v1.0.1 e approvarle & Verificatore, Responsabile & 2026-11-30 & \RifDecisione{VI11D3}, \cod{bur:approvazione} \\ \hline
+da creare & Verificare, approvare e pubblicare i verbali esterni 2 e 3 v1.0.1, e chiederne la firma a Var Group & Verificatore, Responsabile & 2026-11-30 & \RifDecisione{VI11D1}, \cod{crt:incontri} \\ \hline
+da creare & Aggiornare le Norme ai percorsi del nuovo layout (\cod{cnv:verbale}, \cod{cnv:voce}, \cod{cvs:compilati}, struttura del repository) & Amministratore & 2026-12-13 & \RifDecisione{VI11D4} \\ \hline
+da creare & Spostare \cod{docs/} nel nuovo layout; aggiornare runner dei documenti, bot dei verbali, controllo «Mosaico, documenti» e \cod{\textbackslash RifDecisione}; ricompilare i PDF con collegamenti ai percorsi vecchi & Amministratore & 2026-12-13 & \RifDecisione{VI11D4} \\ \hline
+da creare & Rifare l'impaginazione del sito e aggiornare \cod{content.js} e README sui nuovi percorsi & Programmatore & 2026-12-13 & \RifDecisione{VI11D5} \\ \hline
+da creare & Portare gli elementi Doorstop in \cod{docs/sorgenti/requisiti/} e pubblicarne l'HTML in \cod{docs/compilati/requisiti/} & Analista & 2026-12-13 & \RifDecisione{VI11D4} \\ \hline
+da creare & Redazione del Verbale Interno \#11 & Alex Singh & entro 24 ore & \cod{bur:verbale} \\ \hline
+da creare & Verifica del Verbale Interno \#11 & \dacompletare{Nome Cognome} & dopo la redazione & \cod{org:indipendenza} \\ \hline
+\end{longtable}
+
+% ==========================================
+% 6. PROSSIMA RIUNIONE
+% ==========================================
+\section{Prossima Riunione}
+\begin{itemize}
+    \item \textbf{Data:} 2026-11-30
+    \item \textbf{Ora:} \dacompletare{HH:MM}
+    \item \textbf{OdG preliminare:} riunione «Mosaico»: composizione dello sprint con le carte di questo verbale; ordine dello spostamento di \cod{docs/} rispetto al runner e al bot dei verbali.
+\end{itemize}
+
+\end{document}
