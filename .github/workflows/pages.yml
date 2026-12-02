@@ -1,0 +1,104 @@
+# Il sito su GitHub Pages: il CODICE sta nel repo privato del sito, i documenti in questo repo, che pubblica.
+# Il sito esce dal main. L'indirizzo resta quello di questo repo: i collegamenti già scritti nei PDF
+# (#nameddest=gls-… del Glossario) e quelli del sito (indirizzo delle Pages + percorso nel repo) non cambiano.
+#
+name: Sito (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "45 4 * * *" # ogni mattina (05:45 d'inverno): prende anche le modifiche del sito senza «Run workflow»
+
+permissions:
+  contents: read
+
+jobs:
+  costruisci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SITO_REPO: ${{ vars.SITO_REPO }}
+    steps:
+      - name: La configurazione
+        env:
+          HA_LA_CHIAVE: ${{ secrets.SITO_SSH_KEY != '' }}
+        run: |
+          if [ -z "$SITO_REPO" ]; then
+            echo "::error::manca la variabile SITO_REPO (Settings → Secrets and variables → Actions → Variables)"
+            exit 1
+          fi
+          if [ "$HA_LA_CHIAVE" != "true" ]; then
+            echo "::error::manca il segreto SITO_SSH_KEY (la chiave privata della deploy key del repo del sito)"
+            exit 1
+          fi
+
+      - uses: actions/checkout@v4
+        with:
+          path: principale
+          persist-credentials: false
+
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.SITO_REPO }}
+          ssh-key: ${{ secrets.SITO_SSH_KEY }}
+          path: sito
+          persist-credentials: false
+
+      - name: Il sito = i file del main + i file del sito
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          # i file versionati di un repo, uno per riga, in ordine; $2: quelli che non si pubblicano
+          elenca() { git -C "$1" ls-files -z | { grep -z -v -E "$2" || [ $? -eq 1 ]; } | tr '\0' '\n' | sort; }
+          elenca principale '^\.github/' > principale.txt
+          elenca sito '^(\.github/|\.gitignore$|\.gitattributes$|\.nojekyll$|README\.md$|CLAUDE\.md$|LICENSE$)' > sito.txt
+          if [ ! -s sito.txt ]; then
+            echo "::error::il repo del sito ($SITO_REPO) non ha file da pubblicare"
+            exit 1
+          fi
+          comuni=$(comm -12 principale.txt sito.txt)
+          if [ -n "$comuni" ]; then
+            echo "::error::$(printf '%s\n' "$comuni" | wc -l) percorsi stanno sia nel main sia nel sito: ognuno va in un repo solo"
+            printf '%s\n' "$comuni" | sed 's/^/  /'
+            exit 1
+          fi
+          mkdir _site
+          for r in principale sito; do
+            tr '\n' '\0' < "$r.txt" | tar -C "$r" --null --verbatim-files-from -T - -cf - | tar -C _site -xf -
+          done
+          if [ ! -f _site/index.html ]; then
+            echo "::error::nel sito da pubblicare manca index.html"
+            exit 1
+          fi
+          {
+            echo "### Il sito"
+            echo "- dal main ($(git -C principale rev-parse --short HEAD)): $(wc -l < principale.txt) file"
+            echo "- da $SITO_REPO ($(git -C sito rev-parse --short HEAD)): $(wc -l < sito.txt) file"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  pubblica:
+    if: github.event_name != 'pull_request'
+    needs: costruisci
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pagine.outputs.page_url }}
+    # una pubblicazione alla volta; quella in corso finisce
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: pagine
+        uses: actions/deploy-pages@v5
