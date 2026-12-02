@@ -1,36 +1,71 @@
-% Commit: Co-authored-by: ZiraelOneTwo <ZiraelOneTwo@users.noreply.github.com>; Closes OP#70.
-% Titolo: Design thinking con Var Group
+% Titolo: Cammino dal commit alla decisione e nuovo layout dei documenti
 \documentclass[a4paper, 11pt]{article}
 
-% --- PACCHETTI E CONFIGURAZIONE ---
+% --- PACCHETTI ---
 \usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 \usepackage[italian]{babel}
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{graphicx}
 \usepackage{tabularx}
+\usepackage{longtable}
 \usepackage{hyperref}
 \usepackage{fancyhdr}
 \usepackage{array}
 \usepackage{titlesec}
 \usepackage{xcolor}
-\usepackage{longtable}
 
+% --- CONFIGURAZIONE HEADER E FOOTER ---
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{Bit Crusher}
-\fancyhead[R]{Verbale Esterno N. 3}
+\fancyhead[R]{Verbale Interno N. 11}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 
+% Configurazione link indice
 \hypersetup{
     colorlinks=true,
     linkcolor=black,
     urlcolor=blue
 }
 
-% Nomi dei revisori per le firme (se non già definiti altrove)
-\providecommand{\revinterno}{Erik Giuliano}
-\providecommand{\revesterno}{Alessio Borghesi}
+% Dati da completare prima dell'approvazione (in rosso)
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+% Codice o percorso in monospazio, che va a capo dopo - / _ : (come nelle Norme)
+\ExplSyntaxOn
+\tl_new:N \l__vi_cod_tl
+\NewDocumentCommand{\cod}{m}
+  {
+    \tl_set:Nn \l__vi_cod_tl {#1}
+    \tl_replace_all:Nnn \l__vi_cod_tl { - } { -\allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { / } { /\allowbreak }
+    \tl_replace_all:NVn \l__vi_cod_tl \c_colon_str { \c_colon_str \allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { \_ } { \_\allowbreak }
+    \texttt { \tl_use:N \l__vi_cod_tl }
+  }
+\ExplSyntaxOff
+
+% ==========================================
+% \RifDecisione{codice}: collegamento a una decisione di un verbale
+% (Norme di Progetto, bur:colonnadecisionale e cnv:ancore; ADR 0032).
+%   \RifDecisione{V3D2}   -> Verbale_esterno_03.pdf#nameddest=V3D2
+%   \RifDecisione{VI10D1} -> Verbale_interno_10.pdf#nameddest=VI10D1
+% ==========================================
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
 
 \begin{document}
 
@@ -62,15 +97,15 @@
     \vspace{2cm}
     {\Huge \textbf{Verbale di Riunione}} \\
     \vspace{0.5cm}
-    {\Large Riunione Esterna \#3 (VarGroup)}
+    {\Large Riunione Interna \#11}
 
     \vspace{2cm}
     \begin{flushleft}
         \large
         \textbf{Gruppo:} Bit Crusher \\
         \textbf{Email:} bitcrusherteam@gmail.com \\
-        \textbf{Versione:} v1.1.0 \\
-        \textbf{Data della riunione:} 2026-11-23 \\
+        \textbf{Versione:} v0.1.0 \\
+        \textbf{Data della riunione:} 2026-11-28 \\
         \textbf{Data ultima modifica:} 28 Novembre 2026
     \end{flushleft}
     \vfill
@@ -85,351 +120,202 @@
 \vspace{0.5cm}
 \begin{center}
 \renewcommand{\arraystretch}{1.5}
-\begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{3.5cm}|X|}
+\begin{tabularx}{\textwidth}{|l|l|l|l|X|}
 \hline
 \textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
-1.1.0 & 2026-11-28 & Erik Giuliano & - & Approvazione per il rilascio finale. \\ \hline
-1.0.1 & 2026-11-28 & Alex Singh & Antonio Tufano & Codici delle decisioni resi ancore del PDF (Norme di Progetto, ADR 0032); riga del titolo per il sito; data dell'ultima modifica per esteso; sistemate la tabella dei partecipanti dell'azienda e le larghezze della tabella di tracciamento. \\ \hline
-1.0.0 & 2026-11-27 & Erik Giuliano & - & Approvazione per il rilascio pubblico. \\ \hline
-0.1.3 & 2026-11-27 & Alex Singh & Riccardo Pozzato & Sistemata l'identazione di alcune righe aventi accapo e lista di elementi non ordinata; inserita la nomenclatura "VMDN" per le decisioni. \\ \hline
-0.1.2 & 2026-11-27 & Alex Singh & Riccardo Pozzato & Integrate dagli appunti dell'incontro le informazioni usate come fonti nell'Analisi dei Requisiti (contesto d'uso, granularità, FinOps, LiteLLM, dichiarazioni da verificare); aggiunte le decisioni D11--D16; corretti refusi. \\ \hline
-0.1.1 & 2026-11-26 & Alexandru Mitu & Riccardo Pozzato & Sistemata la forma di alcuni punti per evitare ambiguità. \\ \hline
-0.1.0 & 2026-11-26 & Alexandru Mitu & Riccardo Pozzato & Prima stesura del verbale. \\ \hline
+0.1.0 & 2026-11-28 & Alex Singh & Pietro L. Acampora & Prima stesura: codici e corroborazione decisionale, Norme di Progetto v1.0.1, layout di \cod{docs/}, sito, azioni. \\ \hline
 \end{tabularx}
 \end{center}
 
 \newpage
+
+% ==========================================
+% INDICE
+% ==========================================
 \tableofcontents
 \newpage
 
-% ==================================================================
-% 1 Informazioni generali
-% ==================================================================
+% ==========================================
+% 1. INFORMAZIONI GENERALI
+% ==========================================
 \section{Informazioni Generali}
-
 \begin{itemize}
-  \item \textbf{Luogo/Piattaforma:} Presenza
-  \item \textbf{Data:} 2026-11-23
-  \item \textbf{Orario di inizio:} 15:00
-  \item \textbf{Orario di fine:} 17:00
-  \item \textbf{Responsabile:} Erik Giuliano
-  \item \textbf{Scriba:} Alexandru Mitu
+    \item \textbf{Luogo/Piattaforma:} Riunione Discord
+    \item \textbf{Data:} 2026-11-28
+    \item \textbf{Orario di inizio:} 16:30
+    \item \textbf{Orario di fine:} 17:30
+    \item \textbf{Responsabile:} Erik Giuliano
+    \item \textbf{Scriba:} Alex Singh
 \end{itemize}
 
 \vspace{0.5cm}
-\textbf{Partecipanti presenti:}
-\begin{center}
-\renewcommand{\arraystretch}{1.5}
-\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\textbf{Partecipanti presenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
 \hline
 \textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
 Alex Singh & 2148621 \\ \hline
-Riccardo Pozzato & 2147988 \\ \hline
-Alexandru Mitu & 2101083 \\ \hline
-Pietro Leonardo Acampora & 2146762 \\ \hline
-\end{tabularx}
-\end{center}
-
-\vspace{0.5cm}
-\textbf{Partecipanti assenti:}
-\begin{center}
-\renewcommand{\arraystretch}{1.5}
-\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
-\hline
-\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
-Antonio Tufano & 2137972 \\ \hline
 Marco Bollettin & 2147955 \\ \hline
 Erik Giuliano & 2138012 \\ \hline
 \end{tabularx}
-\end{center}
 
 \vspace{0.5cm}
-\textbf{Partecipanti per l'azienda:}
-\begin{center}
-\renewcommand{\arraystretch}{1.5}
-\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|}
+\textbf{Partecipanti assenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
 \hline
-\textbf{Nome e Cognome} \\ \hline
-Michele Massaro \\ \hline
-Laura Ferretti \\ \hline
-Alessio Borgheresi \\ \hline
-Federico Pivetta \\ \hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+Pietro Leonardo Acampora & 2146762 \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+Alexandru Mitu & 2101083 \\ \hline
+\end{tabularx}
+
+% ==========================================
+% 2. ORDINE DEL GIORNO
+% ==========================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+Gli argomenti previsti per la riunione odierna sono:
+\begin{enumerate}
+    \item Il cammino dal commit alla decisione motivata: codici delle decisioni e corroborazione decisionale delle carte.
+    \item Aggiornamento delle Norme di Progetto.
+    \item Nuovo layout della cartella \cod{docs/}.
+    \item Restyle del sito sui nuovi percorsi.
+    \item Creazione delle carte per le azioni.
+\end{enumerate}
+
+% ==========================================
+% 3. RESOCONTO DELLA RIUNIONE
+% ==========================================
+\newpage
+\section{Resoconto della Riunione}
+
+\subsection{Il cammino dal commit alla decisione motivata}
+Oggi un commit cita la sua carta (\cod{Refs OP\#n} o \cod{Closes OP\#n}), ma la carta non dice perché esiste: il collegamento con la decisione che l'ha originata resta nella memoria di chi era presente. Il gruppo ha deciso di completare il cammino così:
+\begin{center}
+commit \cod{Refs OP\#n} $\rightarrow$ carta \cod{OP\#n} $\rightarrow$ campo «Corroborazione decisionale» $\rightarrow$ decisione nel verbale, con la sua motivazione
+\end{center}
+
+Ogni decisione scritta a mano in un verbale riceve un codice unico nel progetto: \cod{V<M>D<N>} nei verbali esterni e \cod{VI<M>D<N>} in quelli interni, dove \cod{M} è il numero del verbale e \cod{N} quello della decisione (\RifDecisione{VI11D1}). I due prefissi servono perché verbali interni ed esterni hanno numerazioni separate: senza, \cod{V3D2} potrebbe indicare due decisioni diverse. Un numero di decisione non si riusa e non si rinumera; il codice vale dalla pubblicazione, che fissa il numero del verbale.
+
+Il codice è anche un'ancora del PDF compilato: un collegamento \cod{...Verbale\_esterno\_03.pdf\#nameddest=V3D2} apre il verbale sulla decisione. I collegamenti puntano al PDF compilato e non al firmato, che, essendo messo a mano, può non conservare le ancore. I verbali esterni 2 e 3 hanno già codici e ancore nella versione 1.0.1.
+
+La carta dichiara la propria origine in un campo nuovo di OpenProject, «Corroborazione decisionale», con uno o più codici: decisione di un verbale esterno o interno, ADR, etichetta di una norma o identificativo di un requisito (\RifDecisione{VI11D2}). Il campo è distinto da «Corroborazione», che resta la forma di verifica del lavoro: il primo risponde a «perché si fa», il secondo a «come sapremo che è fatto bene». I verbali interni riportano il campo nella colonna «Corroborazione decisionale» della tabella delle azioni, con il comando \cod{\textbackslash RifDecisione}, come in questo verbale. La fonte resta la carta: la colonna la copia.
+
+\subsection{Aggiornamento delle Norme di Progetto}
+Le modifiche di processo valgono solo se verbalizzate e scritte nelle Norme. La versione 1.0.1 delle Norme di Progetto (\RifDecisione{VI11D3}) recepisce le decisioni precedenti:
+\begin{itemize}
+    \item \cod{bur:decisioni}: codici \cod{V<M>D<N>} e \cod{VI<M>D<N>}, numerazione stabile, decisioni revocate che restano con «revocata da»;
+    \item \cod{cnv:ancore}: codici come ancore del PDF compilato; il verbale esterno 1, che esiste solo firmato, si cita senza ancora; i verbali interni già pubblicati non si riscrivono;
+    \item \cod{org:corrdecisionale} e \cod{bur:colonnadecisionale}: campo della carta, tabella dei codici e colonna nei verbali interni;
+    \item ogni norma ha un'ancora con la propria etichetta, stampata alla fine della norma: fuori dalle Norme una norma si cita per etichetta (es.\ \cod{org:fatto}), perché il numero cambia quando si inserisce una norma;
+    \item \cod{bur:tracciamento}: la fonte di un requisito che viene da un incontro è il codice \cod{V<M>D<N>};
+    \item ADR 0032, che raccoglie queste decisioni.
+\end{itemize}
+Restano da definire il bloccante di Mosaico per la corroborazione decisionale mancante e la scrittura della colonna da parte della Conferma, segnati nelle Norme come punti aperti.
+
+\subsection{Nuovo layout della cartella docs/}
+L'attuale \cod{docs/} divide i file per formato (\cod{tex/}, \cod{compiled/}, \cod{pptx/}), e le Norme di Progetto stanno fra i modelli in \cod{assets/latex\_templates/}. Il gruppo ha deciso di dividerli per significato (\RifDecisione{VI11D4}): ciò che si scrive, ciò che si genera e ciò che viene da fuori.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{5.3cm}|X|}
+\hline
+\textbf{Cartella} & \textbf{Contenuto} \\ \hline
+\cod{docs/sorgenti/} & Si scrive solo qui \\ \hline
+\cod{\ \ documenti/} & \cod{norme\_di\_progetto/}, \cod{glossario/} (i tre glossari), poi Analisi dei Requisiti, Piano di Progetto, Piano di Qualifica e gli altri documenti \\ \hline
+\cod{\ \ verbali/} & \cod{verbali\_interni/}, \cod{verbali\_esterni/} \\ \hline
+\cod{\ \ diari\_di\_bordo/} & I \cod{.pptx} dei diari di bordo \\ \hline
+\cod{\ \ requisiti/} & Gli elementi YAML di Doorstop \\ \hline
+\cod{docs/compilati/} & Solo file generati \\ \hline
+\cod{\ \ documenti/}, \cod{verbali/} & PDF a specchio dei sorgenti, compilati dal runner, e firmati messi a mano \\ \hline
+\cod{\ \ requisiti/} & HTML prodotto da \cod{doorstop publish all docs/compilati/requisiti} \\ \hline
+\cod{\ \ diari\_di\_bordo/} & PDF dei \cod{.pptx}, se si aggiunge l'esportazione \\ \hline
+\cod{\ \ consegne/<consegna>/} & Copie congelate di ciò che si è consegnato \\ \hline
+\cod{docs/riferimenti/capitolati/} & Documenti ricevuti da fuori, a partire dai capitolati \\ \hline
 \end{tabularx}
 \end{center}
 
-% ==================================================================
-% 2 Ordine del giorno
-% ==================================================================
-\vspace{0.5cm}
-\section{Ordine del Giorno}
+I percorsi dei documenti sono scritti in più posti: le Norme (\cod{cnv:verbale}, \cod{cnv:voce}, \cod{cvs:compilati} e la tabella della struttura del repository), il runner dei documenti, il bot dei verbali, il controllo «Mosaico, documenti», il comando \cod{\textbackslash RifDecisione}, il README e il sito. Lo spostamento li cambia tutti insieme. I PDF già pubblicati contengono collegamenti ai percorsi vecchi (Glossario, verbali) e vanno ricompilati dopo lo spostamento.
 
-I punti da coprire durante la riunione sono:
-\begin{enumerate}
-  \item Requisiti del caching semantico
-  \item Sicurezza e controllo degli accessi
-  \item Amministrazione della cache
-  \item Prestazioni e obiettivi di risparmio e accuratezza
-  \item Funzionalità opzionali e sviluppi futuri
-\end{enumerate}
+\subsection{Restyle del sito}
+Il sito legge i percorsi da \cod{assets/js/content.js}, che oggi punta a \cod{docs/compiled/}. Il gruppo ha deciso di rifarne l'impaginazione sui nuovi percorsi (\RifDecisione{VI11D5}), così che le sezioni del sito seguano le cartelle: documenti, verbali, diari di bordo, requisiti, consegne.
 
-% ==================================================================
-% 3 Resoconto
-% ==================================================================
-\vspace{0.5cm}
-\section{Resoconto della Riunione}
+\subsection{Creazione delle carte}
+Le azioni di questo verbale non hanno ancora una carta: ciascuna la riceve entro 24 ore, come vuole la Norma \cod{bur:decisioni}, e il suo numero sostituisce «da creare» nella tabella delle azioni. Ogni carta nasce con la corroborazione decisionale già scritta nella colonna corrispondente.
 
-La riunione ha riguardato il Design Thinking, con l'obiettivo di definire le feature principali e opzionali del progetto tenendo conto dei requisiti in termini di prestazioni e sicurezza. Sono stati affrontati gli argomenti semi-prefissati, ottenendo indicazioni utili per procedere con l'identificazione dei casi d'uso e l'analisi dei requisiti.
-
-\subsection{Punto 1: Caching semantico}
-L'azienda ha descritto il contesto d'uso:\begin{itemize}
-    \item gli utenti lavorano con l'agente di Anthropic nell'applicativo \textbf{Claude}, che è l'ambiente su cui il gruppo deve concentrarsi;
-    \item le richieste usano gli endpoint di LiteLLM: \textbf{tutto il traffico passa da LiteLLM}, e le funzionalità del progetto si appoggiano a quelle che LiteLLM già offre.
-\end{itemize}
-L'azienda ha illustrato le caratteristiche richieste per il meccanismo di caching semantico:\begin{itemize}
-    \item il caching deve essere \textbf{selettivo}, ovvero abilitabile o disabilitabile per singolo \textbf{team} o singolo \textbf{utente};
-    \item il caching si applica \textbf{solo al primo turno} della conversazione (one-shot prompt); le conversazioni a più turni sono affidate a un altro gruppo;
-    \item il gruppo deve individuare \textbf{dove si può ottimizzare il reasoning} nei prompt one-shot e produrne un elenco; l'azienda ha indicato skill e tool come aree candidate, osservando che il loro uso richiede molti passaggi.
-\end{itemize}
-Il flusso di funzionamento atteso prevede che l'utente ponga una domanda all'agente e che il sistema stabilisca, per ciascuna richiesta, se:\begin{enumerate}
-    \item la risposta è cachabile;
-    \item la risposta è già presente in cache;
-    \item è opportuno saltare del tutto le ottimizzazioni.
-\end{enumerate}
-
-\subsection{Punto 2: Sicurezza e controllo degli accessi}
-
-L'azienda ha posto particolare enfasi sul rispetto dei permessi di accesso ai dati. La cache \textbf{non deve mai servire risposte basate su dati non accessibili all'utente richiedente}. Per esempio, un elemento salvato in cache appartenente strettamente al team HR, come dettagli contrattuali altrui, non deve poter essere restituito a un utente di un altro reparto, che può accedere solo al proprio profilo.
-\newline Al contrario, la cache può essere condivisa tra reparti diversi se riguarda informazioni comuni - ad esempio, se sia un membro HR sia uno sviluppatore chiedono se il ruolo di sviluppatore rientri nel CCNL Commercio, la risposta può essere riutilizzata dalla cache, trattandosi di una policy generale e non di un dato individuale.
-\newline Ulteriori precisazioni:
-\begin{itemize}
-    \item una domanda identica può avere risposte diverse per utenti diversi, perché non tutti accedono agli stessi dati privati (gating): in questi casi la risposta \textbf{non va cachata};
-    \item quando cambiano le informazioni interne su cui si basa una risposta, cambia anche ciò che si può riutilizzare dalla cache (per deprecazione).
-\end{itemize}
-
-\subsection{Punto 3: Retention e amministrazione della cache}
-
-Sono stati discussi i requisiti relativi alla gestione del ciclo di vita degli elementi in cache:
-\begin{itemize}
-    \item ogni elemento cachato deve avere un \textbf{retention time}, verificabile alla fine del flusso in produzione;
-    \item deve esistere un \textbf{amministratore della cache} in grado di far scadere gli elementi o di prolungarne la retention, così da poter eliminare eventuali dati sensibili finiti in cache;
-    \item quando l'amministratore disattiva il caching per un team o un utente, la sua scelta prevale su quella dell'utente; l'amministratore non può invece attivarlo al posto dell'utente;
-    \item deve essere visibile la \textbf{confidenza} con cui un elemento in cache è stato valutato come contenente o meno dati sensibili;
-    \item le domande di natura non permanente (ad esempio ``che tempo fa oggi'') \textbf{non devono essere cachate}, oppure devono essere mantenute con una retention molto bassa, pari a un giorno o inferiore.
-\end{itemize}
-
-\subsection{Punto 4: Prestazioni e obiettivi di risparmio e accuratezza}
-
-L'azienda ha indicato i vincoli prestazionali e gli obiettivi da perseguire:
-\begin{itemize}
-    \item il sistema non deve introdurre un ritardo superiore a \textbf{500\,ms} rispetto al tempo di generazione normale delle richieste;
-    \item non è richiesto un risparmio totale (100\%), ma la soluzione deve bilanciare il compromesso tra risparmio e accuratezza. L'azienda ha precisato che un risparmio del \textbf{50\%} è considerato più che buono, purché l'accuratezza si mantenga alta (\textbf{$\geq$ 80\%}). In un altro passaggio è stato indicato l'obiettivo di \textbf{90 risposte corrette su 100}: il valore va confermato con l'azienda (\hyperlink{V3D15}{V3D15});
-    \item una risposta riutilizzata che non c'entra con la domanda è inutile, mentre una risposta imprecisa ma pertinente fa meno danni; l'azienda chiede di individuare il punto di equilibrio sulla curva tra costo e precisione;
-    \item per stimare la confidenza e calibrare le soglie è stato suggerito un \textbf{lettore in ombra}, che valuta cosa riutilizzerebbe senza servirlo all'utente;
-    \item l'azienda richiede \textbf{continuità del servizio}: il caching è un processo di supporto e non deve impedire alle richieste di ricevere risposta.
-\end{itemize}
-
-\subsection{Punto 5: Dashboard di monitoraggio}
-
-È stato richiesto che la dashboard consenta di comprendere \textbf{se le ottimizzazioni funzionano} e se il loro beneficio si manifesta solo per determinate categorie di utenti.
-\newline Per la parte FinOps l'azienda ha precisato che:
-\begin{itemize}
-    \item il monitoraggio dei costi spetta al ruolo di \textbf{amministratore di LiteLLM}, che è quindi il fruitore della dashboard FinOps; parte del tracciamento del budget avviene già in LiteLLM;
-    \item per l'utente il dato sul risparmio è accessorio;
-    \item le dimensioni di attribuzione dei costi sono \textbf{utente} e \textbf{team}; organizzazione e progetto sono escluse, perché richiederebbero una configurazione manuale che l'azienda non vuole; la multi-tenancy non è stata richiesta esplicitamente;
-    \item con ``near real-time'' l'azienda intende dati aggiornati \textbf{entro un giorno}.
-\end{itemize}
-
-\subsection{Punto 6: Interfaccia utente}
-
-L'azienda ha richiesto che sia \textbf{immediatamente visibile} all'utente se una risposta proviene dalla cache. È stata suggerita l'aggiunta all'inizio o alla fine del messaggio di un'indicazione del tipo ``Risposta ottenuta dalla Cache''.
-
-\subsection{Punto 7: Funzionalità opzionali e sviluppi futuri}
-
-Sono state individuate alcune funzionalità da considerare opzionali o da valutare in un secondo momento:
-\begin{itemize}
-    \item \textbf{Ottimizzazione di singole parti dell'attività dell'agente}, e non solo dell'intero prompt. Un esempio è la riduzione delle skill valutabili in funzione della domanda, in modo da utilizzare meno contesto e ridurre il lavoro di reasoning. L'azienda ha consigliato di valutare l'impiego di una \textbf{RAG} per selezionare skill e tool nel flusso agentico; l'argomento resta da approfondire da parte del gruppo.
-    \item \textbf{Riuso di parti di reasoning}: l'azienda ha suggerito di comporre nuovi ragionamenti a partire da parti di reasoning già in cache. La fattibilità resta da verificare da parte del gruppo.
-    \item \textbf{Rigenerazione della risposta} da parte dell'utente, ad esempio tramite un messaggio che segnali che la risposta è stata generata dal sistema e inviti a rigenerarla qualora non fosse soddisfacente. L'azienda ha indicato questa funzionalità come \textbf{sviluppo futuro}.
-    \item \textbf{Integrazione della gestione della cache nella dashboard di LiteLLM}. L'azienda l'ha indicata come soluzione ideale, poiché l'amministratore della cache coinciderebbe con l'amministratore di LiteLLM e le ACL risulterebbero già configurate.
-    \item \textbf{Integrazione della dashboard FinOps in LiteLLM}, indicata anch'essa come utile ma opzionale.
-\end{itemize}
-
-\subsection{Punto 8: Informazioni e vincoli generali (LiteLLM)}
-
-L'azienda ha fornito le seguenti informazioni di contesto e vincoli:
-\begin{itemize}
-    \item \textbf{LiteLLM non è obbligatorio}. Il gruppo dovrà verificare se la piattaforma impone limitazioni che interferiscono con il progetto; va sostituita solo se le limitazioni sono strutturali, e l'azienda preferisce mantenerla. Il \textbf{fork} è ammesso ed è modificabile; la versione di riferimento è la \textbf{v1.106.7}.
-    \item La \textbf{suddivisione dei dati aziendali in rank} (gold, silver, ecc.) \textbf{non è pertinente} al progetto.
-    \item L'azienda può condividere con il gruppo un \textbf{ambiente di sviluppo} con la versione dev del proprio fork di LiteLLM.
-\end{itemize}
-Per quanto riguarda le funzionalità di LiteLLM, l'azienda ha precisato che:
-\begin{itemize}
-    \item vengono registrate tutte le attività dell'agente, non solo i messaggi ma anche le chiamate a server MCP e simili;
-    \item per ogni log sono disponibili il mittente, il tipo di chiamata e il modello utilizzato;
-    \item la gestione è organizzata per team: ogni team comprende più persone, con allocazione di budget per persona e per scope.
-\end{itemize}
-
-\subsection{Punto 9: Dichiarazioni dell'azienda da verificare}
-
-Il gruppo registra due affermazioni dell'azienda che non sono supportate da dati e che non vanno usate come requisiti finché non sono verificate:
-\begin{itemize}
-    \item la stima dell'80\% di richieste ridondanti riportata nel capitolato non deriva da dati empirici;
-    \item secondo l'azienda i propri dati si prestano poco all'addestramento su coppie domanda-risposta, ma non è stata fornita evidenza a supporto.
-\end{itemize}
-
-% ==================================================================
-% 4 Conclusioni
-% ==================================================================
-\section{Conclusioni}
-
-La riunione ha permesso di definire i requisiti principali del sistema di caching semantico (selettività, sicurezza degli accessi, retention e amministrazione, prestazioni, dashboard e indicazione in interfaccia) e di distinguere le funzionalità opzionali o future da quelle essenziali. Restano da approfondire dettagli come l'utilizzo della RAG per l'ottimizzazione delle singole parti dell'attività dell'agente o verificare eventuali vincoli imposti da LiteLLM, anche in vista di un'integrazione con la sua dashboard.
-\newline
-La riunione si è conclusa alle ore 17:00. L'incontro si è rivelato utile per delimitare lo scope del progetto e orientare l'analisi dei requisiti.
-
-\subsection*{Tabella di tracciamento}
+% ==========================================
+% 4. DECISIONI
+% ==========================================
+\section{Decisioni}
 \renewcommand{\arraystretch}{1.4}
-
 \begin{longtable}{|
->{\raggedright\arraybackslash}p{1.5cm}|
->{\raggedright\arraybackslash}p{3.6cm}|
->{\raggedright\arraybackslash}p{3.5cm}|
->{\raggedright\arraybackslash}p{2.6cm}|
->{\raggedright\arraybackslash}p{2.6cm}|
+>{\raggedright\arraybackslash}p{1.6cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
 }
 \hline
-\textbf{Codice} &
-\textbf{Decisione} &
-\textbf{Azione associata} &
-\textbf{Assegnatario in OpenProject} &
-\textbf{Scadenza} \\ \hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
 \endfirsthead
-
 \hline
-\textbf{Codice} &
-\textbf{Decisione} &
-\textbf{Azione associata} &
-\textbf{Assegnatario in OpenProject} &
-\textbf{Scadenza} \\ \hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
 \endhead
 
-\hypertarget{V3D1}{V3D1}
-& Caching selettivo per team/utente, applicato solo al primo turno
-& Formalizzare i requisiti funzionali del caching e del flusso decisionale (cachabile / già in cache / skip)
-& Analista/i
-& 2026-12-13 \\ \hline
+\hypertarget{VI11D1}{VI11D1}
+& Le decisioni scritte a mano nei verbali hanno un codice: \cod{V<M>D<N>} negli esterni, \cod{VI<M>D<N>} negli interni. Il codice non si riusa né si rinumera ed è un'ancora del PDF compilato.
+& Rendere ogni decisione raggiungibile con un collegamento stabile; distinguere verbali interni ed esterni, che hanno numerazioni separate. \\ \hline
 
-\hypertarget{V3D2}{V3D2}
-& La cache non serve mai dati non accessibili all'utente; le risposte soggette a gating non vengono cachate
-& Tradurre il vincolo in requisiti di sicurezza e individuare i casi di gating da escludere
-& Analista/i
-& 2026-12-13 \\ \hline
+\hypertarget{VI11D2}{VI11D2}
+& Ogni carta ha il campo «Corroborazione decisionale» con i codici da cui nasce (decisione, ADR, norma, requisito); i verbali interni lo riportano nella colonna omonima.
+& Completare il cammino dal commit alla decisione motivata, tenendo OpenProject come fonte unica: il verbale copia la carta, non il contrario. \\ \hline
 
-\hypertarget{V3D3}{V3D3}
-& Retention time per elemento, admin della cache, visibilità della confidenza sui dati sensibili, nessuna cache (o retention $\leq$ 1 giorno) per domande non permanenti
-& Definire i requisiti di retention e amministrazione della cache
-& Analista/i
-& 2026-12-13 \\ \hline
+\hypertarget{VI11D3}{VI11D3}
+& Le Norme di Progetto v1.0.1 recepiscono \RifDecisione{VI11D1} e \RifDecisione{VI11D2}, rendono le norme citabili per etichetta e aggiungono l'ADR 0032.
+& Una modifica al processo vale solo se scritta nelle Norme; il numero di una norma cambia quando se ne inserisce un'altra, l'etichetta no. \\ \hline
 
-\hypertarget{V3D4}{V3D4}
-& Ritardo massimo di 500\,ms; obiettivo di risparmio del 50\% con accuratezza $\geq$ 80\%
-& Inserire i valori come requisiti non funzionali misurabili e definire le metriche di verifica
-& Analista/i
-& 2026-12-13 \\ \hline
-
-\hypertarget{V3D5}{V3D5}
-& Dashboard per valutare l'efficacia delle ottimizzazioni, anche per categoria di utenti
-& Definire le metriche e le segmentazioni da mostrare in dashboard
-& Analista/i
-& 2026-12-13 \\ \hline
-
-\hypertarget{V3D6}{V3D6}
-& Indicazione visibile all'utente quando la risposta proviene dalla cache
-& Formalizzare il requisito di interfaccia
-& Analista/i
-& 2026-12-13 \\ \hline
-
-\hypertarget{V3D7}{V3D7}
-& LiteLLM non obbligatorio, fork ammesso; rank (gold, silver, ecc.) fuori dal perimetro
-& Analizzare LiteLLM per individuare eventuali vincoli o blocchi; escludere i rank dall'analisi dei requisiti
-& Analista/i
-& Prima della scelta tecnologica \\ \hline
-
-\hypertarget{V3D8}{V3D8}
-& Integrazione con la dashboard di LiteLLM indicata come soluzione ideale
-& Valutare la fattibilità dell'integrazione e confrontarla con una dashboard dedicata
-& Analista/i
-& Prima della scelta tecnologica \\ \hline
-
-\hypertarget{V3D9}{V3D9}
-& Ottimizzazione di singole parti dell'agente (RAG consigliata) come funzionalità opzionale
-& Approfondire l'uso di una RAG e valutare se includere la funzionalità nel perimetro
-& Analista/i
-& Da definire, dopo la prima bozza dei requisiti completi \\ \hline
-
-\hypertarget{V3D10}{V3D10}
-& Rigenerazione della risposta indicata come sviluppo futuro opzionale
-& Registrare la funzionalità come fuori perimetro/futura nell'analisi dei requisiti
-& Analista/i
-& 2026-12-13 \\ \hline
-
-\hypertarget{V3D11}{V3D11}
-& Client Claude con tutto il traffico tramite LiteLLM; fork modificabile alla versione v1.106.7
-& Verificare come l'applicativo Claude si collega a LiteLLM e i vincoli della v1.106.7; richiedere l'accesso all'ambiente di sviluppo condiviso
-& Analista/i, Responsabile
-& Prima della scelta tecnologica \\ \hline
-
-\hypertarget{V3D12}{V3D12}
-& Costi attribuiti per utente e team; organizzazione e progetto esclusi
-& Aggiornare requisiti FinOps e glossario, segnalando la modifica rispetto al capitolato
-& Analista/i
-& Da definire \\ \hline
-
-\hypertarget{V3D13}{V3D13}
-& Dashboard FinOps per l'amministratore di LiteLLM, con dati aggiornati entro un giorno
-& Formalizzare i requisiti FinOps e il ritardo massimo di aggiornamento
-& Analista/i
-& 2026-12-13 \\ \hline
-
-\hypertarget{V3D14}{V3D14}
-& Lettore in ombra per la calibrazione; continuità del servizio anche con la cache non disponibile
-& Formalizzare i requisiti corrispondenti
-& Analista/i
-& 2026-12-13 \\ \hline
-
-\hypertarget{V3D15}{V3D15}
-& Soglia di accuratezza da confermare (80\% oppure 90 su 100)
-& Chiedere all'azienda una conferma scritta del valore
-& Responsabile
-& Prima dell'approvazione dell'AdR \\ \hline
-
-\hypertarget{V3D16}{V3D16}
-& Elenco delle aree in cui ottimizzare il reasoning nei prompt one-shot
-& Chiarire con l'azienda se è un documento da consegnare o una funzione del prodotto
-& Responsabile
-& 2026-12-13 \\ \hline
+\hypertarget{VI11D4}{VI11D4}
+& La cartella \cod{docs/} si divide in \cod{sorgenti/}, \cod{compilati/} e \cod{riferimenti/}, come nella tabella della Sezione 3.3; le Norme di Progetto passano in \cod{docs/sorgenti/documenti/norme\_di\_progetto/}.
+& Separare ciò che si scrive da ciò che si genera e da ciò che arriva da fuori, invece di dividere per formato; dare alle Norme un sorgente che il runner compila. \\ \hline
 
 \end{longtable}
 
-% ==================================================================
-% 5 Firme
-% ==================================================================
-\section{Firme dei Rappresentanti della Riunione}
+% ==========================================
+% 5. AZIONI DA SVOLGERE (TO-DO)
+% ==========================================
+\section{Azioni da Svolgere (To-Do)}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{4.3cm}|
+>{\raggedright\arraybackslash}p{2.7cm}|
+>{\raggedright\arraybackslash}p{2.0cm}|
+>{\raggedright\arraybackslash}p{3.0cm}|
+}
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endhead
 
-\vspace{2.5cm}
+OP\#72 & Creare in OpenProject il campo «Corroborazione decisionale» e compilarlo sulle carte aperte & Amministratore & 2026-11-30 & \RifDecisione{VI11D1}, \RifDecisione{VI11D2} \\ \hline
+OP\#73 & Verificare le Norme di Progetto v1.0.1 e approvarle & Verificatore, Responsabile & 2026-11-30 & \RifDecisione{VI11D3}, \cod{bur:approvazione} \\ \hline
+OP\#74 & Aggiornare le Norme ai percorsi del nuovo layout (\cod{cnv:verbale}, \cod{cnv:voce}, \cod{cvs:compilati}, struttura del repository) & Amministratore & 2026-12-13 & \RifDecisione{VI11D4} \\ \hline
+OP\#70 & Redazione del Verbale Interno \#11 & Alex Singh & entro 24 ore & \cod{bur:verbale} \\ \hline
+OP\#71 & Verifica del Verbale Interno \#11 & Pietro L. Acampora & dopo la redazione & \cod{org:indipendenza} \\ \hline
+\end{longtable}
 
-\noindent
-\begin{minipage}[t]{0.45\textwidth}
-  \centering
-  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
-  \textbf{Revisore interno}\\
-  \revinterno
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.45\textwidth}
-  \centering
-  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
-  \textbf{Revisore esterno}\\
-  \revesterno
-\end{minipage}
+% ==========================================
+% 6. PROSSIMA RIUNIONE
+% ==========================================
+\section{Prossima Riunione}
+\begin{itemize}
+    \item \textbf{Data:} 2026-11-30
+    \item \textbf{Ora:} 17:30
+    \item \textbf{OdG preliminare:} riunione «Mosaico»: composizione dello sprint con le carte di questo verbale; ordine dello spostamento di \cod{docs/} rispetto al runner e al bot dei verbali.
+\end{itemize}
 
 \end{document}
