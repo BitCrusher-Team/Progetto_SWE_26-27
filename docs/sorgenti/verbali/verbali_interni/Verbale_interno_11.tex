@@ -1,6 +1,4 @@
 % Titolo: Cammino dal commit alla decisione e nuovo layout dei documenti
-% Commit: Refs OP#70, Refs OP#71
-% Commit: Co-Authored-by: hipietro <hipietro@users.noreply.github.com>
 \documentclass[a4paper, 11pt]{article}
 
 % --- PACCHETTI ---
@@ -107,7 +105,7 @@
         \textbf{Gruppo:} Bit Crusher \\
         \textbf{Email:} bitcrusherteam@gmail.com \\
         \textbf{Versione:} v0.1.0 \\
-        \textbf{Data della riunione:} \dacompletare{AAAA-MM-GG} \\
+        \textbf{Data della riunione:} 2026-11-28 \\
         \textbf{Data ultima modifica:} 28 Novembre 2026
     \end{flushleft}
     \vfill
@@ -125,7 +123,7 @@
 \begin{tabularx}{\textwidth}{|l|l|l|l|X|}
 \hline
 \textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
-0.1.0 & 2026-11-28 & Alex Singh & \dacompletare{Nome Cognome} & Prima stesura: codici e corroborazione decisionale, Norme di Progetto v1.0.1, layout di \cod{docs/}, sito, azioni. \\ \hline
+0.1.0 & 2026-11-28 & Alex Singh & Pietro L. Acampora & Prima stesura: codici e corroborazione decisionale, Norme di Progetto v1.0.1, layout di \cod{docs/}, sito, azioni. \\ \hline
 \end{tabularx}
 \end{center}
 
@@ -142,10 +140,10 @@
 % ==========================================
 \section{Informazioni Generali}
 \begin{itemize}
-    \item \textbf{Luogo/Piattaforma:} \dacompletare{Riunione Discord}
-    \item \textbf{Data:} \dacompletare{AAAA-MM-GG}
-    \item \textbf{Orario di inizio:} \dacompletare{HH:MM}
-    \item \textbf{Orario di fine:} \dacompletare{HH:MM}
+    \item \textbf{Luogo/Piattaforma:} Riunione Discord
+    \item \textbf{Data:} 2026-11-28
+    \item \textbf{Orario di inizio:} 16:30
+    \item \textbf{Orario di fine:} 17:30
     \item \textbf{Responsabile:} Erik Giuliano
     \item \textbf{Scriba:} Alex Singh
 \end{itemize}
@@ -158,7 +156,8 @@
 \hline
 \textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
 Alex Singh & 2148621 \\ \hline
-\dacompletare{Nome Cognome} & \dacompletare{Matricola} \\ \hline
+Marco Bollettin & 2147955 \\ \hline
+Erik Giuliano & 2138012 \\ \hline
 \end{tabularx}
 
 \vspace{0.5cm}
@@ -168,7 +167,10 @@ Alex Singh & 2148621 \\ \hline
 \begin{tabularx}{0.8\textwidth}{|X|c|}
 \hline
 \textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
-\dacompletare{Nome Cognome} & \dacompletare{Matricola} \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+Pietro Leonardo Acampora & 2146762 \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+Alexandru Mitu & 2101083 \\ \hline
 \end{tabularx}
 
 % ==========================================
@@ -278,9 +280,6 @@ Le azioni di questo verbale non hanno ancora una carta: ciascuna la riceve entro
 & La cartella \cod{docs/} si divide in \cod{sorgenti/}, \cod{compilati/} e \cod{riferimenti/}, come nella tabella della Sezione 3.3; le Norme di Progetto passano in \cod{docs/sorgenti/documenti/norme\_di\_progetto/}.
 & Separare ciò che si scrive da ciò che si genera e da ciò che arriva da fuori, invece di dividere per formato; dare alle Norme un sorgente che il runner compila. \\ \hline
 
-\hypertarget{VI11D5}{VI11D5}
-& Il sito si reimpagina sui nuovi percorsi, con sezioni che seguono le cartelle.
-& Il sito legge i percorsi da \cod{content.js}: senza aggiornarlo, i collegamenti si rompono con lo spostamento. \\ \hline
 \end{longtable}
 
 % ==========================================
@@ -302,16 +301,11 @@ Le azioni di questo verbale non hanno ancora una carta: ciascuna la riceve entro
 \textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
 \endhead
 
-da creare & Creare in OpenProject il campo «Corroborazione decisionale» e compilarlo sulle carte aperte & Amministratore & 2026-11-30 & \RifDecisione{VI11D2} \\ \hline
-da creare & Aggiungere \cod{\textbackslash RifDecisione} e la colonna «Corroborazione decisionale» al modello del verbale interno in Mosaico & Amministratore & 2026-11-30 & \RifDecisione{VI11D2} \\ \hline
-da creare & Verificare le Norme di Progetto v1.0.1 e approvarle & Verificatore, Responsabile & 2026-11-30 & \RifDecisione{VI11D3}, \cod{bur:approvazione} \\ \hline
-da creare & Verificare, approvare e pubblicare i verbali esterni 2 e 3 v1.0.1, e chiederne la firma a Var Group & Verificatore, Responsabile & 2026-11-30 & \RifDecisione{VI11D1}, \cod{crt:incontri} \\ \hline
-da creare & Aggiornare le Norme ai percorsi del nuovo layout (\cod{cnv:verbale}, \cod{cnv:voce}, \cod{cvs:compilati}, struttura del repository) & Amministratore & 2026-12-13 & \RifDecisione{VI11D4} \\ \hline
-da creare & Spostare \cod{docs/} nel nuovo layout; aggiornare runner dei documenti, bot dei verbali, controllo «Mosaico, documenti» e \cod{\textbackslash RifDecisione}; ricompilare i PDF con collegamenti ai percorsi vecchi & Amministratore & 2026-12-13 & \RifDecisione{VI11D4} \\ \hline
-da creare & Rifare l'impaginazione del sito e aggiornare \cod{content.js} e README sui nuovi percorsi & Programmatore & 2026-12-13 & \RifDecisione{VI11D5} \\ \hline
-da creare & Portare gli elementi Doorstop in \cod{docs/sorgenti/requisiti/} e pubblicarne l'HTML in \cod{docs/compilati/requisiti/} & Analista & 2026-12-13 & \RifDecisione{VI11D4} \\ \hline
-da creare & Redazione del Verbale Interno \#11 & Alex Singh & entro 24 ore & \cod{bur:verbale} \\ \hline
-da creare & Verifica del Verbale Interno \#11 & \dacompletare{Nome Cognome} & dopo la redazione & \cod{org:indipendenza} \\ \hline
+OP\#72 & Creare in OpenProject il campo «Corroborazione decisionale» e compilarlo sulle carte aperte & Amministratore & 2026-11-30 & \RifDecisione{VI11D1}, \RifDecisione{VI11D2} \\ \hline
+OP\#73 & Verificare le Norme di Progetto v1.0.1 e approvarle & Verificatore, Responsabile & 2026-11-30 & \RifDecisione{VI11D3}, \cod{bur:approvazione} \\ \hline
+OP\#74 & Aggiornare le Norme ai percorsi del nuovo layout (\cod{cnv:verbale}, \cod{cnv:voce}, \cod{cvs:compilati}, struttura del repository) & Amministratore & 2026-12-13 & \RifDecisione{VI11D4} \\ \hline
+OP\#70 & Redazione del Verbale Interno \#11 & Alex Singh & entro 24 ore & \cod{bur:verbale} \\ \hline
+OP\#71 & Verifica del Verbale Interno \#11 & Pietro L. Acampora & dopo la redazione & \cod{org:indipendenza} \\ \hline
 \end{longtable}
 
 % ==========================================
@@ -320,7 +314,7 @@ da creare & Verifica del Verbale Interno \#11 & \dacompletare{Nome Cognome} & do
 \section{Prossima Riunione}
 \begin{itemize}
     \item \textbf{Data:} 2026-11-30
-    \item \textbf{Ora:} \dacompletare{HH:MM}
+    \item \textbf{Ora:} 17:30
     \item \textbf{OdG preliminare:} riunione «Mosaico»: composizione dello sprint con le carte di questo verbale; ordine dello spostamento di \cod{docs/} rispetto al runner e al bot dei verbali.
 \end{itemize}
 

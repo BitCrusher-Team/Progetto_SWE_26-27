@@ -144,6 +144,10 @@ window.BC_CONTENT = {
       versione: "v1.0.0", redattore: "Alexandru Mitu",
       verificatore: "-",
       file: "docs/compilati/verbali/verbali_interni/Verbale_interno_10.pdf" },
+    { id: "I11", tipo: "interno", data: "\\dacompletare{AAAA-MM-GG}", titolo: "Cammino dal commit alla decisione e nuovo layout dei documenti",
+      versione: "v0.1.0", redattore: "Alex Singh",
+      verificatore: "\\dacompletare{Nome Cognome}",
+      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_11.pdf" }
   ],
 
   // Diari di bordo: il numero si legge dal nome del file. La data è quella

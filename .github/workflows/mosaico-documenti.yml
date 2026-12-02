@@ -23,7 +23,7 @@ on:
     paths:
       - "docs/tex/**"
       - "docs/compiled/**"
-      - "docs/sorgenti/**" # introduzione per la ristrutturazione di docs
+      - "docs/sorgenti/**"
       - "docs/compilati/**"
       - "assets/images/LogoVerbali/**"
   workflow_dispatch:
@@ -142,14 +142,17 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
-            texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-lang-italian cm-super > /dev/null
+            texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-lang-italian cm-super \
+            texlive-plain-generic texlive-extra-utils texlive-luatex > /dev/null
           pdflatex -version | head -1
+          (make4ht -v 2>&1 || echo "make4ht manca: i documenti restano senza HTML") | head -1
 
-      - name: I PDF, il README e il sito
+      - name: I PDF, l'HTML, il README e il sito
         run: python -m mosaico documenti pubblica --radice .
 
       - name: Il commit
         run: |
+          # solo i percorsi che ci sono (o avevano file): con uno che non combacia git add non aggiunge nulla
           percorsi=()
           for p in docs/compiled docs/compilati README.md assets/js/content.js; do
             if [ -e "$p" ] || [ -n "$(git ls-files -- "$p")" ]; then percorsi+=("$p"); fi
