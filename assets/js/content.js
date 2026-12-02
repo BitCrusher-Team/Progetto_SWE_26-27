@@ -83,7 +83,7 @@ window.BC_CONTENT = {
   glossari: [
     { id: "progetto", titolo: "Glossario di progetto",
       descrizione: "I termini usati in tutti i documenti del progetto: processi, ruoli, strumenti e capitolato.",
-      file: "assets/latex_templates/Glossario.tex", pdf: null },
+      file: "docs/sorgenti/documenti/glossario/Glossario.tex", pdf: null },
     { id: "c6", titolo: "Glossario del capitolato C6",
       descrizione: "I termini del capitolato C6 usati nell'Analisi dei Requisiti, nella progettazione e nei casi d'uso.",
       file: null, pdf: null },
@@ -95,35 +95,15 @@ window.BC_CONTENT = {
   // ---------------------------------------------------------------------
   documenti: [
     { consegna: "candidatura", nome: "Lettera di presentazione", versione: "finale",
-      file: "docs/candidatura/Lettera_Presentazione_BitCrusher.pdf" },
+      file: "docs/compilati/consegne/candidatura/Lettera_Presentazione_BitCrusher.pdf" },
     { consegna: "candidatura", nome: "Valutazione dei capitolati", versione: "1.1.0",
-      file: "docs/candidatura/Valutazione_Capitolati_BitCrusher.pdf" },
+      file: "docs/compilati/consegne/candidatura/Valutazione_Capitolati_BitCrusher.pdf" },
     { consegna: "candidatura", nome: "Dichiarazione degli impegni", versione: "1.2.0",
-      file: "docs/candidatura/Dichiarazione_Impegni_BitCrusher.pdf" },
+      file: "docs/compilati/consegne/candidatura/Dichiarazione_Impegni_BitCrusher.pdf" },
   ],
 
   // tipo: "interno" | "esterno"
   verbali: [
-    { tipo: "interno", data: "2026-10-17", titolo: "Primo incontro conoscitivo", versione: "1.0.2",
-      file: "docs/verbali/verbali_interni/Verbale_interno_01.pdf" },
-    { tipo: "interno", data: "2026-10-21", titolo: "Organizzazione repo, stesura domande ed invio mail ai proponenti", versione: "1.0.0",
-      file: "docs/verbali/verbali_interni/Verbale_interno_02.pdf" },
-    { tipo: "interno", data: "2026-10-24", titolo: "Formazione del primo diario di bordo ed il relativo template", versione: "1.0.0",
-      file: "docs/verbali/verbali_interni/Verbale_interno_03.pdf" },
-    { tipo: "esterno", data: "2026-10-26", titolo: "Confronto su dubbi e domande con l'azienda proponente", con: "Var Group", versione: "1.0.1",
-      file: "docs/verbali/verbali_esterni/Verbale_esterno_01_firmato.pdf" },
-    { tipo: "interno", data: "2026-10-28", titolo: "Redazione bozza dei documenti di candidatura", versione: "1.0.0",
-      file: "docs/verbali/verbali_interni/Verbale_interno_04.pdf" },
-    { tipo: "interno", data: "2026-10-29", titolo: "Revisione documenti per candidatura ed elezione responsabile", versione: "1.0.0",
-      file: "docs/verbali/verbali_interni/Verbale_interno_05.pdf" },
-    { tipo: "interno", data: "2026-11-03", titolo: "Ristesura dei documenti per la candidatura", versione: "1.0.0",
-      file: "docs/verbali/verbali_interni/Verbale_interno_06.pdf" },
-    { tipo: "interno", data: "2026-11-07", titolo: "Decisioni su organizzazione interna", versione: "1.0.0",
-      file: "docs/verbali/verbali_interni/Verbale_interno_07.pdf" },
-    { tipo: "interno", data: "2026-11-12", titolo: "Discussione sull'uso e funzionamento di OpenProject", versione: "1.0.0",
-      file: "docs/verbali/verbali_interni/Verbale_interno_08.pdf" },
-    { tipo: "interno", data: "2026-11-16", titolo: "Mosaico e pianificazione sprint", versione: "1.0.0",
-      file: "docs/verbali/verbali_interni/Verbale_interno_09.pdf" },
     { id: "I01", tipo: "interno", data: "2026-10-17", titolo: "Primo incontro conoscitivo",
       versione: "v1.0.0", redattore: "Riccardo Pozzato",
       verificatore: "-",
@@ -164,14 +144,6 @@ window.BC_CONTENT = {
       versione: "v1.0.0", redattore: "Alexandru Mitu",
       verificatore: "-",
       file: "docs/compilati/verbali/verbali_interni/Verbale_interno_10.pdf" },
-    { id: "I11", tipo: "interno", data: "\\dacompletare{AAAA-MM-GG}", titolo: "Cammino dal commit alla decisione e nuovo layout dei documenti",
-      versione: "v0.1.0", redattore: "Alex Singh",
-      verificatore: "\\dacompletare{Nome Cognome}",
-      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_11.pdf" },
-    { id: "I11", tipo: "interno", data: "\\dacompletare{AAAA-MM-GG}", titolo: "Cammino dal commit alla decisione e nuovo layout dei documenti",
-      versione: "v0.1.0", redattore: "Alex Singh",
-      verificatore: "\\dacompletare{Nome Cognome}",
-      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_11.pdf" }
   ],
 
   // Diari di bordo: il numero si legge dal nome del file. La data è quella
@@ -179,11 +151,11 @@ window.BC_CONTENT = {
   // e mette il diario nella consegna giusta. Un diario nuovo va aggiunto qui
   // con la sua data; finché manca, sta nella consegna in corso senza data
   diari: [
-    { numero: 1, data: "2026-10-26", file: "docs/pptx/diari_di_bordo/Diario_di_Bordo_01.pptx" },
-    { numero: 2, data: "2026-11-02", file: "docs/pptx/diari_di_bordo/Diario_di_Bordo_02.pptx" },
-    { numero: 3, data: "2026-11-09", file: "docs/pptx/diari_di_bordo/Diario_di_Bordo_03.pptx" },
-    { numero: 4, data: "2026-11-16", file: "docs/pptx/diari_di_bordo/Diario_di_Bordo_04.pptx" },
-    { numero: 5, data: "2026-11-21", file: "docs/pptx/diari_di_bordo/Diario_di_Bordo_05.pptx" },
+    { numero: 1, data: "2026-10-26", file: "docs/sorgenti/diario_di_bordo/Diario_di_Bordo_01.pptx" },
+    { numero: 2, data: "2026-11-02", file: "docs/sorgenti/diario_di_bordo/Diario_di_Bordo_02.pptx" },
+    { numero: 3, data: "2026-11-09", file: "docs/sorgenti/diario_di_bordo/Diario_di_Bordo_03.pptx" },
+    { numero: 4, data: "2026-11-16", file: "docs/sorgenti/diario_di_bordo/Diario_di_Bordo_04.pptx" },
+    { numero: 5, data: "2026-11-21", file: "docs/sorgenti/diario_di_bordo/Diario_di_Bordo_05.pptx" },
   ],
 
   componenti: [
