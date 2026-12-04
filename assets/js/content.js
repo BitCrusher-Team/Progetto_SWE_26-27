@@ -129,7 +129,7 @@ window.BC_CONTENT = {
       verificatore: "-",
       file: "docs/compilati/verbali/verbali_interni/Verbale_interno_06.pdf" },
     { id: "I07", tipo: "interno", data: "2026-11-07", titolo: "Decisioni su organizzazione interna",
-      versione: "v0.1.1", redattore: "Pietro Leonardo Acampora",
+      versione: "v1.0.0", redattore: "Pietro Leonardo Acampora",
       verificatore: "-",
       file: "docs/compilati/verbali/verbali_interni/Verbale_interno_07.pdf" },
     { id: "I08", tipo: "interno", data: "2026-11-12", titolo: "Discussione sull'uso e funzionamento di OpenProject",
@@ -144,9 +144,9 @@ window.BC_CONTENT = {
       versione: "v1.0.0", redattore: "Alexandru Mitu",
       verificatore: "-",
       file: "docs/compilati/verbali/verbali_interni/Verbale_interno_10.pdf" },
-    { id: "I11", tipo: "interno", data: "\\dacompletare{AAAA-MM-GG}", titolo: "Cammino dal commit alla decisione e nuovo layout dei documenti",
-      versione: "v0.1.0", redattore: "Alex Singh",
-      verificatore: "\\dacompletare{Nome Cognome}",
+    { id: "I11", tipo: "interno", data: "2026-11-28", titolo: "Cammino dal commit alla decisione e nuovo layout dei documenti",
+      versione: "v1.0.0", redattore: "Alex Singh",
+      verificatore: "Pietro L. Acampora",
       file: "docs/compilati/verbali/verbali_interni/Verbale_interno_11.pdf" }
   ],
 
