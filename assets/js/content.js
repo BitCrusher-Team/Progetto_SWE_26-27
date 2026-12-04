@@ -160,6 +160,7 @@ window.BC_CONTENT = {
     { numero: 3, data: "2026-11-09", file: "docs/sorgenti/diario_di_bordo/Diario_di_Bordo_03.pptx" },
     { numero: 4, data: "2026-11-16", file: "docs/sorgenti/diario_di_bordo/Diario_di_Bordo_04.pptx" },
     { numero: 5, data: "2026-11-21", file: "docs/sorgenti/diario_di_bordo/Diario_di_Bordo_05.pptx" },
+    { numero: 6, data: "2026-11-30", file: "docs/sorgenti/diario_di_bordo/Diario_di_Bordo_06.pptx" },
   ],
 
   componenti: [
