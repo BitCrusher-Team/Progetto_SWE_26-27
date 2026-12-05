@@ -147,7 +147,19 @@ window.BC_CONTENT = {
     { id: "I11", tipo: "interno", data: "2026-11-28", titolo: "Cammino dal commit alla decisione e nuovo layout dei documenti",
       versione: "v1.0.0", redattore: "Alex Singh",
       verificatore: "Pietro L. Acampora",
-      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_11.pdf" }
+      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_11.pdf" },
+    { id: "E01", tipo: "esterno", data: "2026-10-26", titolo: "Incontro conoscitivo con Var Group",
+      versione: "v1.1.0", redattore: "Marco Bollettin",
+      verificatore: "Alex Singh",
+      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_01.pdf" },
+    { id: "E02", tipo: "esterno", data: "2026-11-13", titolo: "Organizzazione delle prime settimane con Var Group",
+      versione: "v1.1.0", redattore: "Marco Bollettin",
+      verificatore: "-",
+      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_02.pdf" },
+    { id: "E03", tipo: "esterno", data: "2026-11-23", titolo: "Design thinking con Var Group",
+      versione: "v1.1.0", redattore: "Alexandru Mitu",
+      verificatore: "-",
+      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf" }
   ],
 
   // Diari di bordo: il numero si legge dal nome del file. La data è quella

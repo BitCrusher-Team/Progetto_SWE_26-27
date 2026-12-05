@@ -16,6 +16,22 @@
    "impronta": "4ff1ad323a0aedf0c5202344dfd5a0c0a589900ec9f7715f0783c1d5b29d644c",
    "sorgente": "docs/sorgenti/documenti/norme_di_progetto/Norme_di_progetto.tex"
   },
+  "docs/compilati/verbali/verbali_esterni/Verbale_esterno_01.pdf": {
+   "impronta": "4848085bd8ea87311bc7e7f6b4a9811e08ed67c0333bd1adc0535e472cee42f6",
+   "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_01.tex"
+  },
+  "docs/compilati/verbali/verbali_esterni/Verbale_esterno_01/index.html": {
+   "impronta": "e57c5bc4ea602ac08e6b5b3f2bed2a73c3771e94f929e49d6e719d426601029a",
+   "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_01.tex"
+  },
+  "docs/compilati/verbali/verbali_esterni/Verbale_esterno_02.pdf": {
+   "impronta": "122a17adec04fd51cee3aee7b768a3d40c6fc36a4be404dafaeb55f5ca81e006",
+   "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_02.tex"
+  },
+  "docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf": {
+   "impronta": "ac300cd6f4e89a6d48256532a2e8cd2c85d93e2b7b26c65fa65f36cff767eeed",
+   "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_03.tex"
+  },
   "docs/compilati/verbali/verbali_interni/Verbale_interno_01.pdf": {
    "impronta": "639acbf4cbda841bca1dbebfe59220b19a0da413a4a449e6e4c13af2b996c515",
    "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_01.tex"

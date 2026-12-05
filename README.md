@@ -107,9 +107,19 @@
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_10.pdf">Verbale I10</a></td>
     </tr>
     <tr>
+      <td>2026-11-23</td>
+      <td>Design thinking con Var Group</td>
+      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf">Verbale E03</a></td>
+    </tr>
+    <tr>
       <td>2026-11-16</td>
       <td>Mosaico e pianificazione sprint</td>
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_09.pdf">Verbale I09</a></td>
+    </tr>
+    <tr>
+      <td>2026-11-13</td>
+      <td>Organizzazione delle prime settimane con Var Group</td>
+      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_02.pdf">Verbale E02</a></td>
     </tr>
     <tr>
       <td>2026-11-12</td>
@@ -139,7 +149,7 @@
     <tr>
       <td>2026-10-26</td>
       <td>Confronto su dubbi e domande con l'azienda proponente</td>
-      <td><a href="./docs/verbali/verbali_esterni/Verbale_esterno_01.pdf">Verbale E01</a></td>
+      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_01.pdf">Verbale E01</a></td>
     </tr>
     <tr>
       <td>2026-10-24</td>
