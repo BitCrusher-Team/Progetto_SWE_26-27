@@ -5,13 +5,13 @@ sito: https://bitcrusher-team.github.io/Progetto_SWE_26-27/
 
 livelli:
   progetto:
-    file: docs/tex/glossario/Glossario.tex
-    pdf: docs/compiled/glossario/Glossario.pdf
+    file: docs/sorgenti/documenti/glossario/Glossario.tex
+    pdf: docs/compilati/documenti/glossario/Glossario.pdf
     eredita: null
     documenti: []
   c6-casi-d-uso:
-    file: docs/tex/glossario/Glossario_Casi_d_uso.tex
-    pdf: docs/compiled/glossario/Glossario_Casi_d_uso.pdf
+    file: docs/sorgenti/documenti/glossario/Glossario_Casi_d_uso.tex
+    pdf: docs/compilati/documenti/glossario/Glossario_Casi_d_uso.pdf
     eredita: progetto
     documenti: [BIS, UC]
 
