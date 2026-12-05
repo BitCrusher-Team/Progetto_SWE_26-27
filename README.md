@@ -139,7 +139,7 @@
     <tr>
       <td>2026-10-26</td>
       <td>Confronto su dubbi e domande con l'azienda proponente</td>
-      <td><a href="./docs/verbali/verbali_esterni/Verbale_esterno_01.pdf">Verbale E01</a></td>
+      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_01.pdf">Verbale E01</a></td>
     </tr>
     <tr>
       <td>2026-10-24</td>

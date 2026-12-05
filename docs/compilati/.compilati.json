@@ -16,6 +16,14 @@
    "impronta": "4ff1ad323a0aedf0c5202344dfd5a0c0a589900ec9f7715f0783c1d5b29d644c",
    "sorgente": "docs/sorgenti/documenti/norme_di_progetto/Norme_di_progetto.tex"
   },
+  "docs/compilati/verbali/verbali_esterni/Verbale_esterno_01.pdf": {
+   "impronta": "277dc76e1f97dadff3432eb62005a474d41c1c82e1c8bbafb3f9e23a29f0333e",
+   "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_01.tex"
+  },
+  "docs/compilati/verbali/verbali_esterni/Verbale_esterno_01/index.html": {
+   "impronta": "03f03679acc56e2bfefd2798c6395e58bc291716ba2168f81d73b38801948fe2",
+   "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_01.tex"
+  },
   "docs/compilati/verbali/verbali_interni/Verbale_interno_01.pdf": {
    "impronta": "639acbf4cbda841bca1dbebfe59220b19a0da413a4a449e6e4c13af2b996c515",
    "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_01.tex"
