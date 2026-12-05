@@ -1,0 +1,319 @@
+% Titolo: Organizzazione delle prime settimane con Var Group
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI E CONFIGURAZIONE ---
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{longtable}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Esterno N. 2} 
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Nomi dei revisori per le firme (se non già definiti altrove)
+\providecommand{\revinterno}{Erik Giuliano}
+\providecommand{\revesterno}{Alessio Borghesi}
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\begin{titlepage}
+    \centering
+    
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png} 
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Esterna \#2 (VarGroup)}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v1.1.0 \\
+        \textbf{Data della riunione:} 2026-11-13 \\
+        \textbf{Data ultima modifica:} 27 Novembre 2026
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{3.5cm}|X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+1.1.0 & 2026-11-28 & Erik Giuliano & - & Approvazione per il rilascio finale. \\ \hline
+1.0.1 & 2026-11-27 & Marco Bollettin & Alex Singh & Codici delle decisioni nel formato V<M>D<N> e resi ancore del PDF (Norme di Progetto, ADR 0032); riga del titolo per il sito; date della tabella di tracciamento in formato ISO; tolto un a capo dopo un elenco che impediva la compilazione; larghezze della tabella entro i margini. \\ \hline
+1.0.0 & 2026-11-15 & Erik Giuliano & - & Approvazione per il rilascio. \\ \hline
+0.1.0 & 2026-11-15 & Marco Bollettin & Alex Singh & Prima stesura del verbale (OdG, Resoconto, Decisioni). \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+\tableofcontents
+\newpage
+
+% ==================================================================
+% 1 Informazioni generali
+% ==================================================================
+\section{Informazioni Generali}
+
+\begin{itemize}
+  \item \textbf{Luogo/Piattaforma:} Riunione Microsoft Teams
+  \item \textbf{Data:} 2026-11-13
+  \item \textbf{Orario di inizio:} 16:00
+  \item \textbf{Orario di fine:} 16:30
+  \item \textbf{Responsabile:} Alex Singh
+  \item \textbf{Scriba:} Marco Bollettin
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Alex Singh & 2148621 \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+Pietro Leonardo Acampora & 2146762 \\ \hline
+Marco Bollettin & 2147955 \\ \hline
+Erik Giuliano & 2138012 \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+Alexandru Mitu & 2101083 \\ \hline
+\end{tabularx}
+\end{center}
+
+% ==================================================================
+% 2 Ordine del giorno
+% ==================================================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+
+Gli argomenti di \textbf{discussione} previsti per la riunione odierna sono:
+\begin{enumerate}
+  \item Organizzazione della sessione di design thinking per l'analisi dei requisiti
+  \item Calendario degli stand-up settimanali
+  \item Sessioni di Q\&A e di formazione
+  \item Retrospettiva di sprint con l'azienda
+  \item Strumenti di monitoraggio dell'avanzamento (OpenProject e GitHub)
+\end{enumerate}
+
+% ==================================================================
+% 3 Resoconto
+% ==================================================================
+\vspace{0.5cm}
+\section{Resoconto della Riunione}
+
+Il gruppo si \`e collegato in contemporanea all'incontro dell'azienda con un'altro gruppo e ha posto le proprie domande, relative all'organizzazione del lavoro nelle settimane successive. Il calendario degli stand-up \`e stato fissato insieme all'altro gruppo su orari consecutivi.
+Di seguito si riportano le principali domande.
+
+\subsection{Domanda 1: Quando e con quali modalit\`a si svolger\`a la sessione di design thinking?}
+
+Il gruppo ha comunicato che l'avvio del primo sprint è previsto per la settimana successiva alla riunione, manifestando inoltre l'intenzione di iniziare quanto prima l'analisi dei requisiti. \newline
+Considerata la disponibilità di un'analisi dei requisiti già elaborata internamente dal gruppo, è stato chiesto di chiarire come si sarebbe svolta la sessione di Design Thinking, ipotizzando un momento di confronto finalizzato ad approfondire alcuni aspetti e a definire il perimetro del progetto.
+\newline 
+\newline
+L'azienda ha precisato che l'obiettivo della sessione di Design Thinking è proprio quello di definire congiuntamente il perimetro del progetto. La sessione sarà strutturata e guidata dall'azienda: il gruppo presenterà le proprie idee, che saranno successivamente valutate e, a seconda della loro coerenza con gli obiettivi e la direzione del progetto, validate, approfondite oppure escluse.
+È stata inoltre esclusa la possibilità di organizzare due sessioni nel corso della settimana successiva, data la presenza di una sessione prevista per mercoledì 18 novembre relativa al Design Thinking dell'altro gruppo.
+\newline
+Il gruppo ha comunicato di avere ancora attività residue dal backlog dello Sprint 0, rendendo quindi possibile posticipare l'avvio del primo sprint senza compromettere la pianificazione delle attività.
+La sessione è stata pertanto fissata per lunedì \textbf{23 novembre 2026 alle ore 15:00.}
+
+\subsection{Domanda 2: Quali date ricorrenti sono disponibili per gli stand-up?}
+
+Poiché il gruppo non dispone ancora di un calendario degli incontri strutturato, è stato chiesto all'azienda di indicare quale giorno della settimana fosse preferibile per fissare le riunioni periodiche.
+\newline \newline
+Il gruppo ha inoltre evidenziato che il venerdì rappresenta l'unico giorno in cui è possibile garantire la presenza di tutti i membri. Si è pertanto concordato di fissare gli incontri ricorrenti al venerdì, con primo appuntamento previsto per il \textbf{27 novembre 2026}.
+
+La fascia oraria concordata è compresa tra le 16:30 e le 17:30, suddivisa in due slot da trenta minuti:
+\begin{itemize}
+    \item 16:30–17:00: Memory Leakers;
+    \item 17:00–17:30: Bit Crusher.
+\end{itemize}
+
+I due gruppi concorderanno autonomamente l'ordine definitivo degli incontri e provvederanno a inviare il relativo invito all'azienda. Quest'ultima ha confermato la propria disponibilità a utilizzare Google Meet o altri strumenti per lo svolgimento delle riunioni.
+
+\subsection{Domanda 3: In cosa consistono le sessioni di Q\&A e cosa ci si deve aspettare?}
+
+Il gruppo ha chiesto chiarimenti in merito alle sessioni di Q\&A previste dal capitolato, in particolare riguardo alle modalità di svolgimento, agli argomenti trattati e alla frequenza con cui organizzarle. È stata ipotizzata una cadenza meno frequente rispetto agli stand-up, ad esempio in corrispondenza dell'inizio di ogni sprint.
+\newline\newline
+L'azienda ha spiegato che verrà creato un canale Teams al quale il gruppo sarà invitato come ospite esterno, previa comunicazione degli indirizzi e-mail di tutti i componenti. Le domande potranno essere pubblicate direttamente nel canale e, qualora dovesse emergere una problematica che richieda un confronto approfondito, verrà organizzata una sessione dedicata della durata indicativa di un'ora. L'azienda ha sottolineato che, qualora il gruppo riesca a procedere autonomamente, non risulta necessario pianificare incontri ricorrenti.
+\newline\newline
+È stato inoltre precisato che le sessioni potranno essere utilizzate anche come momenti di formazione specifica, organizzati su richiesta del gruppo per approfondire determinate tecnologie.
+
+\subsection{Domanda 4: \`E possibile svolgere la retrospettiva di sprint con l'azienda?}
+
+Il gruppo lavora per sprint di due settimane e ha proposto di svolgere la retrospettiva, nella seconda settimana, insieme all'azienda, ritenendo utile il suo punto di vista.
+\newline\newline
+L'azienda ha risposto che nel breve periodo garantire la partecipazione a ogni retrospettiva sarebbe complesso. Ha proposto di partire con una cadenza pi\`u ampia, ipotizzando circa una retrospettiva al mese, con una parte interna e una esterna. Nel frattempo dubbi e domande potranno essere gestiti tramite il canale Teams. La cadenza non \`e stata ancora fissata.
+
+\subsection{Domanda 5: L'azienda ha bisogno di accedere a OpenProject per monitorare l'avanzamento?}
+
+Il gruppo utilizza OpenProject per l'organizzazione interna e ha chiesto se l'azienda desiderasse un punto di accesso per monitorare l'attivit\`a, precisando che la piattaforma dovrebbe limitarsi a rispecchiare l'andamento del lavoro.
+\newline
+L'azienda ha risposto che non è necessario, ma verrà monitorato direttamente l'avanzamento da GitHub.
+
+% ==================================================================
+% 4 Conclusioni
+% ==================================================================
+\section{Conclusioni}
+
+La riunione ha fissato la data della sessione di design thinking, il calendario degli stand-up e il canale di comunicazione con l'azienda. Restano aperte la cadenza della retrospettiva e le modalit\`a delle sessioni di formazione.
+\newline
+La riunione si \`e conclusa intorno alle ore 16:30. L'incontro si \`e rivelato utile per organizzare le prime settimane di lavoro. Si ringrazia pertanto l'azienda VarGroup per la disponibilit\`a dimostrata.
+
+\subsection*{Tabella di tracciamento}
+\renewcommand{\arraystretch}{1.4}
+
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{3.0cm}|
+>{\raggedright\arraybackslash}p{3.7cm}|
+>{\raggedright\arraybackslash}p{3.0cm}|
+>{\raggedright\arraybackslash}p{2.6cm}|
+}
+\hline
+\textbf{Codice} &
+\textbf{Decisione} &
+\textbf{Azione associata} &
+\textbf{Assegnatario in OpenProject} &
+\textbf{Scadenza} \\ \hline
+\endfirsthead
+
+\hline
+\textbf{Codice} &
+\textbf{Decisione} &
+\textbf{Azione associata} &
+\textbf{Assegnatario in OpenProject} &
+\textbf{Scadenza} \\ \hline
+\endhead
+
+\hypertarget{V2D1}{V2D1}
+& Design Thinking 2026-11-23, ore 15:00
+& Confermare via email data e orario all'azienda
+& Responsabile
+& 2026-11-16 \\ \hline
+
+\hypertarget{V2D2}{V2D2}
+& Definizione congiunta del perimetro del progetto
+& Rifinire l'analisi dei requisiti interna da portare in sessione
+& Analista/i
+& 2026-11-22 \\ \hline
+
+\hypertarget{V2D3}{V2D3}
+& Stand-up settimanale il venerdì, dal 2026-11-27, tra le 16:30 e le 17:30
+& Concordare con l'altro gruppo l'ordine degli slot (16:30 e 17:00)
+& Responsabile
+& 2026-11-16 \\ \hline
+
+---
+& ---
+& Creare la ricorrenza in calendario e inviare l'invito all'azienda
+& Amministratore
+& 2026-11-16 \\ \hline
+
+\hypertarget{V2D4}{V2D4}
+& Creazione del canale Teams con il gruppo come ospite esterno
+& Inviare all'azienda gli indirizzi email di tutti i componenti
+& Responsabile
+& 2026-11-16 \\ \hline
+
+\hypertarget{V2D5}{V2D5}
+& Q\&A e formazione su richiesta
+& Segnalare nel canale dubbi o esigenze di formazione e chiedere, se necessario, una sessione dedicata
+& Responsabile
+& Al bisogno \\ \hline
+
+\hypertarget{V2D6}{V2D6}
+& Retrospettiva con l'azienda, con cadenza circa mensile da definire
+& Definire con l'azienda cadenza e formato della retrospettiva esterna
+& Responsabile
+& Da definire, dopo il primo sprint \\ \hline
+
+\hypertarget{V2D7}{V2D7}
+& Monitoraggio dell'avanzamento da GitHub da parte dell'azienda
+& Mantenere GitHub allineato con OpenProject e consultabile
+& Amministratore
+& Continuativa, dal primo sprint \\ \hline
+
+\end{longtable}
+
+% ==================================================================
+% 5 Firme
+% ==================================================================
+\section{Firme dei Rappresentanti della Riunione}
+
+\vspace{2.5cm}
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
+  \textbf{Revisore interno}\\
+  \revinterno
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
+  \textbf{Revisore esterno}\\
+  \revesterno
+\end{minipage}
+
+\end{document}
