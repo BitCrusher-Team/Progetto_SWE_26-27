@@ -8,6 +8,14 @@
    "impronta": "0193c2ce2e95facc986c8e2caec299cfdba028e27493b5d0fed7c58285f45c5f",
    "sorgente": "docs/sorgenti/documenti/glossario/Glossario.tex"
   },
+  "docs/compilati/documenti/glossario/Glossario_Casi_d_uso.pdf": {
+   "impronta": "2e01551f72404b54a66b1f4cda790a6f39b4e8b19944b6b9b03c3d8fc4e98a68",
+   "sorgente": "docs/sorgenti/documenti/glossario/Glossario_Casi_d_uso.tex"
+  },
+  "docs/compilati/documenti/glossario/Glossario_Casi_d_uso/index.html": {
+   "impronta": "60d18385701a4f18c60737d1993b1f49d65fe8c247f389621edb86c9e7d74556",
+   "sorgente": "docs/sorgenti/documenti/glossario/Glossario_Casi_d_uso.tex"
+  },
   "docs/compilati/documenti/norme_di_progetto/Norme_di_progetto.pdf": {
    "impronta": "eb132ee9720007398f822035dff9fc7a5f22abdacb5b3a9f375750929465c045",
    "sorgente": "docs/sorgenti/documenti/norme_di_progetto/Norme_di_progetto.tex"
