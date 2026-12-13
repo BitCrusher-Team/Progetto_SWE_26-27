@@ -15,76 +15,137 @@
 <!-- markdownlint-disable-next-line MD033 -->
 <div align="center">
 
-[![Site](https://img.shields.io/badge/Site-BitCrusher-red?style=flat)](https://bitcrusher-team.github.io/Progetto_SWE_26-27/)
-[![Build Status](https://github.com/BitCrusher-Team/Progetto_SWE_26-27/actions/workflows/ci.yml/badge.svg)](https://github.com/BitCrusher-Team/Progetto_SWE_26-27/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat)](https://opensource.org/licenses/MIT)
+[![Sito](https://img.shields.io/badge/Sito-Bit%20Crusher-d4ff1e?style=flat&labelColor=070807)](https://bitcrusher-team.github.io/Progetto_SWE_26-27/)
+[![CI](https://github.com/BitCrusher-Team/Progetto_SWE_26-27/actions/workflows/ci.yml/badge.svg)](https://github.com/BitCrusher-Team/Progetto_SWE_26-27/actions/workflows/ci.yml)
+[![Mosaico, documenti](https://github.com/BitCrusher-Team/Progetto_SWE_26-27/actions/workflows/mosaico-documenti.yml/badge.svg)](https://github.com/BitCrusher-Team/Progetto_SWE_26-27/actions/workflows/mosaico-documenti.yml)
+[![Licenza: MIT](https://img.shields.io/badge/Licenza-MIT-blue?style=flat)](./LICENSE)
 
 </div>
 <!-- markdownlint-enable-next-line MD033 -->
 
-# Progetto di Ingegneria del Software
-
-> [!NOTE]
-> Specifiche tecniche riguardo il progetto scelto non sono disponibili per completo.
-> Attualmente il repo agisce come wrapper generico a scopo organizzativo per il team.
+# Bit Crusher – Progetto di Ingegneria del Software
 
 <aside>
   <strong>Gruppo:</strong> Bit Crusher &nbsp;|&nbsp;
-  <strong>Relatore:</strong> Prof. Tullio Vardanega &nbsp;|&nbsp;
+  <strong>Committente:</strong> Prof. Tullio Vardanega, Prof. Riccardo Cardin &nbsp;|&nbsp;
+  <strong>Capitolato aggiudicato:</strong> C6 &nbsp;|&nbsp;
   <strong>Corso:</strong> Informatica (cod. SC1167), Università di Padova &nbsp;|&nbsp;
   <strong>Anno Accademico:</strong> 2026/2027
 </aside>
 
-## Panoramica ad alto livello
+## Il progetto
 
-<p>
-  <strong>[Prematuro per specifiche dettagliate -- da aggiornare]</strong>
-  <p>
-    Il progetto è stato sviluppato nel contesto del corso di Ingegneria del Software
-    e segue un processo di sviluppo agile con cicli di 2 settimane.
-  </p>
-</p>
+Sviluppiamo il capitolato **C6, «Sistema AI di caching semantico e dashboard FinOps»**, proposto da
+**Var Group S.p.A.**: un servizio di *caching semantico*, che riconosce le richieste equivalenti
+rivolte ai modelli di IA e ne riusa le risposte, e un servizio *FinOps* con cruscotto, che misura i
+costi e li confronta con i budget di team, progetti e utenti.
 
-## Struttura del Progetto
+**A che punto siamo**
 
-<dl>
-  <dt><code>docs/</code></dt>
-  <dd>Documentazione di progetto (diario di bordo, verbali, capitolati, specifiche).</dd>
+- **Candidatura:** chiusa il 9 novembre 2026, con il reinvio dei documenti per C6; il capitolato ci è
+  stato aggiudicato.
+- **Requirements and Technology Baseline (RTB):** in corso. Lavoriamo all'analisi dei requisiti
+  (casi d'uso e requisiti scritti come codice, con [doorstop](#requisiti-come-codice-doorstop)),
+  alle Norme di Progetto e ai glossari.
+- **Prodotto:** il codice (`src/`, `tests/`) non è ancora cominciato.
 
-  <dt><code>src/</code></dt>
-  <dd>Codice sorgente del software.</dd>
+Lavoriamo per sprint di due settimane; i ruoli ruotano fra i componenti.
 
-  <dt><code>tests/</code></dt>
-  <dd>Suite di test (unitari, di integrazione, regressione).</dd>
+## Dove trovare i documenti
 
-  <dt><code>assets/</code></dt>
-  <dd>Risorse statiche (immagini, diagrammi, template).</dd>
+Il modo più semplice è il **[sito del gruppo](https://bitcrusher-team.github.io/Progetto_SWE_26-27/)**:
+le consegne dalla più recente, con documenti, verbali e diari di bordo, e il
+**[Glossario](https://bitcrusher-team.github.io/Progetto_SWE_26-27/glossario.html)**, con la ricerca.
 
-  <dt><code>scripts/</code></dt>
-  <dd>Script di automatizzazione locale (attualmente git aliases).</dd>
-</dl>
+| Documento | Da leggere | Sorgente |
+|---|---|---|
+| Norme di Progetto | [PDF](./docs/compilati/documenti/norme_di_progetto/Norme_di_progetto.pdf) | [`docs/sorgenti/documenti/norme_di_progetto/`](./docs/sorgenti/documenti/norme_di_progetto/) |
+| Glossario di progetto | [PDF](./docs/compilati/documenti/glossario/Glossario.pdf) | [`docs/sorgenti/documenti/glossario/`](./docs/sorgenti/documenti/glossario/) |
+| Glossario dei casi d'uso | non ancora nel repo | stessa cartella |
+| Glossario dei requisiti | non ancora nel repo | stessa cartella |
+| Casi d'uso e requisiti | [pagina web](https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/requisiti/index.html) | [`docs/sorgenti/requisiti/`](./docs/sorgenti/requisiti/) |
+| Documenti della candidatura | [cartella](./docs/compilati/consegne/candidatura/) | – |
 
-## Diario di Bordo
+## Com'è organizzata la repository
 
-<p>
-  Il <strong>diario di bordo</strong>
-  traccia l'andamento del progetto settimana per settimana: attività svolte,
-  ostacoli incontrati, decisioni prese e obiettivi per il ciclo successivo.
-</p>
+```text
+.
+├── docs/                       la documentazione: sorgenti, compilati, riferimenti (sotto)
+├── src/, tests/                codice e test del prodotto
+├── assets/
+│   ├── latex_templates/        modelli dei documenti, per Mosaico
+│   ├── pptx_templates/         modello del diario di bordo
+│   ├── images/                 loghi dei documenti e del README
+│   └── css/, js/, img/         il sito
+├── index.html, glossario.html  il sito su GitHub Pages
+├── scripts/                    gli alias per gli stack di spr
+├── .github/                    CI, workflow di Mosaico, modelli delle issue, CODEOWNERS
+└── .gitconfig, .spr.yml        alias condivisi e configurazione di spr
+```
 
-<p>
-  Il file template pptx è presente in
-  <a href="./assets/pptx_templates/Meeting_Bit_Crusher.pptx"><code>Meeting_Bit_Crusher.pptx</code></a>.
-  
-  Mentre la concretizzazione nelle istanze è presente in
-  <a href="./docs/pptx/diari_di_bordo/"><code>docs/pptx/diari_di_bordo</code></a>.
-</p>
+In `docs/` i sorgenti e i compilati non si mescolano mai:
+
+```text
+docs/
+├── sorgenti/                ciò che scrive il gruppo: si modifica solo qui
+│   ├── documenti/           un documento LaTeX per cartella (Norme di Progetto, glossari, …)
+│   ├── verbali/             verbali_interni/ e verbali_esterni/, in LaTeX
+│   ├── diari_di_bordo/      le presentazioni del diario di bordo (PowerPoint)
+│   └── requisiti/           casi d'uso e requisiti in YAML, gestiti con doorstop
+├── compilati/               ciò che producono gli strumenti: non si modifica a mano
+│   ├── documenti/           i PDF dei documenti
+│   ├── verbali/             i PDF dei verbali, e i firmati messi a mano
+│   ├── requisiti/           la pagina web di doorstop
+│   ├── diari_di_bordo/      i diari in PDF, quando ci sono
+│   └── consegne/            le copie congelate di ciò che abbiamo consegnato
+└── riferimenti/             ciò che arriva da fuori: i capitolati del bando
+```
+
+Un sorgente `docs/sorgenti/a/b/X.tex` ha il suo PDF in `docs/compilati/a/b/X.pdf`: lo compila il
+runner «Mosaico, documenti» dopo ogni merge. Le regole complete sono in
+[`docs/README.md`](./docs/README.md) e nelle Norme di Progetto.
+
+## Come lavoriamo
+
+- **Pianificazione:** in OpenProject stanno sprint, carte, stato del lavoro, ore e costi. Le issue
+  e le milestone di GitHub ne sono uno specchio, aggiornato da Mosaico: si scrive in OpenProject.
+- **Rami e pull request:** sviluppo *trunk-based* sul `main`, con pull request impilate
+  ([spr](https://github.com/ejoffe/spr)) e merge *squash*. Ogni PR cita le sue carte (`OP#n`) e
+  passa la CI, il controllo dei documenti e quello del perimetro; la approva il Responsabile in carica
+  (`.github/CODEOWNERS`).
+- **Titoli delle PR:** `tipo(ambito): descrizione.`, con più parti separate da `; ` e il punto in
+  fondo; i tipi sono `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`,
+  `chore` e `revert`.
+- **Documenti:** si scrivono in Mosaico partendo dai modelli di `assets/latex_templates/`; dopo
+  l'approvazione del Responsabile il bot li porta nella repository con una PR, e il runner ne
+  ricompila il PDF, aggiorna la tabella dei verbali qui sotto e il sito.
+- **Diario di bordo:** ogni settimana, dal modello in `assets/pptx_templates/`, salvato come
+  `docs/sorgenti/diario_di_bordo/Diario_di_Bordo_NN.pptx`.
+
+I dettagli stanno nelle [Norme di Progetto](./docs/compilati/documenti/norme_di_progetto/Norme_di_progetto.pdf).
+
+## Requisiti come codice (doorstop)
+
+Casi d'uso e requisiti sono file YAML in `docs/sorgenti/requisiti/`, uno per voce, gestiti con
+[doorstop](https://github.com/doorstop-dev/doorstop): ogni requisito è collegato al caso d'uso o alla
+fonte da cui nasce, e in seguito lo sarà al codice e ai test che lo soddisfano. La pagina web si
+genera in `docs/compilati/requisiti/`.
+
+```sh
+pip install doorstop
+doorstop                                        # controlla collegamenti e revisioni
+doorstop add <PREFISSO>                         # nuova voce nel documento con quel prefisso
+doorstop link <FIGLIO> <GENITORE>               # collega un requisito alla sua fonte
+doorstop publish all docs/compilati/requisiti   # la pagina web
+```
 
 ## Verbali delle Riunioni
 
 <p>
-  I <strong>verbali</strong> (<code>docs/verbali/</code>) documentano le
-  riunioni di team: data, partecipanti, punti trattati, decisioni e compiti assegnati.
+  I <strong>verbali</strong> documentano le riunioni del gruppo e con la proponente: data,
+  partecipanti, punti trattati, decisioni e azioni. I sorgenti stanno in
+  <code>docs/sorgenti/verbali/</code>, i PDF in <code>docs/compilati/verbali/</code>. La tabella la
+  aggiorna il runner «Mosaico, documenti»: non si modifica a mano.
 </p>
 
 <table>
@@ -97,29 +158,9 @@
   </thead>
   <tbody>
     <tr>
-      <td>\dacompletare{AAAA-MM-GG}</td>
-      <td>Cammino dal commit alla decisione e nuovo layout dei documenti</td>
-      <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_11.pdf">Verbale I11</a></td>
-    </tr>
-    <tr>
-      <td>2026-11-26</td>
-      <td>Discussione casi d'uso ed introduzione Doorstop</td>
-      <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_10.pdf">Verbale I10</a></td>
-    </tr>
-    <tr>
-      <td>2026-11-23</td>
-      <td>Design thinking con Var Group</td>
-      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf">Verbale E03</a></td>
-    </tr>
-    <tr>
       <td>2026-11-16</td>
       <td>Mosaico e pianificazione sprint</td>
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_09.pdf">Verbale I09</a></td>
-    </tr>
-    <tr>
-      <td>2026-11-13</td>
-      <td>Organizzazione delle prime settimane con Var Group</td>
-      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_02.pdf">Verbale E02</a></td>
     </tr>
     <tr>
       <td>2026-11-12</td>
@@ -149,7 +190,7 @@
     <tr>
       <td>2026-10-26</td>
       <td>Confronto su dubbi e domande con l'azienda proponente</td>
-      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_01.pdf">Verbale E01</a></td>
+      <td>Verbale E01 (il PDF firmato non è ancora nel repo)</td>
     </tr>
     <tr>
       <td>2026-10-24</td>
@@ -169,53 +210,27 @@
   </tbody>
 </table>
 
-## Capitolati e Specifiche
+## Diario di Bordo
 
 <p>
-  I <strong>capitolati</strong> (<code>docs/capitolati/</code>) sono organizzati
-  in 10 cartelle (<code>C0</code>–<code>C9</code>). La cartella
-  <code>scelta_priorita/</code> contiene la motivazione della scelta
-  dei capitolati per priorità (1, 2, 3) e, in seguito, le specifiche dei requisiti (Prematuro).
+  Il <strong>diario di bordo</strong> è la breve presentazione settimanale al committente: attività
+  svolte, attività pianificate, difficoltà incontrate e domande aperte. Il modello è
+  <a href="./assets/templates/diario_di_bordo/DdB_Template.pptx"><code>DdB_Template.pptx</code></a>,
+  le presentazioni stanno in
+  <a href="./docs/sorgenti/diario_di_bordo/"><code>docs/sorgenti/diario_di_bordo/</code></a>.
 </p>
 
-<dl>
-  <dt><a href="./docs/capitolati/C0/">C0</a></dt>
-  <dd>AIRA: AI Requests Automation</dd>
+## Capitolati
 
-  <dt><a href="./docs/capitolati/C1/">C1</a></dt>
-  <dd>AURA: AI for Understanding, Reasoning and Automation</dd>
-
-  <dt><a href="./docs/capitolati/C2/">C2</a></dt>
-  <dd>Concierge</dd>
-
-  <dt><a href="./docs/capitolati/C3/">C3</a></dt>
-  <dd>Fossdot: Smart Speaker Open Source estensibile e rispettoso della privacy</dd>
-
-  <dt><a href="./docs/capitolati/C4/">C4</a></dt>
-  <dd>Gestione Veicoli e Servizi Post-Vendita</dd>
-  
-  <dt><a href="./docs/capitolati/C5/">C5</a></dt>
-  <dd>RareCare: Piattaforma AI per la raccolta dati e il supporto decisionale nelle malattie rare</dd>
-
-  <dt><a href="./docs/capitolati/C6/">C6</a></dt>
-  <dd>Sistema AI di caching semantico e dashboard FinOps</dd>
-  
-  <dt><a href="./docs/capitolati/C7/">C7</a></dt>
-  <dd>Smart Dashboard: Piattaforma di Business Intelligence potenziata da AI</dd>
-
-  <dt><a href="./docs/capitolati/C8/">C8</a></dt>
-  <dd>Sonar: Documentazione vivente di uno store Shopify</dd
-
-  <dt><a href="./docs/capitolati/C9/">C9</a></dt>
-  <dd>SpecCheck: Skills OpenCode per tracciabilità tra casi d'uso, requisiti e codice sorgente</dd>
-</dl>
+I capitolati del bando (C0–C9), con le loro presentazioni, andranno in `docs/riferimenti/capitolati/`
+(la cartella di ciò che arriva da fuori, VI11D4). Il nostro è C6, *Sistema AI di caching semantico e dashboard FinOps*.
 
 ## Team
 
 <p>
-  I ruoli all'interno del gruppo sono <strong>a rotazione</strong>:
-  ogni membro può assumere responsabilità diverse nei vari cicli
-  di sviluppo.
+  I ruoli all'interno del gruppo sono <strong>a rotazione</strong>: ogni membro assume
+  responsabilità diverse nei vari sprint. Il Responsabile in carica è indicato in
+  <code>.github/CODEOWNERS</code>.
 </p>
 
 <table>
@@ -232,7 +247,7 @@
     <td>2148621</td>
     <td><a href="https://github.com/ZiraelOneTwo">@ZiraelOneTwo</a></td>
   </tr>
-    
+
   <tr>
     <td>Pietro Leonardo Acampora</td>
     <td>2146762</td>
@@ -256,7 +271,7 @@
     <td>2101083</td>
     <td><a href="https://github.com/aycollapse">@aycollapse</a></td>
   </tr>
-  
+
   <tr>
     <td>Riccardo Pozzato</td>
     <td>2147988</td>
@@ -271,34 +286,36 @@
   </tbody>
 </table>
 
-## Setup ed Esecuzione
+## Per iniziare
 
-<ol>
-  <li>Clona il repository:
-    <pre><code>git clone https://github.com/BitCrusher-Team/Progetto_SWE_26-27.git</code></pre>
-  </li>
-  <li>Riproduci l'ambiente ed installa le dipendenze:
-    <pre><code>[Prematuro]</code></pre>
-  </li>
-  <li>Esegui i test:
-    <pre><code>[Prematuro]</code></pre>
-  </li>
-  <li>Lancia l'applicativo:
-    <pre><code>[Prematuro]</code></pre>
-  </li>
-</ol>
+```sh
+git clone https://github.com/BitCrusher-Team/Progetto_SWE_26-27.git
+cd Progetto_SWE_26-27
+git config --local include.path ../.gitconfig   # alias git newstack e git delstack
+git newstack <nome>                             # un ramo usa e getta per ogni pila di PR
+```
 
-## Riferimenti / Strumenti e Tecnologie
+- **spr:** si installa dalla sua [pagina](https://github.com/ejoffe/spr); la configurazione è in
+  `.spr.yml`.
+- **doorstop:** `pip install doorstop`.
+- **LaTeX:** i documenti si scrivono in Mosaico; per compilarli in locale servono pdfLaTeX e i
+  pacchetti di TeX Live latex base, recommended, extra, italiano e cm-super, gli stessi del runner.
+- **Prodotto:** installazione, test e avvio arriveranno con il codice.
 
-<ol>
-  <li>Stacked PR in locale: <a href="https://github.com/ejoffe/spr.git">ejoffe/spr</a></li>
-  <li>Trunk Based Development: <a href="https://trunkbaseddevelopment.com/">link e risorse</a></li>
-</ol>
+## Strumenti e riferimenti
+
+- [OpenProject](https://www.openproject.org/docs/): pianificazione, ore e costi (istanza privata
+  del gruppo);
+- Mosaico: le automazioni del gruppo fra OpenProject e GitHub (workflow in `.github/workflows/`);
+- [spr](https://github.com/ejoffe/spr): pull request impilate;
+- [Trunk Based Development](https://trunkbaseddevelopment.com/);
+- [doorstop](https://github.com/doorstop-dev/doorstop): requisiti come codice.
 
 ---
 
 <p>
   <small>
-    <em>Progetto sviluppato in collaborazione con [Prematuro] — Università di Padova, Informatica, AA 2026/2027</em>
+    <em>Progetto didattico del corso di Ingegneria del Software, Università di Padova, A.A. 2026/2027,
+    per il capitolato C6 di Var Group S.p.A. Licenza MIT.</em>
   </small>
 </p>
