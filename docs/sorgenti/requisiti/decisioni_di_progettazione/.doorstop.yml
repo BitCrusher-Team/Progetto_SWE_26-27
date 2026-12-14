@@ -1,0 +1,12 @@
+settings:
+  digits: 1
+  itemformat: yaml
+  parent: BIS
+  prefix: DP
+  sep: '-'
+attributes:
+  publish:
+  - motivazione
+  - fonte
+  - stato
+  - note

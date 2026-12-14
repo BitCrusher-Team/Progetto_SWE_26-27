@@ -1,0 +1,17 @@
+active: true
+derived: false
+fonte: "ADR 0033; DOM-APC"
+header: "Riuso di piano sul modello di APC"
+level: '1.3'
+links:
+- BIS-033: null
+- BIS-032: null
+- BIS-028: null
+motivazione: "È la versione praticabile del riuso di parti del ragionamento (BIS-037): i blocchi di ragionamento non si trapiantano, un piano come testo sì. A differenza di APC il pianificatore non diventa un modello piccolo, quindi il risparmio viene solo dal ragionamento che il piano evita al modello: è un'ipotesi da misurare (RQD-3). Il recupero per similarità, al posto della corrispondenza esatta di APC, compensa un estrattore non deterministico al prezzo di una soglia in più."
+normative: true
+note: ""
+ref: ''
+reviewed: null
+stato: "dichiarato"
+text: |
+  Dai [turni riusciti](gls:turno-riuscito) in cui l'agente ha usato strumenti si estrae un [piano](gls:piano), ripulito dai dati del turno. Un [estrattore di parole chiave](gls:estrattore-di-parole-chiave) zero-shot ricava l'[intento](gls:intento) della richiesta d'apertura; il piano si recupera con un [bi-encoder](gls:bi-encoder) e un [cross-encoder](gls:cross-encoder); il modello di Anthropic indicato nella richiesta la esegue con il piano aggiunto per [iniezione di contesto](gls:iniezione-di-contesto). È un adattamento di [APC](gls:apc).
