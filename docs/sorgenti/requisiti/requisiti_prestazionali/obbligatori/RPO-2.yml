@@ -1,0 +1,16 @@
+active: true
+decisione: "V3D13"
+derived: false
+header: "Aggiornamento dei dati di costo"
+level: '1.2'
+links:
+- BIS-006: null
+- UC-17: null
+normative: true
+note: "Per Var Group «near real-time» significa al più un giorno: la voce near-real-time del Glossario di progetto va corretta (glossari.yml, da_correggere). È un ritardo massimo: nulla vieta di fare meglio. Da chiarire se il limite vale anche per la previsione di spesa (UC-20) e per gli avvisi di budget (UC-19)."
+ref: ''
+reviewed: null
+stato: "dichiarato"
+text: |
+  Il [costo sostenuto](gls:costo-sostenuto) e il [costo evitato](gls:costo-evitato) di una richiesta di generazione sono consultabili, attribuiti all'[utente](gls:utente) e al [team](gls:team), al più un giorno dopo la richiesta.
+verifica: "Misurazione: su un campione di richieste si misura il ritardo tra l'istante della richiesta e la comparsa dei suoi costi nei dati consultabili; nessun ritardo supera un giorno."
