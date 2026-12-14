@@ -305,6 +305,13 @@
                     data-bs-placement="left"
                     title="BIS-036">1.36 FinOps in LiteLLM (BIS-036)</a>
                 </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-038"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-038">1.38 Decidere per ogni richiesta (BIS-038)</a>
+                </li>
                 </ul>
                 </ul>
             </ul>
@@ -351,7 +358,7 @@
       <H1><p>Test document for development of <em>Doorstop</em></p></H1>
       <h2 id="BIS-001">1.1 Pagare una sola volta le domande equivalenti <small>(BIS-001)</small></h2>
 <p>Var Group paga a consumo ogni richiesta ai modelli, anche quando una domanda equivalente ha già ricevuto risposta, e vuole evitare di pagare più volte la stessa risposta.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
 <table>
 <thead>
 <tr>
@@ -397,7 +404,7 @@
 </table>
 <h2 id="BIS-003">1.3 Misurare il risparmio reale <small>(BIS-003)</small></h2>
 <p>Var Group vuole misurare il risparmio reale prodotto dalla cache. Il monitoraggio dei costi spetta agli amministratori di LiteLLM; per l'utente il dato è accessorio.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
+<p><em>Child links:</em> <a href="DP.html#DP-5">DP-5 Gruppo di controllo per il costo evitato del riuso di piano</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
 <table>
 <thead>
 <tr>
@@ -677,7 +684,7 @@
 </table>
 <h2 id="BIS-015">1.15 Soglia e invalidazione <small>(BIS-015)</small></h2>
 <p>Il capitolato chiede una soglia di similarità configurabile e l'invalidazione per TTL e per versioning.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
 <table>
 <thead>
 <tr>
@@ -726,7 +733,7 @@
 </table>
 <h2 id="BIS-017">1.17 Latenza <small>(BIS-017)</small></h2>
 <p>Il sistema non deve aggiungere più di 500 ms al tempo di risposta normale.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="DP.html#DP-4">DP-4 Tempo per livello, salto dei livelli e rami paralleli</a></p>
 <table>
 <thead>
 <tr>
@@ -751,7 +758,7 @@
 </table>
 <h2 id="BIS-018">1.18 Risparmio e accuratezza <small>(BIS-018)</small></h2>
 <p>Il risparmio non deve essere totale: va bilanciato con l'accuratezza. Un risparmio del 50% è più che buono con un'accuratezza alta: almeno l'80% secondo gli appunti di gruppo, 90 casi giusti su 100 secondo gli appunti di Alex Singh.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
 <table>
 <thead>
 <tr>
@@ -776,7 +783,7 @@
 </table>
 <h2 id="BIS-019">1.19 Il punto di equilibrio <small>(BIS-019)</small></h2>
 <p>Var Group vuole scegliere il punto di equilibrio sulla curva tra costo e precisione. Una risposta riusata che non c'entra è inutile; una risposta imprecisa ma pertinente fa meno danni.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<p><em>Child links:</em> <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
 <table>
 <thead>
 <tr>
@@ -797,7 +804,7 @@
 </table>
 <h2 id="BIS-020">1.20 Lettore in ombra <small>(BIS-020)</small></h2>
 <p>Var Group suggerisce un «lettore in ombra» per stimare la confidenza e calibrare le soglie sul ragionamento.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<p><em>Child links:</em> <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
 <table>
 <thead>
 <tr>
@@ -818,7 +825,7 @@
 </table>
 <h2 id="BIS-021">1.21 Le ottimizzazioni funzionano? <small>(BIS-021)</small></h2>
 <p>La dashboard deve far capire se le ottimizzazioni funzionano, e se funzionano solo per certe categorie di utenti.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a></p>
+<p><em>Child links:</em> <a href="DP.html#DP-5">DP-5 Gruppo di controllo per il costo evitato del riuso di piano</a>, <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a></p>
 <table>
 <thead>
 <tr>
@@ -868,7 +875,7 @@
 </table>
 <h2 id="BIS-023">1.23 Continuità del servizio <small>(BIS-023)</small></h2>
 <p>Var Group vuole continuità del servizio: il caching è un processo di supporto e non deve impedire alle richieste di ricevere risposta.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="DP.html#DP-4">DP-4 Tempo per livello, salto dei livelli e rami paralleli</a></p>
 <table>
 <thead>
 <tr>
@@ -986,6 +993,7 @@
 </table>
 <h2 id="BIS-028">1.28 Vincoli dell'ambiente Anthropic <small>(BIS-028)</small></h2>
 <p>Nei modelli Claude attuali un blocco di ragionamento è legato a tutto ciò che lo precede: istruzioni di sistema, strumenti e messaggi. Se cambia, il blocco non è più valido. Il prompt caching di Anthropic riconosce solo prefissi identici.</p>
+<p><em>Child links:</em> <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
 <table>
 <thead>
 <tr>
@@ -1066,6 +1074,7 @@
 </table>
 <h2 id="BIS-032">1.32 Dove si può ottimizzare il ragionamento <small>(BIS-032)</small></h2>
 <p>Var Group chiede di individuare dove si può ottimizzare il ragionamento nei prompt one-shot, con un elenco delle aree.</p>
+<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
 <table>
 <thead>
 <tr>
@@ -1090,6 +1099,7 @@
 </table>
 <h2 id="BIS-033">1.33 Ottimizzare parti dell'agente <small>(BIS-033)</small></h2>
 <p>Opzionale: ottimizzare singole parti dell'attività dell'agente, ad esempio ridurre le <a href="gls:skill">skill</a> e gli <a href="gls:strumento">strumenti</a> considerati in base alla domanda, così da usare meno contesto e meno ragionamento. Var Group suggerisce una RAG.</p>
+<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
 <table>
 <thead>
 <tr>
@@ -1166,6 +1176,27 @@
 <tr>
 <td>fonte</td>
 <td>DT-A</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-038">1.38 Decidere per ogni richiesta <small>(BIS-038)</small></h2>
+<p>Per ogni richiesta il sistema stabilisce se la risposta è cachabile, se è già presente in cache o se conviene saltare del tutto le ottimizzazioni.</p>
+<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>V3D1; VE3 §1</td>
 </tr>
 <tr>
 <td>stato</td>
