@@ -1,0 +1,16 @@
+active: true
+derived: false
+fonte: "ADR 0033"
+header: "Tempo per livello, salto dei livelli e rami paralleli"
+level: '1.4'
+links:
+- BIS-017: null
+- BIS-023: null
+motivazione: "Sul miss completo, il caso più frequente a cache fredda, i tempi dei livelli si sommerebbero; con i due rami in parallelo il costo è il più lungo dei due. I tempi dipendono soprattutto dall'esecuzione dei [modelli ausiliari](gls:modello-ausiliario) su GPU: su CPU un modello generativo da 2 miliardi di parametri richiede secondi, non centinaia di millisecondi. Da chiedere a Var Group quale infrastruttura è disponibile."
+normative: true
+note: ""
+ref: ''
+reviewed: null
+stato: "dichiarato"
+text: |
+  Il limite di 500 ms si divide fra i livelli secondo RPO-2. Il riconoscimento di equivalenza e l'estrazione della parola chiave partono insieme, appena fallisce la ricerca esatta; un livello che non ha più margine si salta.
