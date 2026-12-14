@@ -1,0 +1,346 @@
+% Titolo: Organizzazione della documentazione, casi d'uso e formazione su LiteLLM e FinOps
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% Rientro uniforme per tutti i paragrafi.
+\setlength{\parindent}{0pt}
+\setlength{\headheight}{14pt}
+% Loghi disponibili sia nel repository sia nel progetto Overleaf.
+\graphicspath{{assets/images/LogoVerbali/}{../../../../assets/images/LogoVerbali/}{./}}
+
+% --- CONFIGURAZIONE HEADER E FOOTER ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Interno N. 12}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Configurazione link indice
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Dati da completare prima dell'approvazione (in rosso)
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+% Codice o percorso in monospazio, che va a capo dopo - / _ : (come nelle Norme)
+\ExplSyntaxOn
+\tl_new:N \l__vi_cod_tl
+\cs_generate_variant:Nn \tl_replace_all:Nnn { NVn }
+\NewDocumentCommand{\cod}{m}
+  {
+    \tl_set:Nn \l__vi_cod_tl {#1}
+    \tl_replace_all:Nnn \l__vi_cod_tl { - } { -\allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { / } { /\allowbreak }
+    \tl_replace_all:NVn \l__vi_cod_tl \c_colon_str { \c_colon_str \allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { \_ } { \_\allowbreak }
+    \texttt { \tl_use:N \l__vi_cod_tl }
+  }
+\ExplSyntaxOff
+
+% ==========================================
+% \RifDecisione{codice}: collegamento a una decisione di un verbale
+% (Norme di Progetto, bur:colonnadecisionale e cnv:ancore; ADR 0032).
+%   \RifDecisione{V3D2}   -> Verbale_esterno_03.pdf#nameddest=V3D2
+%   \RifDecisione{VI10D1} -> Verbale_interno_10.pdf#nameddest=VI10D1
+% Il codice deve contenere il numero del verbale e quello della decisione.
+% ==========================================
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+    \centering
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Interna \#12}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v1.0.0 \\
+        \textbf{Data della riunione:} 2026-12-01 \\
+        \textbf{Data ultima modifica:} 13 dicembre 2026
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+\hypersetup{pageanchor=true}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% (dalla versione più recente; all'approvazione: 1.0.0 la prima volta, poi i+1.0.0)
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+1.0.0 & 2026-12-01 & Marco Bollettin & - & Approvazione per il rilascio. \\ \hline
+0.1.4 & 2026-12-01 & Pietro L. Acampora & Erik Giuliano & Correzione versione verbale\\ \hline
+0.1.3 & 2026-12-01 & Pietro L. Acampora & Erik Giuliano & Corrette assegnazioni codici  OP e assegnazioni delle attività\\ \hline
+0.1.2 & 2026-12-01 & Pietro L. Acampora & Erik Giuliano & Assegnazione delle azioni da svolgere \\ \hline
+0.1.1 & 2026-12-01 & Pietro Leonardo Acampora & - & Inserimento dei dati della riunione, del resoconto, delle decisioni motivate e delle azioni da svolgere. \\ \hline
+0.1.0 & 2026-12-01 & Pietro Leonardo Acampora & - & Prima stesura del verbale di riunione. \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+
+% ==========================================
+% INDICE
+% ==========================================
+\tableofcontents
+\newpage
+
+% ==========================================
+% 1. INFORMAZIONI GENERALI
+% ==========================================
+\section{Informazioni Generali}
+\begin{itemize}
+    \item \textbf{Luogo/Piattaforma:} Riunione Discord
+    \item \textbf{Data:} 2026-12-01
+    \item \textbf{Orario di inizio:} 19:00
+    \item \textbf{Orario di fine:} 20:30
+    \item \textbf{Responsabile:} Marco Bollettin
+    \item \textbf{Scriba:} Pietro Leonardo Acampora
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Pietro Leonardo Acampora & 2146762 \\ \hline
+Marco Bollettin & 2147955 \\ \hline
+Alexandru Mitu & 2101083 \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+Alex Singh & 2148621 \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+Erik Giuliano & 2138012 \\ \hline
+\end{tabularx}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Nessuno & --- \\ \hline
+\end{tabularx}
+
+% ==========================================
+% 2. ORDINE DEL GIORNO
+% ==========================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+Gli argomenti previsti per la riunione odierna sono:
+\begin{enumerate}
+    \item Estensione della compilazione della documentazione ai file YAML di Doorstop.
+    \item Creazione di un documento unico di retrospettiva degli sprint.
+    \item Utilizzo di Mermaid per rappresentare e discutere i casi d'uso.
+    \item Organizzazione di una formazione interna su LiteLLM.
+    \item Condivisione delle conoscenze sulle tecnologie del dominio di progetto.
+    \item Allineamento delle versioni dei verbali e dei dati in \cod{content.js}.
+    \item Organizzazione di un incontro di contatto su FinOps.
+    \item Organizzazione di una successiva condivisione interna su FinOps.
+\end{enumerate}
+
+% ==========================================
+% 3. RESOCONTO DELLA RIUNIONE
+% (una sottosezione per argomento dell'ordine del giorno; le decisioni si citano col loro codice,
+% es. \RifDecisione{VI11D1})
+% ==========================================
+\newpage
+\section{Resoconto della Riunione}
+
+\subsection{Compilazione dei file YAML di Doorstop}
+Il gruppo ha discusso la necessità di rendere consultabili, insieme al resto della documentazione, anche i contenuti mantenuti nei file YAML di Doorstop. La sola disponibilità dei sorgenti rende meno immediata la lettura delle informazioni e il loro confronto durante le attività di analisi e verifica.
+
+È stato quindi concordato di estendere il processo di compilazione della documentazione anche a questi file, predisponendo una rappresentazione leggibile dei contenuti e conservando il collegamento con i rispettivi sorgenti. L'intervento costituisce un'attività da pianificare e realizzare (\RifDecisione{VI12D1}).
+
+\subsection{Documento unico di retrospettiva degli sprint}
+Il gruppo ha rilevato l'esigenza di disporre di una visione continuativa dell'andamento del progetto. Le osservazioni sui singoli sprint devono poter essere confrontate nel tempo, così da riconoscere le difficoltà ricorrenti e valutare se le modifiche organizzative adottate producono i miglioramenti attesi.
+
+Si è deciso di creare un documento unico che raccolga le retrospettive di tutti gli sprint. Il documento darà evidenza dell'avanzamento del progetto, degli aspetti che hanno funzionato e dei margini di miglioramento, mantenendo distinguibili i contributi relativi ai diversi sprint (\RifDecisione{VI12D2}).
+
+\subsection{Diagrammi Mermaid per i casi d'uso}
+Durante il confronto sui casi d'uso è emersa l'utilità di affiancare alle descrizioni testuali una rappresentazione grafica condivisa. La lettura di un diagramma può facilitare il confronto sui rapporti fra attori, funzionalità e confini del sistema, facendo emergere più rapidamente eventuali interpretazioni differenti.
+
+Il gruppo ha pertanto concordato la creazione di diagrammi Mermaid per i casi d'uso. I diagrammi saranno impiegati come supporto alla comunicazione interna e al chiarimento dei casi d'uso, mantenendoli coerenti con le rispettive descrizioni (\RifDecisione{VI12D3}).
+
+\subsection{Formazione interna su LiteLLM}
+Il gruppo ha discusso l'opportunità di dedicare un incontro all'approfondimento di LiteLLM, così da condividere una base comune prima di affrontare le attività che ne richiedono l'utilizzo. L'incontro sarà orientato a chiarire il ruolo della tecnologia nel progetto, i concetti necessari per comprenderne il funzionamento e i dubbi emersi durante lo studio.
+
+La preparazione e la conduzione della formazione interna sono affidate ad Alexandru Mitu in coppia con Alex Singh. La data e l'organizzazione dell'incontro saranno concordate con il gruppo (\RifDecisione{VI12D4}).
+
+\subsection{Condivisione delle tecnologie del dominio di progetto}
+Oltre agli approfondimenti dedicati alle singole tecnologie, il gruppo ha individuato la necessità di un momento di condivisione più generale sul dominio del progetto. La distribuzione delle attività di studio può infatti portare i componenti ad approfondire argomenti diversi, rendendo utile un confronto che metta in relazione le conoscenze acquisite.
+
+Si è deciso di organizzare una riunione nella quale spiegare e chiarire le tecnologie del dominio, il loro contributo al progetto e i collegamenti fra esse. L'obiettivo è costruire una comprensione condivisa e raccogliere le questioni che richiedono ulteriori approfondimenti (\RifDecisione{VI12D5}).
+
+\subsection{Allineamento delle versioni dei verbali e di content.js}
+Il gruppo ha discusso la necessità di sistemare le versioni riportate in alcuni verbali e i dati corrispondenti in \cod{content.js}. Il riferimento a versioni non allineate può rendere meno chiaro quale revisione di un documento sia effettivamente disponibile e quale debba essere consultata.
+
+È stato concordato di verificare i documenti interessati e di correggere le informazioni di versione, allineando i dati pubblicati in \cod{content.js} a quelli dei verbali. L'attività dovrà preservare la coerenza fra i documenti e le informazioni con cui sono presentati nel sito del gruppo (\RifDecisione{VI12D6}).
+
+\subsection{Incontro di contatto su FinOps}
+Per approfondire gli aspetti di FinOps rilevanti per il progetto, il gruppo ha concordato di organizzare un incontro di contatto dedicato all'argomento. Il confronto servirà a raccogliere indicazioni utili e a chiarire le questioni da considerare nelle attività successive.
+
+Erik Giuliano e Antonio Tufano si occuperanno congiuntamente dell'incontro. Gli elementi emersi costituiranno la base per la successiva condivisione interna, così da rendere disponibili al gruppo i chiarimenti ottenuti (\RifDecisione{VI12D7}).
+
+\subsection{Condivisione interna su FinOps}
+Il gruppo ha stabilito di accompagnare l'incontro di contatto con un momento di restituzione interna. Le informazioni raccolte dovranno essere condivise e discusse con tutti i componenti, affinché possano contribuire alle attività del progetto.
+
+Antonio Tufano curerà l'incontro di condivisione su FinOps, riprendendo i concetti approfonditi e i chiarimenti ottenuti e lasciando spazio alle domande del gruppo. La pianificazione terrà conto dello svolgimento del precedente incontro di contatto (\RifDecisione{VI12D8}).
+
+% ==========================================
+% 4. DECISIONI
+% (una riga per decisione; il codice VI<M>D<N> è l'ancora: \hypertarget{VI11D1}{VI11D1})
+% ==========================================
+\section{Decisioni}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.6cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+}
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endhead
+
+\hypertarget{VI12D1}{VI12D1}
+& Estendere la compilazione della documentazione ai file YAML gestiti con Doorstop.
+& Rendere i contenuti dei sorgenti consultabili insieme agli altri documenti e facilitarne la lettura e la verifica. \\ \hline
+\hypertarget{VI12D2}{VI12D2}
+& Creare un documento unico che raccolga le retrospettive di tutti gli sprint, l'andamento del progetto e i margini di miglioramento.
+& Conservare una visione continuativa del progetto e confrontare nel tempo problemi ricorrenti e azioni di miglioramento. \\ \hline
+\hypertarget{VI12D3}{VI12D3}
+& Realizzare diagrammi Mermaid dei casi d'uso come supporto al confronto all'interno del gruppo.
+& Facilitare la comprensione condivisa dei casi d'uso e individuare eventuali differenze di interpretazione. \\ \hline
+\hypertarget{VI12D4}{VI12D4}
+& Organizzare una formazione interna su LiteLLM, a cura di Alexandru Mitu e Alex Singh.
+& Condividere le conoscenze necessarie all'utilizzo della tecnologia nel progetto e chiarire i dubbi del gruppo. \\ \hline
+\hypertarget{VI12D5}{VI12D5}
+& Organizzare una riunione di condivisione per spiegare e chiarire le tecnologie del dominio di progetto.
+& Mettere in comune gli approfondimenti dei componenti e costruire una comprensione condivisa del ruolo delle tecnologie. \\ \hline
+\hypertarget{VI12D6}{VI12D6}
+& Sistemare le versioni di alcuni verbali e allineare le informazioni corrispondenti in \cod{content.js}.
+& Garantire coerenza fra le versioni dei documenti e i dati pubblicati nel sito del gruppo. \\ \hline
+\hypertarget{VI12D7}{VI12D7}
+& Organizzare un incontro di contatto su FinOps, a cura di Erik Giuliano e Antonio Tufano.
+& Raccogliere indicazioni e chiarimenti sugli aspetti di FinOps rilevanti per il progetto. \\ \hline
+\hypertarget{VI12D8}{VI12D8}
+& Organizzare una condivisione interna su FinOps, a cura di Antonio Tufano, a seguito dell'incontro di contatto.
+& Rendere disponibili a tutti i componenti le conoscenze acquisite e discutere i chiarimenti ottenuti. \\ \hline
+\end{longtable}
+
+% ==========================================
+% 5. AZIONI DA SVOLGERE (TO-DO)
+% (una riga per azione; «Codice Rif.» è la carta in OpenProject, OP\#n, o «da creare» finche' non c'è:
+% la carta si crea entro 24 ore, Norma bur:decisioni)
+% ==========================================
+\section{Azioni da Svolgere (To-Do)}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{4.3cm}|
+>{\raggedright\arraybackslash}p{2.7cm}|
+>{\raggedright\arraybackslash}p{2.0cm}|
+>{\raggedright\arraybackslash}p{3.0cm}|
+}
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endhead
+
+OP\#75 & Estendere la compilazione della documentazione ai file YAML di Doorstop. & Alex Singh & 2026-12-11 & \RifDecisione{VI12D1} \\ \hline
+OP\#83 & Creare il documento unico delle retrospettive degli sprint, includendo andamento e margini di miglioramento. & Marco Bollettin & 2026-12-04 & \RifDecisione{VI12D2} \\ \hline
+OP\#84 & Realizzare i diagrammi Mermaid dei casi d'uso, coerenti con le descrizioni testuali. & Alex Singh & 2026-12-03 & \RifDecisione{VI12D3} \\ \hline
+OP\#85 & Preparare e svolgere la formazione interna su LiteLLM. & Alexandru Mitu e Alex Singh & 2026-12-11 & \RifDecisione{VI12D4} \\ \hline
+OP\#86 & Organizzare la riunione di condivisione sulle tecnologie del dominio di progetto. & Alex Singh & 2026-12-11 & \RifDecisione{VI12D5} \\ \hline
+OP\#87 & Verificare e correggere le versioni dei verbali interessati e i dati corrispondenti in \cod{content.js}. & Erik Giuliano & 2026-12-11 & \RifDecisione{VI12D6} \\ \hline
+OP\#88 & Organizzare e svolgere l'incontro di contatto su FinOps. & Erik Giuliano e Antonio Tufano & 2026-12-11 & \RifDecisione{VI12D7} \\ \hline
+OP\#89 & Preparare e svolgere la condivisione interna su FinOps. & Antonio Tufano & 2026-12-11 & \RifDecisione{VI12D8} \\ \hline
+OP\#82 & Redazione del Verbale Interno \#12. & Pietro Leonardo Acampora & Entro 24 ore & \cod{bur:verbale} \\ \hline
+OP\#90 & Verifica del Verbale Interno \#12. & Erik Giuliano & Dopo la redazione & \cod{bur:verbale} \\ \hline
+\end{longtable}
+
+
+% ==========================================
+% 6. PROSSIMA RIUNIONE
+% ==========================================
+\section{Prossima Riunione}
+\begin{itemize}
+    \item \textbf{Data:} Da concordare
+    \item \textbf{Ora:} Da concordare
+    \item \textbf{OdG preliminare:} Da concordare
+\end{itemize}
+
+\end{document}
