@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head><title>doc-RQO</title>
+  <meta charset="utf-8" />
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" href="../template/bootstrap.min.css" />
+  <link rel="stylesheet" href="../template/general.css" />
+  <link type="text/css" rel="stylesheet" href="../template/doorstop.css" />
+  <!-- Load MathJax 3 from the template directory -->
+  <script src="../template/tex-mml-chtml.js" id="MathJax-script" async></script>
+  <!-- MathJax 3 Configuration -->
+  <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+<link rel="stylesheet" href="../../../../assets/css/doorstop.css" />
+</head>
+<body>
+
+  <header class="navbar navbar-expand-lg navbar-dark bd-navbar sticky-top text-bg-secondary">
+  <nav class="container-xxl bd-gutter flex-wrap flex-lg-nowrap" aria-label="Document attributes">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Documents</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../traceability.html">Traceability</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contents
+            </a>
+            <ul class="dropdown-menu" style="max-height: 70vh; overflow-y: auto;">
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#toc"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="toc">Table of Contents</a>
+                </li>
+                    <ul>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RQO-1"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RQO-1">1.1 Accuratezza del riuso (RQO-1)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RQO-2"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RQO-2">1.2 Continuità del servizio (RQO-2)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RQO-3"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RQO-3">1.3 Copertura del codice (RQO-3)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RQO-4"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RQO-4">1.4 Riconoscimento delle richieste non permanenti (RQO-4)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RQO-5"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RQO-5">1.5 Affidabilità della probabilità di equivalenza (RQO-5)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RQO-6"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RQO-6">1.6 Piani privi di dati sensibili (RQO-6)</a>
+                </li>
+                </ul>
+                </ul>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <!-- Insert logotype. -->
+            <img src="../template/logo-black-white.png" alt="Doorstop" height="128"
+              class="d-inline-block align-text-top">
+          </div>
+        </div>
+        <div class="col-6 align-self-center">
+          <div class="bd-lead text-nowrap text-center">
+            <span class="text-monospace"><strong>doc-RQO</strong></span>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">Ref</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">By</span>
+            <p><span class="text-monospace">-</span></p>
+            <span class="text-muted">Issue</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </nav>
+</header>
+<div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+  <main class="bd-main order-1">
+    <div class="bd-intro ps-lg-4">
+      <H1><p>Test document for development of <em>Doorstop</em></p></H1>
+      <h2 id="RQO-1">1.1 Accuratezza del riuso <small>(RQO-1)</small></h2>
+<p>Sul carico di riferimento, in almeno l'80% delle richieste servite con <a href="gls:riuso">riuso</a> la richiesta e la <a href="gls:richiesta-d-origine">richiesta d'origine</a> dell'<a href="gls:elemento-conservato">elemento conservato</a> riusato sono <a href="gls:richieste-equivalenti">richieste equivalenti</a> secondo valutatori umani, con un livello di confidenza del 95%.</p>
+<p>Equivalentemente, i <a href="gls:falso-hit">falsi hit</a> sono al più il 20% dei riusi.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-018">BIS-018 Risparmio e accuratezza</a>, <a href="BIS.html#BIS-019">BIS-019 Il punto di equilibrio</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a>, <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>Valutazione probabilistica su un campione di coppie (richiesta, richiesta d'origine) giudicate da valutatori umani, provenienti dal lettore in ombra (UC-15) e dall'insieme di valutazione del gruppo: il limite inferiore dell'intervallo di confidenza al 95% non è sotto l'80%.</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>V3D4; V3D15</td>
+</tr>
+<tr>
+<td>note</td>
+<td>La soglia è ancora da decidere, in base all'efficacia raggiungibile dal sistema che stiamo costruendo. Il gruppo propone il 90%. Il punto di equilibrio con il risparmio (RQD-1) resta da trovare. «Sul 95% dei campioni» è inteso come livello di confidenza del 95%: da confermare. Da decidere se distinguere i riusi «imprecisi ma pertinenti» da quelli «non pertinenti» (BIS-019) con una seconda soglia.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RQO-2">1.2 Continuità del servizio <small>(RQO-2)</small></h2>
+<p>Un guasto o un'indisponibilità del sistema non impedisce a una <a href="gls:richiesta-di-generazione">richiesta di generazione</a> di ricevere risposta.</p>
+<p>Quando il sistema non riesce a stabilire se esiste un <a href="gls:elemento-valido">elemento valido</a> riusabile, la richiesta è servita dal <a href="gls:provider">provider</a> come se l'elemento non esistesse.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-023">BIS-023 Continuità del servizio</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>Test A/B: lo stesso insieme di richieste di prova si invia con il sistema funzionante e con le funzioni di riuso e di conservazione rese indisponibili; in entrambi i casi tutte le richieste ricevono risposta.</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>V3D14</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Il comportamento («si prosegue come se l'elemento non esistesse») è anche in UC-01, scenario 2b: qui si fissa la proprietà di affidabilità. Da chiarire se la continuità riguarda anche la registrazione dei costi, e se un costo non registrato durante un guasto si recupera dopo o si perde.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RQO-3">1.3 Copertura del codice <small>(RQO-3)</small></h2>
+<p>I test automatici raggiungono una <a href="gls:coverage">coverage</a> di almeno il 70% del codice prodotto dal gruppo.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-029">BIS-029 Qualità contrattuale</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>Rapporto di copertura prodotto da uno strumento di misura nella CI a ogni integrazione sul ramo principale.</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Fonte: capitolato, p. 10, tramite BIS-029; nessuna decisione di verbale esterno. Da decidere il tipo di copertura (righe, rami o entrambi) e il perimetro: la proposta è il codice scritto dal gruppo, escluso il codice di LiteLLM non modificato.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RQO-4">1.4 Riconoscimento delle richieste non permanenti <small>(RQO-4)</small></h2>
+<p>Sull'insieme di valutazione, il sistema riconosce come <a href="gls:richiesta-non-permanente">non permanenti</a> almeno il 95% delle richieste non permanenti.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-014">BIS-014 Domande non permanenti</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>Valutazione probabilistica su un insieme di richieste di cui il gruppo ha stabilito se sono permanenti; si riporta la quota riconosciuta con il suo intervallo di confidenza.</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>V3D3</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Ipotesi del gruppo: Var Group chiede che le richieste non permanenti non siano conservate o lo siano al più per un giorno (BIS-014, V3D3), ma non fissa una soglia di riconoscimento. Il requisito limita i non riconoscimenti, non i falsi allarmi: da decidere se serve anche un limite sulle richieste permanenti riconosciute per errore. Attenzione: UC-01 (5b) dà come scadenza massima 1 settimana, BIS-014 e UC-13 un giorno.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RQO-5">1.5 Affidabilità della probabilità di equivalenza <small>(RQO-5)</small></h2>
+<p>Sull'insieme di valutazione, le coppie di richieste si raggruppano in intervalli di ampiezza 0,1 secondo la probabilità di equivalenza stimata dal sistema.</p>
+<p>In ogni intervallo che contiene almeno 30 coppie, la frazione di coppie di <a href="gls:richieste-equivalenti">richieste equivalenti</a> differisce dal centro dell'intervallo di al più 0,1.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-019">BIS-019 Il punto di equilibrio</a>, <a href="BIS.html#BIS-020">BIS-020 Lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>Valutazione probabilistica su coppie giudicate da valutatori umani: per ogni intervallo con almeno 30 coppie si confronta la frazione di coppie equivalenti con il centro dell'intervallo.</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>V3D4; V3D14</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Ipotesi del gruppo. Var Group chiede di calibrare le soglie con il lettore in ombra (BIS-020, V3D14) e di scegliere il punto di equilibrio tra costo e precisione (BIS-019): senza questa proprietà la severità del riconoscimento (UC-16) non avrebbe il significato promesso a Var Group. La voce «probabilità di equivalenza» va aggiunta al glossario.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RQO-6">1.6 Piani privi di dati sensibili <small>(RQO-6)</small></h2>
+<p>Su un campione di almeno 200 piani conservati consecutivi, nessun piano contiene <a href="gls:dato-sensibile">dati sensibili</a> della <a href="gls:richiesta-di-primo-turno">richiesta di primo turno</a> da cui è nato.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a>, <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="BIS.html#BIS-027">BIS-027 Dati personali conservati</a>, <a href="BIS.html#BIS-033">BIS-033 Ottimizzare parti dell'agente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>Valutazione probabilistica: valutatori umani esaminano almeno 200 piani conservati consecutivi e le relative richieste d'origine; il requisito è soddisfatto se non trovano dati sensibili.</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>V3D2; V3D3; V3D9</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Da discutere. Nessun errore su 200 piani dà un limite superiore di circa 1,5% al 95% (regola del 3). La pulizia del piano la fa un modello: non è garantita per costruzione. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: il collegamento più vicino è BIS-033 (V3D9); da coordinare con i requisiti funzionali (#102). La voce «piano» va aggiunta al glossario.</td>
+</tr>
+</tbody>
+</table>
+    </div>
+  </main>
+</div>
+<script src="../template/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
