@@ -159,7 +159,11 @@ window.BC_CONTENT = {
     { id: "E03", tipo: "esterno", data: "2026-11-23", titolo: "Design thinking con Var Group",
       versione: "v1.1.0", redattore: "Alexandru Mitu",
       verificatore: "-",
-      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf" }
+      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf" },
+    { id: "I12", tipo: "interno", data: "2026-12-01", titolo: "Organizzazione della documentazione, casi d'uso e formazione su LiteLLM e FinOps",
+      versione: "v1.0.0", redattore: "Pietro Leonardo Acampora",
+      verificatore: "-",
+      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf" }
   ],
 
   // Diari di bordo: il numero si legge dal nome del file. La data è quella

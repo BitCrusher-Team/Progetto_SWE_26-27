@@ -1,0 +1,732 @@
+<!DOCTYPE html> 
+<html lang='it' xml:lang='it'> 
+<head><title>Verbale interno 12 · Organizzazione della documentazione, casi d&#x27;uso e formazione su LiteLLM e FinOps</title> 
+<meta charset='utf-8' /> 
+<meta content='TeX4ht (https://tug.org/tex4ht/)' name='generator' /> 
+<meta content='width=device-width,initial-scale=1' name='viewport' /> 
+<link href='index.css' rel='stylesheet' type='text/css' /> 
+<meta content='index.tex' name='src' /> 
+<link rel="stylesheet" href="../../../../../assets/css/documento.css" />
+</head><body>
+<!-- l. 84 --><p class='noindent'>
+                                                                                       
+                                                                                       
+</p>
+<div class='minipage'><!-- l. 89 --><p class='noindent'><img alt='PIC' height='143' src='../../../../../assets/images/LogoVerbali/UnipdLogoRosso.png' width='143' />                                   </p></div>         <div class='minipage'><img alt='PIC' height='143' src='../../../../../assets/images/LogoVerbali/BitCrusherTeamNero.png' width='143' />                                                   </div>
+<!-- l. 98 --><p class='noindent'><span class='ecbx-1440'>UNIVERSITÀ DEGLI STUDI DI PADOVA</span><br />
+<span class='ecrm-1200'>Corso di Laurea in Informatica</span><br />
+<span class='ecrm-1200'>Insegnamento di Ingegneria del Software</span><br />
+<span class='ecrm-1200'>Anno Accademico 2026/2027</span><br />
+<span class='ecbx-2488'>Verbale di Riunione</span><br />
+<span class='ecrm-1440'>Riunione Interna #12</span>
+</p>
+<div class='flushleft'>
+<!-- l. 112 --><p class='noindent'>
+ <span class='ecbx-1200'>Gruppo: </span><span class='ecrm-1200'>Bit Crusher</span><br />
+<span class='ecbx-1200'>Email: </span><span class='ecrm-1200'>bitcrusherteam@gmail.com</span><br />
+<span class='ecbx-1200'>Versione: </span><span class='ecrm-1200'>v1.0.0</span><br />
+<span class='ecbx-1200'>Data della riunione: </span><span class='ecrm-1200'>2026-12-01</span><br />
+<span class='ecbx-1200'>Data ultima modifica: </span><span class='ecrm-1200'>13 dicembre 2026</span></p></div>
+                                                                                       
+                                                                                       
+<!-- l. 124 --><p class='noindent'>
+                                                                                       
+                                                                                       
+
+</p>
+<h3 class='likesectionHead' id='registro-delle-modifiche'><a id='x1-1000'></a>Registro delle Modifiche</h3>
+<div class='center'>
+<!-- l. 132 --><p class='noindent'>
+</p>
+ <table class='tabular' id='TBL-3'><colgroup id='TBL-3-1g'><col id='TBL-3-1' /></colgroup><colgroup id='TBL-3-2g'><col id='TBL-3-2' /></colgroup><colgroup id='TBL-3-3g'><col id='TBL-3-3' /></colgroup><colgroup id='TBL-3-4g'><col id='TBL-3-4' /></colgroup><colgroup id='TBL-3-5g'><col id='TBL-3-5' /></colgroup><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-1-1' style='white-space:normal; text-align:left;'> <span class='ecbx-1095'>Versione </span></td><td class='td11' id='TBL-3-1-2' style='white-space:normal; text-align:left;'> <span class='ecbx-1095'>Data       </span></td><td class='td11' id='TBL-3-1-3' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'><span class='ecbx-1095'>Autore</span>               </p></td><td class='td11' id='TBL-3-1-4' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'><span class='ecbx-1095'>Verificatore</span>  </p></td><td class='td11' id='TBL-3-1-5' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'><span class='ecbx-1095'>Descrizione</span>     </p></td></tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-2-1' style='white-space:normal; text-align:left;'>
+ 1.0.0         </td><td class='td11' id='TBL-3-2-2' style='white-space:normal; text-align:left;'> 2026-12-01  </td><td class='td11' id='TBL-3-2-3' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Marco
+  Bollettin                </p></td><td class='td11' id='TBL-3-2-4' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>-                   </p></td><td class='td11' id='TBL-3-2-5' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Approvazione
+  per
+  il
+  rilascio.             </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-3-1' style='white-space:normal; text-align:left;'>
+ 0.1.4         </td><td class='td11' id='TBL-3-3-2' style='white-space:normal; text-align:left;'> 2026-12-01  </td><td class='td11' id='TBL-3-3-3' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Pietro
+  L.
+  Acampora              </p></td><td class='td11' id='TBL-3-3-4' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Erik
+  Giuliano        </p></td><td class='td11' id='TBL-3-3-5' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Correzione
+  versione
+  verbale             </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-4-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-4-1' style='white-space:normal; text-align:left;'>
+ 0.1.3         </td><td class='td11' id='TBL-3-4-2' style='white-space:normal; text-align:left;'> 2026-12-01  </td><td class='td11' id='TBL-3-4-3' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Pietro
+  L.
+  Acampora              </p></td><td class='td11' id='TBL-3-4-4' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Erik
+  Giuliano        </p></td><td class='td11' id='TBL-3-4-5' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Corrette
+  assegnazioni
+  codici
+  OP
+  e
+  assegnazioni
+  delle
+  attività             </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-5-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-5-1' style='white-space:normal; text-align:left;'>
+ 0.1.2         </td><td class='td11' id='TBL-3-5-2' style='white-space:normal; text-align:left;'> 2026-12-01  </td><td class='td11' id='TBL-3-5-3' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Pietro
+  L.
+  Acampora              </p></td><td class='td11' id='TBL-3-5-4' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Erik
+  Giuliano        </p></td><td class='td11' id='TBL-3-5-5' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Assegnazione
+  delle
+  azioni
+  da
+  svolgere            </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-6-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-6-1' style='white-space:normal; text-align:left;'>
+ 0.1.1         </td><td class='td11' id='TBL-3-6-2' style='white-space:normal; text-align:left;'> 2026-12-01  </td><td class='td11' id='TBL-3-6-3' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Pietro
+  Leonardo
+  Acampora              </p></td><td class='td11' id='TBL-3-6-4' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>-                   </p></td><td class='td11' id='TBL-3-6-5' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Inserimento
+  dei
+  dati
+  della
+  riunione,
+  del
+  resoconto,
+  delle
+  decisioni
+  motivate
+  e
+  delle
+  azioni
+  da
+  svolgere.           </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-7-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-7-1' style='white-space:normal; text-align:left;'>
+ 0.1.0         </td><td class='td11' id='TBL-3-7-2' style='white-space:normal; text-align:left;'> 2026-12-01  </td><td class='td11' id='TBL-3-7-3' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Pietro
+  Leonardo
+  Acampora              </p></td><td class='td11' id='TBL-3-7-4' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>-                   </p></td><td class='td11' id='TBL-3-7-5' style='white-space:normal; text-align:left;'> <!-- l. 143 --><p class='noindent'>Prima
+  stesura
+  del
+  verbale
+  di
+  riunione.           </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr></table>                                                                         </div>
+                                                                                       
+                                                                                       
+<!-- l. 146 --><p class='noindent'>
+                                                                                       
+                                                                                       
+
+</p>
+<h3 class='likesectionHead' id='indice'><a id='x1-2000'></a>Indice</h3>
+<div class='tableofcontents'>
+<span class='sectionToc'>1 <a href='#informazioni-generali' id='QQ2-1-3'>Informazioni Generali</a></span>
+<br /><span class='sectionToc'>2 <a href='#ordine-del-giorno' id='QQ2-1-4'>Ordine del Giorno</a></span>
+<br /><span class='sectionToc'>3 <a href='#resoconto-della-riunione' id='QQ2-1-5'>Resoconto della Riunione</a></span>
+<br /><span class='subsectionToc'>3.1 <a href='#compilazione-dei-file-yaml-di-doorstop' id='QQ2-1-6'>Compilazione dei file YAML di Doorstop</a></span>
+<br /><span class='subsectionToc'>3.2 <a href='#documento-unico-di-retrospettiva-degli-sprint' id='QQ2-1-7'>Documento unico di retrospettiva degli sprint</a></span>
+<br /><span class='subsectionToc'>3.3 <a href='#diagrammi-mermaid-per-i-casi-duso' id='QQ2-1-8'>Diagrammi Mermaid per i casi d’uso</a></span>
+<br /><span class='subsectionToc'>3.4 <a href='#formazione-interna-su-litellm' id='QQ2-1-9'>Formazione interna su LiteLLM</a></span>
+<br /><span class='subsectionToc'>3.5 <a href='#condivisione-delle-tecnologie-del-dominio-di-progetto' id='QQ2-1-10'>Condivisione delle tecnologie del dominio di progetto</a></span>
+<br /><span class='subsectionToc'>3.6 <a href='#allineamento-delle-versioni-dei-verbali-e-di-contentjs' id='QQ2-1-11'>Allineamento delle versioni dei verbali e di content.js</a></span>
+<br /><span class='subsectionToc'>3.7 <a href='#incontro-di-contatto-su-finops' id='QQ2-1-12'>Incontro di contatto su FinOps</a></span>
+<br /><span class='subsectionToc'>3.8 <a href='#condivisione-interna-su-finops' id='QQ2-1-13'>Condivisione interna su FinOps</a></span>
+<br /><span class='sectionToc'>4 <a href='#decisioni' id='QQ2-1-14'>Decisioni</a></span>
+<br /><span class='sectionToc'>5 <a href='#azioni-da-svolgere-todo' id='QQ2-1-15'>Azioni da Svolgere (To-Do)</a></span>
+<br /><span class='sectionToc'>6 <a href='#prossima-riunione' id='QQ2-1-16'>Prossima Riunione</a></span>
+</div>
+                                                                                       
+                                                                                       
+
+<h3 class='sectionHead' id='informazioni-generali'><span class='titlemark'>1   </span> <a id='x1-30001'></a>Informazioni Generali</h3>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='ecbx-1095'>Luogo/Piattaforma: </span>Riunione <a href='../../../../../glossario.html#gls-discord' data-termine="Discord" data-definizione="Piattaforma di comunicazione che offre canali testuali e vocali, videochiamate e condivisione dello schermo; è adottata dal gruppo come piattaforma principale per le riunioni interne.">Discord</a>
+     </li>
+     <li class='itemize'><span class='ecbx-1095'>Data: </span>2026-12-01
+     </li>
+     <li class='itemize'><span class='ecbx-1095'>Orario di inizio: </span>19:00
+     </li>
+     <li class='itemize'><span class='ecbx-1095'>Orario di fine: </span>20:30
+     </li>
+     <li class='itemize'><a href='../../../../../glossario.html#gls-responsabile' data-termine="Responsabile" data-definizione="Ruolo che pianifica e coordina le attività del gruppo, gestisce risorse e rischi, mantiene i rapporti con l&#x27;esterno (committente e proponente) e approva i prodotti per il rilascio. Il costo orario previsto è di 30 €/h."><span class='ecbx-1095'>Responsabile</span></a><span class='ecbx-1095'>: </span>Marco Bollettin
+     </li>
+     <li class='itemize'><a href='../../../../../glossario.html#gls-scriba' data-termine="Scriba" data-definizione="Componente del gruppo incaricato di prendere nota di quanto discusso durante una riunione e di redigerne il verbale."><span class='ecbx-1095'>Scriba</span></a><span class='ecbx-1095'>: </span>Pietro Leonardo Acampora</li></ul>
+<!-- l. 168 --><p class='noindent'><span class='ecbx-1095'>Partecipanti presenti: </span><br class='newline' /> </p> <table class='tabular' id='TBL-7'><colgroup id='TBL-7-1g'><col id='TBL-7-1' /></colgroup><colgroup id='TBL-7-2g'><col id='TBL-7-2' /></colgroup><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-1-1' style='white-space:normal; text-align:left;'> <!-- l. 181 --><p class='noindent'><span class='ecbx-1095'>Nome e Cognome</span>                                        </p></td><td class='td11' id='TBL-7-1-2' style='white-space:normal; text-align:center;'> <span class='ecbx-1095'>Matricola </span></td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-2-1' style='white-space:normal; text-align:left;'> <!-- l. 181 --><p class='noindent'>Pietro Leonardo Acampora                                       </p></td><td class='td11' id='TBL-7-2-2' style='white-space:normal; text-align:center;'>  2146762    </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-3-1' style='white-space:normal; text-align:left;'> <!-- l. 181 --><p class='noindent'>Marco Bollettin                                                      </p></td><td class='td11' id='TBL-7-3-2' style='white-space:normal; text-align:center;'>  2147955    </td></tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-4-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-4-1' style='white-space:normal; text-align:left;'> <!-- l. 181 --><p class='noindent'>Alexandru Mitu </p></td><td class='td11' id='TBL-7-4-2' style='white-space:normal; text-align:center;'> 2101083 </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-5-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-5-1' style='white-space:normal; text-align:left;'> <!-- l. 181 --><p class='noindent'>Riccardo Pozzato                                                   </p></td><td class='td11' id='TBL-7-5-2' style='white-space:normal; text-align:center;'>  2147988    </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-6-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-6-1' style='white-space:normal; text-align:left;'> <!-- l. 181 --><p class='noindent'>Alex Singh                                                            </p></td><td class='td11' id='TBL-7-6-2' style='white-space:normal; text-align:center;'>  2148621    </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-7-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-7-1' style='white-space:normal; text-align:left;'> <!-- l. 181 --><p class='noindent'>Antonio Tufano                                                      </p></td><td class='td11' id='TBL-7-7-2' style='white-space:normal; text-align:center;'>  2137972    </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-8-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-8-1' style='white-space:normal; text-align:left;'> <!-- l. 181 --><p class='noindent'>Erik Giuliano                                                        </p></td><td class='td11' id='TBL-7-8-2' style='white-space:normal; text-align:center;'>  2138012    </td>
+ </tr><tr class='hline'><td></td><td></td></tr></table>
+<!-- l. 184 --><p class='noindent'><span class='ecbx-1095'>Partecipanti assenti: </span><br class='newline' /> </p> <table class='tabular' id='TBL-11'><colgroup id='TBL-11-1g'><col id='TBL-11-1' /></colgroup><colgroup id='TBL-11-2g'><col id='TBL-11-2' /></colgroup><tr class='hline'><td></td><td></td></tr><tr id='TBL-11-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-11-1-1' style='white-space:normal; text-align:left;'> <!-- l. 191 --><p class='noindent'><span class='ecbx-1095'>Nome e Cognome</span>                                        </p></td><td class='td11' id='TBL-11-1-2' style='white-space:normal; text-align:center;'> <span class='ecbx-1095'>Matricola </span></td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-11-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-11-2-1' style='white-space:normal; text-align:left;'> <!-- l. 191 --><p class='noindent'>Nessuno                                                               </p></td><td class='td11' id='TBL-11-2-2' style='white-space:normal; text-align:center;'>     —       </td>
+ </tr><tr class='hline'><td></td><td></td></tr></table>
+
+<h3 class='sectionHead' id='ordine-del-giorno'><span class='titlemark'>2   </span> <a id='x1-40002'></a>Ordine del Giorno</h3>
+<!-- l. 198 --><p class='noindent'>Gli argomenti previsti per la riunione odierna sono:
+     </p><ol class='enumerate1'>
+<li class='enumerate' id='x1-4002x1'>Estensione della compilazione della documentazione ai file YAML di Doorstop.
+                                                                                       
+                                                                                       
+     </li>
+<li class='enumerate' id='x1-4004x2'>Creazione di un documento unico di <a href='../../../../../glossario.html#gls-retrospettiva' data-termine="Retrospettiva" data-definizione="Riunione svolta al termine di uno sprint in cui il gruppo analizza l&#x27;andamento del lavoro, individuando cosa ha funzionato, cosa no e quali miglioramenti adottare nello sprint successivo.">retrospettiva</a> degli <a href='../../../../../glossario.html#gls-sprint' data-termine="Sprint" data-definizione="Intervallo di tempo di durata fissa in cui si svolge un insieme di attività pianificate, al termine del quale si valuta quanto prodotto. Il gruppo adotta sprint di due settimane; il progetto è organizzato in 11 sprint.">sprint</a>.
+     </li>
+<li class='enumerate' id='x1-4006x3'>Utilizzo di Mermaid per rappresentare e discutere i casi d’uso.
+     </li>
+<li class='enumerate' id='x1-4008x4'>Organizzazione di una formazione interna su <a href='../../../../../glossario.html#gls-litellm' data-termine="LiteLLM" data-definizione="Proxy open source che offre un&#x27;interfaccia unica, compatibile con le API di OpenAI, per accedere ai modelli di numerosi provider, occupandosi dell&#x27;instradamento delle richieste, della gestione delle API key e del tracciamento dei consumi. È già in produzione presso Var Group e il capitolato C6 ne richiede l&#x27;estensione.">LiteLLM</a>.
+     </li>
+<li class='enumerate' id='x1-4010x5'>Condivisione delle conoscenze sulle tecnologie del dominio di progetto.
+     </li>
+<li class='enumerate' id='x1-4012x6'>Allineamento delle versioni dei verbali e dei dati in <span class='ectt-1095'>content.js</span>.
+     </li>
+<li class='enumerate' id='x1-4014x7'>Organizzazione di un incontro di contatto su <a href='../../../../../glossario.html#gls-finops' data-termine="FinOps" data-definizione="Disciplina che unisce finanza, tecnologia e gestione aziendale con l&#x27;obiettivo di rendere visibili, attribuibili e controllabili i costi dei servizi cloud e, nel contesto del capitolato C6, dei servizi di Intelligenza Artificiale. Il servizio FinOps richiesto aggrega i consumi per team, progetto e utente, calcola il risparmio prodotto dalla cache, gestisce budget e alert e prevede la spesa mensile.">FinOps</a>.
+     </li>
+<li class='enumerate' id='x1-4016x8'>Organizzazione di una successiva condivisione interna su FinOps.</li></ol>
+<!-- l. 215 --><p class='noindent'>
+                                                                                       
+                                                                                       
+
+</p>
+<h3 class='sectionHead' id='resoconto-della-riunione'><span class='titlemark'>3   </span> <a id='x1-50003'></a>Resoconto della Riunione</h3>
+
+<h4 class='subsectionHead' id='compilazione-dei-file-yaml-di-doorstop'><span class='titlemark'>3.1   </span> <a id='x1-60003.1'></a>Compilazione dei file YAML di Doorstop</h4>
+<!-- l. 219 --><p class='noindent'>Il gruppo ha discusso la necessità di rendere consultabili, insieme al resto della documentazione, anche i
+contenuti mantenuti nei file YAML di Doorstop. La sola disponibilità dei sorgenti rende meno
+immediata la lettura delle informazioni e il loro confronto durante le attività di analisi e
+<a href='../../../../../glossario.html#gls-verifica' data-termine="Verifica" data-definizione="Attività che accerta, tramite analisi e test, che un prodotto sia stato realizzato correttamente e nel rispetto delle norme e dei requisiti fissati. Nel way of working del gruppo è svolta da un componente diverso dall&#x27;autore del prodotto.">verifica</a>.
+</p><!-- l. 221 --><p class='noindent'>È stato quindi concordato di estendere il processo di compilazione della documentazione anche
+a questi file, predisponendo una rappresentazione leggibile dei contenuti e conservando il
+collegamento con i rispettivi sorgenti. L’intervento costituisce un’attività da pianificare e realizzare
+(<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D1'>VI12D1</a>).
+
+</p>
+<h4 class='subsectionHead' id='documento-unico-di-retrospettiva-degli-sprint'><span class='titlemark'>3.2   </span> <a id='x1-70003.2'></a>Documento unico di retrospettiva degli sprint</h4>
+<!-- l. 224 --><p class='noindent'>Il gruppo ha rilevato l’esigenza di disporre di una visione continuativa dell’andamento del progetto. Le
+osservazioni sui singoli sprint devono poter essere confrontate nel tempo, così da riconoscere le
+difficoltà ricorrenti e valutare se le modifiche organizzative adottate producono i miglioramenti
+attesi.
+</p><!-- l. 226 --><p class='noindent'>Si è deciso di creare un documento unico che raccolga le retrospettive di tutti gli sprint. Il
+documento darà evidenza dell’avanzamento del progetto, degli aspetti che hanno funzionato e dei
+margini di miglioramento, mantenendo distinguibili i contributi relativi ai diversi sprint
+(<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D2'>VI12D2</a>).
+
+</p>
+<h4 class='subsectionHead' id='diagrammi-mermaid-per-i-casi-duso'><span class='titlemark'>3.3   </span> <a id='x1-80003.3'></a>Diagrammi Mermaid per i casi d’uso</h4>
+<!-- l. 229 --><p class='noindent'>Durante il confronto sui casi d’uso è emersa l’utilità di affiancare alle descrizioni testuali una
+rappresentazione grafica condivisa. La lettura di un diagramma può facilitare il confronto sui rapporti
+fra attori, funzionalità e confini del sistema, facendo emergere più rapidamente eventuali interpretazioni
+differenti.
+</p><!-- l. 231 --><p class='noindent'>Il gruppo ha pertanto concordato la creazione di diagrammi Mermaid per i casi d’uso. I diagrammi
+saranno impiegati come supporto alla comunicazione interna e al chiarimento dei casi d’uso,
+mantenendoli coerenti con le rispettive descrizioni (<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D3'>VI12D3</a>).
+
+</p>
+<h4 class='subsectionHead' id='formazione-interna-su-litellm'><span class='titlemark'>3.4   </span> <a id='x1-90003.4'></a>Formazione interna su LiteLLM</h4>
+<!-- l. 234 --><p class='noindent'>Il gruppo ha discusso l’opportunità di dedicare un incontro all’approfondimento di LiteLLM, così da
+condividere una base comune prima di affrontare le attività che ne richiedono l’utilizzo. L’incontro sarà
+orientato a chiarire il ruolo della tecnologia nel progetto, i concetti necessari per comprenderne il
+                                                                                       
+                                                                                       
+funzionamento e i dubbi emersi durante lo studio.
+</p><!-- l. 236 --><p class='noindent'>La preparazione e la conduzione della formazione interna sono affidate ad Alexandru Mitu in coppia
+con Alex Singh. La data e l’organizzazione dell’incontro saranno concordate con il gruppo
+(<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D4'>VI12D4</a>).
+
+</p>
+<h4 class='subsectionHead' id='condivisione-delle-tecnologie-del-dominio-di-progetto'><span class='titlemark'>3.5   </span> <a id='x1-100003.5'></a>Condivisione delle tecnologie del dominio di progetto</h4>
+<!-- l. 239 --><p class='noindent'>Oltre agli approfondimenti dedicati alle singole tecnologie, il gruppo ha individuato la necessità di un
+momento di condivisione più generale sul dominio del progetto. La distribuzione delle attività di studio
+può infatti portare i componenti ad approfondire argomenti diversi, rendendo utile un confronto che
+metta in relazione le conoscenze acquisite.
+</p><!-- l. 241 --><p class='noindent'>Si è deciso di organizzare una riunione nella quale spiegare e chiarire le tecnologie del dominio, il loro
+contributo al progetto e i collegamenti fra esse. L’obiettivo è costruire una comprensione condivisa e
+raccogliere le questioni che richiedono ulteriori approfondimenti (<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D5'>VI12D5</a>).
+
+</p>
+<h4 class='subsectionHead' id='allineamento-delle-versioni-dei-verbali-e-di-contentjs'><span class='titlemark'>3.6   </span> <a id='x1-110003.6'></a>Allineamento delle versioni dei verbali e di content.js</h4>
+<!-- l. 244 --><p class='noindent'>Il gruppo ha discusso la necessità di sistemare le versioni riportate in alcuni verbali e i dati
+corrispondenti in <span class='ectt-1095'>content.js</span>. Il riferimento a versioni non allineate può rendere meno
+chiaro quale revisione di un documento sia effettivamente disponibile e quale debba essere
+consultata.
+</p><!-- l. 246 --><p class='noindent'>È stato concordato di verificare i documenti interessati e di correggere le informazioni di versione,
+allineando i dati pubblicati in <span class='ectt-1095'>content.js </span>a quelli dei verbali. L’attività dovrà preservare
+la coerenza fra i documenti e le informazioni con cui sono presentati nel sito del gruppo
+(<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D6'>VI12D6</a>).
+
+</p>
+<h4 class='subsectionHead' id='incontro-di-contatto-su-finops'><span class='titlemark'>3.7   </span> <a id='x1-120003.7'></a>Incontro di contatto su FinOps</h4>
+<!-- l. 249 --><p class='noindent'>Per approfondire gli aspetti di FinOps rilevanti per il progetto, il gruppo ha concordato di organizzare
+un incontro di contatto dedicato all’argomento. Il confronto servirà a raccogliere indicazioni utili e a
+chiarire le questioni da considerare nelle attività successive.
+</p><!-- l. 251 --><p class='noindent'>Erik Giuliano e Antonio Tufano si occuperanno congiuntamente dell’incontro. Gli elementi emersi
+costituiranno la base per la successiva condivisione interna, così da rendere disponibili al gruppo i
+chiarimenti ottenuti (<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D7'>VI12D7</a>).
+
+</p>
+<h4 class='subsectionHead' id='condivisione-interna-su-finops'><span class='titlemark'>3.8   </span> <a id='x1-130003.8'></a>Condivisione interna su FinOps</h4>
+<!-- l. 254 --><p class='noindent'>Il gruppo ha stabilito di accompagnare l’incontro di contatto con un momento di restituzione interna.
+Le informazioni raccolte dovranno essere condivise e discusse con tutti i componenti, affinché possano
+contribuire alle attività del progetto.
+</p><!-- l. 256 --><p class='noindent'>Antonio Tufano curerà l’incontro di condivisione su FinOps, riprendendo i concetti approfonditi e i
+chiarimenti ottenuti e lasciando spazio alle domande del gruppo. La pianificazione terrà conto dello
+svolgimento del precedente incontro di contatto (<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D8'>VI12D8</a>).
+                                                                                       
+                                                                                       
+
+</p>
+<h3 class='sectionHead' id='decisioni'><span class='titlemark'>4   </span> <a id='x1-140004'></a>Decisioni</h3>
+<!-- l. 264 --><p class='noindent'>
+<a id='x1-14001r1'></a></p><!-- l. 270 --><div class='longtable'> <table class='longtable' id='TBL-12'><colgroup id='TBL-12-1g'><col id='TBL-12-1' /></colgroup><colgroup id='TBL-12-2g'><col id='TBL-12-2' /></colgroup><colgroup id='TBL-12-3g'><col id='TBL-12-3' /></colgroup>
+<tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-1-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 270 --><p class='noindent'><span class='ecbx-1095'>Codice</span>   </p></td><td class='td11' id='TBL-12-1-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 270 --><p class='noindent'><span class='ecbx-1095'>Decisione</span>                                 </p></td><td class='td11' id='TBL-12-1-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 270 --><p class='noindent'><span class='ecbx-1095'>Motivazione</span>                             </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-3-1' style='white-space:normal; text-align:left;'>           </td><td class='td11' id='TBL-12-3-2' style='white-space:normal; text-align:left;'>                                     </td><td class='td11' id='TBL-12-3-3' style='white-space:normal; text-align:left;'></td></tr>
+<tr id='TBL-12-7-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-7-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 276 --><p class='noindent'><a id='VI12D1'></a>VI12D1    </p></td><td class='td11' id='TBL-12-7-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 277 --><p class='noindent'>Estendere
+  la
+  compilazione
+  della
+  documentazione
+  ai
+  file
+  YAML
+  gestiti
+  con
+  Doorstop.                                       </p></td><td class='td11' id='TBL-12-7-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 278 --><p class='noindent'>Rendere
+  i
+  contenuti
+  dei
+  sorgenti
+  consultabili
+  insieme
+  agli
+  altri
+  documenti
+  e
+  facilitarne
+  la
+  lettura
+  e
+  la
+  verifica.                                          </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-8-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-8-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 279 --><p class='noindent'><a id='VI12D2'></a>VI12D2    </p></td><td class='td11' id='TBL-12-8-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 280 --><p class='noindent'>Creare
+  un
+  documento
+  unico
+  che
+  raccolga
+  le
+  retrospettive
+  di
+  tutti
+  gli
+  sprint,
+  l’andamento
+  del
+  progetto
+  e
+  i
+  margini
+  di
+  miglioramento.                                </p></td><td class='td11' id='TBL-12-8-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 281 --><p class='noindent'>Conservare
+  una
+  visione
+  continuativa
+  del
+  progetto
+  e
+  confrontare
+  nel
+  tempo
+  problemi
+  ricorrenti
+  e
+  azioni
+  di
+  miglioramento.                                </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-9-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-9-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 282 --><p class='noindent'><a id='VI12D3'></a>VI12D3    </p></td><td class='td11' id='TBL-12-9-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 283 --><p class='noindent'>Realizzare
+  diagrammi
+  Mermaid
+  dei
+  casi
+  d’uso
+  come
+  supporto
+  al
+  confronto
+  all’interno
+  del
+  gruppo.                                          </p></td><td class='td11' id='TBL-12-9-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 284 --><p class='noindent'>Facilitare
+  la
+  comprensione
+  condivisa
+  dei
+  casi
+  d’uso
+  e
+  individuare
+  eventuali
+  differenze
+  di
+  interpretazione.                               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-10-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-10-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 285 --><p class='noindent'><a id='VI12D4'></a>VI12D4    </p></td><td class='td11' id='TBL-12-10-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 286 --><p class='noindent'>Organizzare
+  una
+  formazione
+  interna
+  su
+  LiteLLM,
+  a
+  cura
+  di
+  Alexandru
+  Mitu
+  e
+  Alex
+  Singh.                                            </p></td><td class='td11' id='TBL-12-10-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 287 --><p class='noindent'>Condividere
+  le
+  conoscenze
+  necessarie
+  all’utilizzo
+  della
+  tecnologia
+  nel
+  progetto
+  e
+  chiarire
+  i
+  dubbi
+  del
+  gruppo.                                          </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-11-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-11-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 288 --><p class='noindent'><a id='VI12D5'></a>VI12D5    </p></td><td class='td11' id='TBL-12-11-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 289 --><p class='noindent'>Organizzare
+  una
+  riunione
+  di
+  condivisione
+  per
+  spiegare
+  e
+  chiarire
+  le
+  tecnologie
+  del
+  dominio
+  di
+  progetto.                                        </p></td><td class='td11' id='TBL-12-11-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 290 --><p class='noindent'>Mettere
+  in
+  comune
+  gli
+  approfondimenti
+  dei
+  componenti
+  e
+  costruire
+  una
+  comprensione
+  condivisa
+  del
+  ruolo
+  delle
+  tecnologie.                                      </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-12-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-12-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 291 --><p class='noindent'><a id='VI12D6'></a>VI12D6    </p></td><td class='td11' id='TBL-12-12-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 292 --><p class='noindent'>Sistemare
+  le
+  versioni
+  di
+  alcuni
+  verbali
+  e
+  allineare
+  le
+  informazioni
+  corrispondenti
+  in
+  <span class='ectt-1095'>content.js</span>.                                   </p></td><td class='td11' id='TBL-12-12-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 293 --><p class='noindent'>Garantire
+  coerenza
+  fra
+  le
+  versioni
+  dei
+  documenti
+  e
+  i
+  dati
+  pubblicati
+  nel
+  sito
+  del
+  gruppo.                                          </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-13-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-13-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 294 --><p class='noindent'><a id='VI12D7'></a>VI12D7    </p></td><td class='td11' id='TBL-12-13-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 295 --><p class='noindent'>Organizzare
+  un
+  incontro
+  di
+  contatto
+  su
+  FinOps,
+  a
+  cura
+  di
+  Erik
+  Giuliano
+  e
+  Antonio
+  Tufano.                                          </p></td><td class='td11' id='TBL-12-13-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 296 --><p class='noindent'>Raccogliere
+  indicazioni
+  e
+  chiarimenti
+  sugli
+  aspetti
+  di
+  FinOps
+  rilevanti
+  per
+  il
+  progetto.                                        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-14-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-14-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 297 --><p class='noindent'><a id='VI12D8'></a>VI12D8    </p></td><td class='td11' id='TBL-12-14-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 298 --><p class='noindent'>Organizzare
+  una
+  condivisione
+  interna
+  su
+  FinOps,
+  a
+  cura
+  di
+  Antonio
+  Tufano,
+  a
+  seguito
+  dell’incontro
+  di
+  contatto.                                        </p></td><td class='td11' id='TBL-12-14-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 299 --><p class='noindent'>Rendere
+  disponibili
+  a
+  tutti
+  i
+  componenti
+  le
+  conoscenze
+  acquisite
+  e
+  discutere
+  i
+  chiarimenti
+  ottenuti.                                         </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr>
+                                                                                       
+                                                                                       
+</table></div>
+
+<h3 class='sectionHead' id='azioni-da-svolgere-todo'><span class='titlemark'>5   </span> <a id='x1-150005'></a>Azioni da Svolgere (To-Do)</h3>
+<!-- l. 309 --><p class='noindent'>
+<a id='x1-15001r2'></a></p><!-- l. 317 --><div class='longtable'> <table class='longtable' id='TBL-13'><colgroup id='TBL-13-1g'><col id='TBL-13-1' /></colgroup><colgroup id='TBL-13-2g'><col id='TBL-13-2' /></colgroup><colgroup id='TBL-13-3g'><col id='TBL-13-3' /></colgroup><colgroup id='TBL-13-4g'><col id='TBL-13-4' /></colgroup><colgroup id='TBL-13-5g'><col id='TBL-13-5' /></colgroup>
+<tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-1-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 317 --><p class='noindent'><span class='ecbx-1095'>Codice
+ Rif.</span>       </p></td><td class='td11' id='TBL-13-1-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 317 --><p class='noindent'><span class='ecbx-1095'>Descrizione</span>
+ <a href='../../../../../glossario.html#gls-task' data-termine="Task" data-definizione="Singola unità di lavoro assegnata a uno o più componenti, con una scadenza."><span class='ecbx-1095'>Task</span></a>                         </p></td><td class='td11' id='TBL-13-1-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 317 --><p class='noindent'><span class='ecbx-1095'>Assegnatario</span>   </p></td><td class='td11' id='TBL-13-1-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 317 --><p class='noindent'><span class='ecbx-1095'>Scadenza</span>   </p></td><td class='td11' id='TBL-13-1-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 317 --><p class='noindent'><a href='../../../../../glossario.html#gls-corroborazione' data-termine="Corroborazione" data-definizione="Principio cardine del way of working del gruppo, secondo cui nessun prodotto, decisione o norma è considerato valido finché non è corroborato. La corroborazione può essere interna (un componente diverso dall&#x27;autore ne verifica il contenuto), documentale (ne esiste un&#x27;evidenza tracciabile, come una issue, una pull request, un commit o un verbale) o esterna (la controparte, committente o proponente, lo conferma in modo esplicito). Ne derivano tre corollari: ciò che non è tracciato non è avvenuto; il silenzio non corrobora; nessuno corrobora il proprio lavoro."><span class='ecbx-1095'>Corroborazione</span></a>
+ <span class='ecbx-1095'>decisionale</span>        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-3-1' style='white-space:normal; text-align:left;'>          </td><td class='td11' id='TBL-13-3-2' style='white-space:normal; text-align:left;'>                          </td><td class='td11' id='TBL-13-3-3' style='white-space:normal; text-align:left;'>                 </td><td class='td11' id='TBL-13-3-4' style='white-space:normal; text-align:left;'>             </td><td class='td11' id='TBL-13-3-5' style='white-space:normal; text-align:left;'></td></tr>
+<tr id='TBL-13-7-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-7-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 323 --><p class='noindent'>OP#75    </p></td><td class='td11' id='TBL-13-7-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 323 --><p class='noindent'>Estendere
+  la
+  compilazione
+  della
+  documentazione
+  ai
+  file
+  YAML
+  di
+  Doorstop.                      </p></td><td class='td11' id='TBL-13-7-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 323 --><p class='noindent'>Alex
+  Singh               </p></td><td class='td11' id='TBL-13-7-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 323 --><p class='noindent'>2026-12-11   </p></td><td class='td11' id='TBL-13-7-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 323 --><p class='noindent'><a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D1'>VI12D1</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-8-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-8-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 324 --><p class='noindent'>OP#83    </p></td><td class='td11' id='TBL-13-8-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 324 --><p class='noindent'>Creare
+  il
+  documento
+  unico
+  delle
+  retrospettive
+  degli
+  sprint,
+  includendo
+  andamento
+  e
+  margini
+  di
+  miglioramento.                </p></td><td class='td11' id='TBL-13-8-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 324 --><p class='noindent'>Marco
+  Bollettin           </p></td><td class='td11' id='TBL-13-8-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 324 --><p class='noindent'>2026-12-04   </p></td><td class='td11' id='TBL-13-8-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 324 --><p class='noindent'><a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D2'>VI12D2</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-9-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-9-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 325 --><p class='noindent'>OP#84    </p></td><td class='td11' id='TBL-13-9-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 325 --><p class='noindent'>Realizzare
+  i
+  diagrammi
+  Mermaid
+  dei
+  casi
+  d’uso,
+  coerenti
+  con
+  le
+  descrizioni
+  testuali.                         </p></td><td class='td11' id='TBL-13-9-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 325 --><p class='noindent'>Alex
+  Singh               </p></td><td class='td11' id='TBL-13-9-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 325 --><p class='noindent'>2026-12-03   </p></td><td class='td11' id='TBL-13-9-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 325 --><p class='noindent'><a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D3'>VI12D3</a>               </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-10-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-10-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 326 --><p class='noindent'>OP#85    </p></td><td class='td11' id='TBL-13-10-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 326 --><p class='noindent'>Preparare
+  e
+  svolgere
+  la
+  formazione
+  interna
+  su
+  LiteLLM.                       </p></td><td class='td11' id='TBL-13-10-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 326 --><p class='noindent'>Alexandru
+  Mitu
+  e
+  Alex
+  Singh               </p></td><td class='td11' id='TBL-13-10-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 326 --><p class='noindent'>2026-12-11   </p></td><td class='td11' id='TBL-13-10-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 326 --><p class='noindent'><a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D4'>VI12D4</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-11-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-11-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 327 --><p class='noindent'>OP#86    </p></td><td class='td11' id='TBL-13-11-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 327 --><p class='noindent'>Organizzare
+  la
+  riunione
+  di
+  condivisione
+  sulle
+  tecnologie
+  del
+  dominio
+  di
+  progetto.                        </p></td><td class='td11' id='TBL-13-11-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 327 --><p class='noindent'>Alex
+  Singh               </p></td><td class='td11' id='TBL-13-11-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 327 --><p class='noindent'>2026-12-11   </p></td><td class='td11' id='TBL-13-11-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 327 --><p class='noindent'><a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D5'>VI12D5</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-12-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-12-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 328 --><p class='noindent'>OP#87    </p></td><td class='td11' id='TBL-13-12-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 328 --><p class='noindent'>Verificare
+  e
+  correggere
+  le
+  versioni
+  dei
+  verbali
+  interessati
+  e
+  i
+  dati
+  corrispondenti
+  in
+  <span class='ectt-1095'>content.js</span>.                   </p></td><td class='td11' id='TBL-13-12-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 328 --><p class='noindent'>Erik
+  Giuliano            </p></td><td class='td11' id='TBL-13-12-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 328 --><p class='noindent'>2026-12-11   </p></td><td class='td11' id='TBL-13-12-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 328 --><p class='noindent'><a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D6'>VI12D6</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-13-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-13-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 329 --><p class='noindent'>OP#88    </p></td><td class='td11' id='TBL-13-13-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 329 --><p class='noindent'>Organizzare
+  e
+  svolgere
+  l’incontro
+  di
+  contatto
+  su
+  FinOps.                         </p></td><td class='td11' id='TBL-13-13-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 329 --><p class='noindent'>Erik
+  Giuliano
+  e
+  Antonio
+  Tufano              </p></td><td class='td11' id='TBL-13-13-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 329 --><p class='noindent'>2026-12-11   </p></td><td class='td11' id='TBL-13-13-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 329 --><p class='noindent'><a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D7'>VI12D7</a>               </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-14-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-14-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 330 --><p class='noindent'>OP#89    </p></td><td class='td11' id='TBL-13-14-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 330 --><p class='noindent'>Preparare
+  e
+  svolgere
+  la
+  condivisione
+  interna
+  su
+  FinOps.                         </p></td><td class='td11' id='TBL-13-14-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 330 --><p class='noindent'>Antonio
+  Tufano              </p></td><td class='td11' id='TBL-13-14-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 330 --><p class='noindent'>2026-12-11   </p></td><td class='td11' id='TBL-13-14-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 330 --><p class='noindent'><a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf#nameddest=VI12D8'>VI12D8</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-15-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-15-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 331 --><p class='noindent'>OP#82    </p></td><td class='td11' id='TBL-13-15-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 331 --><p class='noindent'>Redazione
+  del
+  <a href='../../../../../glossario.html#gls-verbale' data-termine="Verbale" data-definizione="Documento che riporta in forma ufficiale lo svolgimento di una riunione: partecipanti, argomenti trattati, decisioni prese e azioni da svolgere. È interno se la riunione coinvolge solo i componenti del gruppo, esterno se coinvolge soggetti esterni come la proponente o il committente; il verbale esterno viene firmato dalla controparte.">Verbale</a>
+  Interno
+  #12.                             </p></td><td class='td11' id='TBL-13-15-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 331 --><p class='noindent'>Pietro
+  Leonardo
+  Acampora         </p></td><td class='td11' id='TBL-13-15-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 331 --><p class='noindent'>Entro
+  24
+  ore             </p></td><td class='td11' id='TBL-13-15-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 331 --><p class='noindent'><span class='ectt-1095'>bur:verbale</span>     </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-16-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-16-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 332 --><p class='noindent'>OP#90    </p></td><td class='td11' id='TBL-13-16-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 332 --><p class='noindent'>Verifica
+  del
+  Verbale
+  Interno
+  #12.                             </p></td><td class='td11' id='TBL-13-16-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 332 --><p class='noindent'>Erik
+  Giuliano            </p></td><td class='td11' id='TBL-13-16-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 332 --><p class='noindent'>Dopo
+  la
+  redazione     </p></td><td class='td11' id='TBL-13-16-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 332 --><p class='noindent'><span class='ectt-1095'>bur:verbale</span>     </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+
+<h3 class='sectionHead' id='prossima-riunione'><span class='titlemark'>6   </span> <a id='x1-160006'></a>Prossima Riunione</h3>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='ecbx-1095'>Data: </span>Da concordare
+     </li>
+     <li class='itemize'><span class='ecbx-1095'>Ora: </span>Da concordare
+     </li>
+     <li class='itemize'><a href='../../../../../glossario.html#gls-odg' data-termine="OdG" data-definizione="Elenco degli argomenti da trattare durante una riunione, riportato nei verbali."><span class='ecbx-1095'>OdG</span></a> <span class='ecbx-1095'>preliminare: </span>Da concordare</li></ul>
+ 
+<script src="../../../../../assets/js/lib.js" defer></script>
+<script src="../../../../../assets/js/documento.js" defer></script>
+</body> 
+</html>

@@ -158,9 +158,34 @@ doorstop publish all docs/compilati/requisiti   # la pagina web
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-01</td>
+      <td>Organizzazione della documentazione, casi d'uso e formazione su LiteLLM e FinOps</td>
+      <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf">Verbale I12</a></td>
+    </tr>
+    <tr>
+      <td>2026-11-28</td>
+      <td>Cammino dal commit alla decisione e nuovo layout dei documenti</td>
+      <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_11.pdf">Verbale I11</a></td>
+    </tr>
+    <tr>
+      <td>2026-11-26</td>
+      <td>Discussione casi d'uso ed introduzione Doorstop</td>
+      <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_10.pdf">Verbale I10</a></td>
+    </tr>
+    <tr>
+      <td>2026-11-23</td>
+      <td>Design thinking con Var Group</td>
+      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf">Verbale E03</a></td>
+    </tr>
+    <tr>
       <td>2026-11-16</td>
       <td>Mosaico e pianificazione sprint</td>
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_09.pdf">Verbale I09</a></td>
+    </tr>
+    <tr>
+      <td>2026-11-13</td>
+      <td>Organizzazione delle prime settimane con Var Group</td>
+      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_02.pdf">Verbale E02</a></td>
     </tr>
     <tr>
       <td>2026-11-12</td>
@@ -191,6 +216,11 @@ doorstop publish all docs/compilati/requisiti   # la pagina web
       <td>2026-10-26</td>
       <td>Confronto su dubbi e domande con l'azienda proponente</td>
       <td>Verbale E01 (il PDF firmato non è ancora nel repo)</td>
+    </tr>
+    <tr>
+      <td>2026-10-26</td>
+      <td>Incontro conoscitivo con Var Group</td>
+      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_01.pdf">Verbale E01</a></td>
     </tr>
     <tr>
       <td>2026-10-24</td>
