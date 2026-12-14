@@ -1,0 +1,12 @@
+settings:
+  digits: 1
+  itemformat: yaml
+  parent: UC
+  prefix: RQD
+  sep: '-'
+attributes:
+  publish:
+  - stato
+  - verifica
+  - decisione
+  - note

@@ -1,0 +1,18 @@
+active: true
+decisione: "V3D2; V3D3; V3D9"
+derived: false
+header: "Piani privi di dati sensibili"
+level: '1.6'
+links:
+- BIS-010: null
+- BIS-012: null
+- BIS-027: null
+- BIS-033: null
+normative: true
+note: "Da discutere. Nessun errore su 200 piani dà un limite superiore di circa 1,5% al 95% (regola del 3). La pulizia del piano la fa un modello: non è garantita per costruzione. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: il collegamento più vicino è BIS-033 (V3D9); da coordinare con i requisiti funzionali (#102). La voce «piano» va aggiunta al glossario."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  Su un campione di almeno 200 piani conservati consecutivi, nessun piano contiene [dati sensibili](gls:dato-sensibile) della [richiesta di primo turno](gls:richiesta-di-primo-turno) da cui è nato.
+verifica: "Valutazione probabilistica: valutatori umani esaminano almeno 200 piani conservati consecutivi e le relative richieste d'origine; il requisito è soddisfatto se non trovano dati sensibili."

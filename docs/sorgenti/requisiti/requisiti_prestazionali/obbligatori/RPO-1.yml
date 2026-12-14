@@ -1,0 +1,19 @@
+active: true
+decisione: "V3D4"
+derived: false
+header: "Latenza aggiunta"
+level: '1.1'
+links:
+- BIS-017: null
+- UC-01: null
+- UC-18: null
+normative: true
+note: "Il limite di 500 ms è dichiarato (BIS-017, V3D4); il 95° percentile e il campione di almeno 100 richieste sono concordati nel gruppo e accettati da Var Group. La misura sul primo frammento della risposta, data dalla voce latenza aggiunta, va mostrata a Var Group: il suo «tempo di risposta normale» potrebbe intendere il tempo totale. Il comportamento oltre il limite è in UC-01, scenario 2b. I limiti delle singole fasi sono in RPO-3."
+ref: ''
+reviewed: null
+stato: "dichiarato"
+text: |
+  Su un campione di almeno 100 richieste, la [latenza aggiunta](gls:latenza-aggiunta) a una [richiesta di generazione](gls:richiesta-di-generazione) non supera 500 ms nel 95% delle richieste.
+
+  Il limite vale sia per le richieste inoltrate al [provider](gls:provider) sia per quelle servite con [riuso](gls:riuso), e si verifica separatamente per i due casi.
+verifica: "Misurazione: il sistema registra la latenza aggiunta di ogni richiesta; un benchmark ripetibile su almeno 100 richieste riporta il 95° percentile e la distribuzione completa, separatamente per richieste inoltrate e richieste servite con riuso."
