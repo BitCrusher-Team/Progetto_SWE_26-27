@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 13.1
+links:
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- UC-13: 2rXNgDrAU0pJrrn0j7Tm0CmxHj_mOBfYO6c07ytND6w=
+normative: true
+note: ''
+ref: ''
+reviewed: bYF1f7i3xYVsLy3lKDMZGOcI5CowjPESCfDDqLWdsbU=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di spostare in avanti la [scadenza](gls:scadenza) di uno o più [elementi conservati](gls:elemento-conservato), confermando l'esito dell'operazione.
+verifica: test

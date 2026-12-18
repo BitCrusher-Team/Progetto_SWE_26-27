@@ -1,18 +1,19 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Consultare l'efficacia del riuso"
-importanza: "obbligatorio"
-include: ""
-level: '3.12'
+header: |
+  Consultare l'efficacia del riuso
+importanza: obbligatorio
+include: ''
+level: 3.12
 links:
-- BIS-021: null
+- BIS-021: vscA7Z34fcU6d1E9fIDoFDr918_Gc9TFn4SbMxO30Q0=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: w03HvdlLJM3fTVYGb-f6Dc6XnwUd2QcZJpboTIWmd_w=
+stato: dichiarato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) capisce se il [riuso](gls:riuso) funziona, e per quali [team](gls:team).
 

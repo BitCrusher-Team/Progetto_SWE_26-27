@@ -1,18 +1,21 @@
 active: true
-decisione: "V3D3"
+decisione: V3D3
 derived: false
-header: "Affidabilità della confidenza di sensibilità"
-level: '1.3'
+header: |
+  Affidabilità della confidenza di sensibilità
+level: 1.3
 links:
-- BIS-012: null
-- BIS-013: null
-- UC-11: null
-- UC-12: null
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- BIS-013: d8UUUAqGh083Pt-WKJzZ8XUw1zWZ0NXCvumRBey1YS8=
+- UC-11: IpDvMBO5Crepn7-H9QOFL6xE2U6HrX69ovcCZhCeodY=
+- UC-12: W3gRRfO1CqeoPff0SJOpClCqOewjRUx-mO4WYzwOYxc=
 normative: true
-note: "Ipotesi del gruppo: Var Group chiede che la confidenza di sensibilità sia visibile (BIS-013, V3D3) perché l'amministratore possa eliminare i dati sensibili finiti in cache (BIS-012, UC-11, UC-12), ma non ne fissa l'affidabilità. Il numero di casi dell'insieme di valutazione è da definire."
+note: |
+  Ipotesi del gruppo: Var Group chiede che la confidenza di sensibilità sia visibile (BIS-013, V3D3) perché l'amministratore possa eliminare i dati sensibili finiti in cache (BIS-012, UC-11, UC-12), ma non ne fissa l'affidabilità. Il numero di casi dell'insieme di valutazione è da definire.
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: 9hSzrKvI1My7uD2oLQ2dfmUXwLFb8WkUXs2O7nA431A=
+stato: ipotesi
 text: |
   Sull'insieme di valutazione, almeno il 95% degli [elementi conservati](gls:elemento-conservato) che contengono [dati sensibili](gls:dato-sensibile) riceve una [confidenza di sensibilità](gls:confidenza-di-sensibilita) di almeno 0,5.
-verifica: "Valutazione probabilistica su un insieme di elementi di cui valutatori umani hanno stabilito se contengono dati sensibili; si riporta la quota con confidenza di almeno 0,5 e il suo intervallo di confidenza."
+verifica: |
+  Valutazione probabilistica su un insieme di elementi di cui valutatori umani hanno stabilito se contengono dati sensibili; si riporta la quota con confidenza di almeno 0,5 e il suo intervallo di confidenza.

@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 8.1
+links:
+- BIS-007: 5zcHH_uHwcfzlJC4RhnhJ0rxQ6vptUQ8ZSP4DVNzwSE=
+- UC-08: nkuOW7PhpHH0ly8lMat-W8MPJRNpqz-zxfHnmsBdflU=
+normative: true
+note: ''
+ref: ''
+reviewed: kADQaCVXj54HGJMxn9P2LOwsUPE3_c97-tEyWxnsFmI=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di disattivare la [conservazione](gls:conservazione) per un [team](gls:team) e di revocare la disattivazione.
+verifica: test

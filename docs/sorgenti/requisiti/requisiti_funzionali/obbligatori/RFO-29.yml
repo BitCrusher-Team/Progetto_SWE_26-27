@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 7.4
+links:
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
+- UC-07: mBq1QUrjcnRBS51K4ohmzqmofNInYPjs-dIt5ZTa160=
+normative: true
+note: ''
+ref: ''
+reviewed: fRwMy3RKJLXEhVcJoPtrraYVAERUMolCldjgUx8TFn8=
+stato: dichiarato
+text: |
+  Il sistema non deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di attivare l'[impostazione di riuso](gls:impostazione-di-riuso) o l'[impostazione di conservazione](gls:impostazione-di-conservazione) di un utente.
+verifica: test

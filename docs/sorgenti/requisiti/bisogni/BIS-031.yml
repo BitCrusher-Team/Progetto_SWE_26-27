@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "CAP p. 5-6"
-header: "Dati nell'Unione Europea"
-level: '1.31'
+fonte: CAP p. 5-6
+header: |
+  Dati nell'Unione Europea
+level: 1.31
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: gDQwiAdnGF78nkLDmpBHQdHdiMDl9CsP0KnZvb3T854=
+stato: confermato
 text: |
   Il capitolato presenta la conformità al GDPR come garantita dal fatto che tutto il flusso dei dati resta in regioni europee.

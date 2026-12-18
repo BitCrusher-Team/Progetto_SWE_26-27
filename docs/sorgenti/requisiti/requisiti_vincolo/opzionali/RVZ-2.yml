@@ -1,0 +1,19 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.2
+links:
+- BIS-036: yGQIfkS0x2ASinWqjmLjgoPnE16GsVJjjSqAiIbZw8U=
+- UC-17: RVPEA17spwM7lR1b3BzZFSVCur8ggFRMiPWWZP2TRHg=
+- UC-18: agTZ0H1DMmDMbr8MuqbxIb8sDX5--OUMxXawJFVgG40=
+- UC-19: dQ--MEswyivoGg-kqGnVVb1CigwKenK1mraMOB0CmLY=
+- UC-20: KrWexpI-4goUcZrEdOVv5Mzjn5FI9db2JRM3ukplhPE=
+normative: true
+note: ''
+ref: ''
+reviewed: 7pajvrNMUjJw4CGnvU8azYNXtOtinnHDaFSeMuorRrA=
+stato: dichiarato
+text: |
+  Le funzioni dell'[amministratore LiteLLM](gls:amministratore-litellm) relative a costi, budget e previsione devono essere accessibili dall'interfaccia di amministrazione di LiteLLM.
+verifica: revisione

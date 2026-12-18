@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.2
+links:
+- BIS-001: 9U5PM8Sru91zjoEoOunvyWs213vUxyOuvZyXnKvk3MU=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Riguarda ciò che il sistema fa dopo il [riconoscimento di equivalenza](gls:riconoscimento-di-equivalenza); la soglia di correttezza del riconoscimento sarà definita nei requisiti di qualità.
+ref: ''
+reviewed: Ldcv_PN0aTUSWiJ4V7SKPoc1keixAx7FPkpBuddEvSE=
+stato: dichiarato
+text: |
+  Quando il sistema riconosce una [richiesta d'apertura](gls:richiesta-d-apertura) come equivalente alla [richiesta d'origine](gls:richiesta-d-origine) di una [risposta conservata](gls:risposta-conservata) [valida](gls:elemento-valido), il cui [ambito di condivisione](gls:ambito-di-condivisione) comprende l'utente, e l'[impostazione effettiva](gls:impostazione-effettiva) di riuso dell'utente è attiva, il sistema deve restituire la risposta conservata senza inoltrare la richiesta al provider.
+verifica: test

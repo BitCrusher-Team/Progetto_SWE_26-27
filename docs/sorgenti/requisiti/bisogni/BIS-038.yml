@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "V3D1; VE3 §1"
-header: "Decidere per ogni richiesta"
-level: '1.38'
+fonte: V3D1; VE3 §1
+header: |
+  Decidere per ogni richiesta
+level: 1.38
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: SsHO5gvf3GY10son5BdjeiF25ezuI1FUwfbMQHEusRE=
+stato: dichiarato
 text: |
   Per ogni richiesta il sistema stabilisce se la risposta è cachabile, se è già presente in cache o se conviene saltare del tutto le ottimizzazioni.

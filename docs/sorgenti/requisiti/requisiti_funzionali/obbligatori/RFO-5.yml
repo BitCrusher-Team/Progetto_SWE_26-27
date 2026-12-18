@@ -1,0 +1,18 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.5
+links:
+- BIS-018: 4U7HtDD8LNh-hdyTlpM87xeFCGqSEsAJuAtLt_d1prc=
+- BIS-024: hT3gAPzYbpZ85PVdIca06GJjA__RO9Dd56EfRq3Ud3Q=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Esclude che il sistema scelga di nascosto un modello più economico: cambiare modello cambierebbe la risposta senza che l'utente lo sappia. Confermato l'uso dello stesso modello frontier selezionato dall'utente sia per il planner sia per l'agente; un eventuale ottimizzatore potrà essere introdotto successivamente.
+ref: ''
+reviewed: cINrwDXdbqAvpyEfiS-ZODoGdrzuMONNsgYkiE1sJH4=
+stato: dichiarato
+text: |
+  Il sistema deve inoltrare ogni [richiesta di generazione](gls:richiesta-di-generazione) al modello indicato nella richiesta.
+verifica: test

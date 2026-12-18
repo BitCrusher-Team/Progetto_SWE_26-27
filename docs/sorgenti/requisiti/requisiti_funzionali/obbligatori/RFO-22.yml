@@ -1,0 +1,14 @@
+active: true
+decisione: DP-2
+derived: true
+header: ''
+level: 1.22
+links: []
+normative: true
+note: ''
+ref: ''
+reviewed: sf-iqZbERlYuxqN3vIFejoFk4jSplKNM9B1C490LdNU=
+stato: dichiarato
+text: |
+  Per ogni [riconoscimento di equivalenza](gls:riconoscimento-di-equivalenza) il sistema deve calcolare una [probabilità di equivalenza](gls:probabilita-di-equivalenza) e riusare solo se non è inferiore alla soglia che corrisponde alla [severità del riconoscimento](gls:severita-del-riconoscimento) in vigore.
+verifica: test

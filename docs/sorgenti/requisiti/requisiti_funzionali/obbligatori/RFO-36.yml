@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 13.2
+links:
+- BIS-014: OgDd1Y6dn0ijkakVVfhX02eduZcRUaBsGZkG2n23OIA=
+- UC-13: 2rXNgDrAU0pJrrn0j7Tm0CmxHj_mOBfYO6c07ytND6w=
+normative: true
+note: ''
+ref: ''
+reviewed: EgZLP94CkzvQD7wh5t_T1ScAeNWsNetYuSx7CkoAcj4=
+stato: dichiarato
+text: |
+  Il sistema non deve estendere la [scadenza](gls:scadenza) di una [risposta conservata](gls:risposta-conservata) nata da una [richiesta non permanente](gls:richiesta-non-permanente) oltre 1 settimana dall'istante di conservazione, segnalando il rifiuto all'[amministratore LiteLLM](gls:amministratore-litellm).
+verifica: test

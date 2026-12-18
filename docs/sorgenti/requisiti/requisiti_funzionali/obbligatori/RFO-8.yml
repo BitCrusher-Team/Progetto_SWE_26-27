@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.8
+links:
+- BIS-010: -KNmzdtTs_Ngnu_BNMqJms1HVdjyiWDu0uXLSbexhb8=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: ''
+ref: ''
+reviewed: gi9EETMM9f1_nhh_qxiyibOAFTQnMrLr2skza9vki34=
+stato: dichiarato
+text: |
+  Il sistema deve assegnare a ogni nuovo [elemento conservato](gls:elemento-conservato) l'ambito team del team d'origine, salvo quanto stabilito da RFD-17.
+verifica: test

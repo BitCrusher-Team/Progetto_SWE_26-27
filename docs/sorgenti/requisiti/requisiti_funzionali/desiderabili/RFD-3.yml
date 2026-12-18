@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.3
+links:
+- BIS-033: s8QbEVUoLU0zSora-YJvSmHRK3oSdugbMejjR-LP8Vc=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: ''
+ref: ''
+reviewed: ZmcHaw1d2q9wzV9LTJiEsZsa9FMMTdwh6f-JARLpnIw=
+stato: dichiarato
+text: |
+  Al termine di un [turno riuscito](gls:turno-riuscito) del primo turno in cui l'agente ha usato almeno uno [strumento](gls:strumento), il sistema deve rendere riusabile il [piano](gls:piano) del turno fino alla [scadenza](gls:scadenza), quando la [conservazione](gls:conservazione) non è esclusa da RFO-9, RFO-12 o RFO-14.
+verifica: test

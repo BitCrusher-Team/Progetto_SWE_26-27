@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.24
+links:
+- BIS-024: hT3gAPzYbpZ85PVdIca06GJjA__RO9Dd56EfRq3Ud3Q=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: ''
+ref: ''
+reviewed: nnFNIRUn00sDgT9z-8MnppMnqb4fR3yGRRjlDu9quM0=
+stato: dichiarato
+text: |
+  Quando una [richiesta di generazione](gls:richiesta-di-generazione) viene inoltrata al provider senza riuso integrale, il sistema deve restituire al [client Claude](gls:client-claude) la risposta generata oppure l'errore restituito dal provider in caso di errore o interruzione.
+verifica: test

@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.17
+links:
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Senza il requisito opzionale RFZ-2 la retention predefinita è uniforme per tutti i team (RFO-32).
+ref: ''
+reviewed: pHPfLOeykRiOVNPuJxPxK3T21IWAnz1w4YqMP-wEITw=
+stato: dichiarato
+text: |
+  Il sistema deve assegnare a ogni nuovo [elemento conservato](gls:elemento-conservato) una [scadenza](gls:scadenza) pari all'istante di conservazione più la [retention](gls:retention) predefinita in vigore per il team d'origine e per il tipo dell'elemento.
+verifica: test

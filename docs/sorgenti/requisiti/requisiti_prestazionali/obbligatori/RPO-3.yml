@@ -1,20 +1,23 @@
 active: true
-decisione: "V3D4; V3D9"
+decisione: V3D4; V3D9
 derived: false
-header: "Tempi di ricerca di un elemento riusabile"
-level: '1.3'
+header: |
+  Tempi di ricerca di un elemento riusabile
+level: 1.3
 links:
-- BIS-017: null
-- BIS-033: null
-- UC-01: null
+- BIS-017: YRbsyOzz1f_v4Tb2yAnNF_QIXdzWxNGqwl8pVmZj9k0=
+- BIS-033: s8QbEVUoLU0zSora-YJvSmHRK3oSdugbMejjR-LP8Vc=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
 normative: true
-note: "Valori concordati nel gruppo: ripartiscono il limite di 500 ms di RPO-1 (BIS-017, V3D4) tra le fasi della ricerca. Il riconoscimento di equivalenza in due fasi è una scelta di progettazione e non compare nel testo. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: il collegamento più vicino è BIS-033 (V3D9), la cui nota dice «nessun requisito per ora»; da coordinare con i requisiti funzionali (#102). La voce «piano» va aggiunta al glossario."
+note: |
+  Valori concordati nel gruppo: ripartiscono il limite di 500 ms di RPO-1 (BIS-017, V3D4) tra le fasi della ricerca. Il riconoscimento di equivalenza in due fasi è una scelta di progettazione e non compare nel testo. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: il collegamento più vicino è BIS-033 (V3D9), la cui nota dice «nessun requisito per ora»; da coordinare con i requisiti funzionali (#102). La voce «piano» va aggiunta al glossario.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: QBAvm6a3JnjE0S_0-g9Sg_OMLzrx1oY3d6nuDNT8_NE=
+stato: dichiarato
 text: |
   Su un campione di almeno 1000 richieste consecutive, il tempo che il sistema impiega per stabilire se esiste un [elemento valido](gls:elemento-valido) riusabile non supera:
   - 10 ms per una richiesta identica alla [richiesta d'origine](gls:richiesta-d-origine) di un elemento valido;
   - 200 ms per il [riconoscimento di equivalenza](gls:riconoscimento-di-equivalenza);
   - 250 ms per stabilire se esiste un piano riusabile.
-verifica: "Misurazione: un benchmark ripetibile su almeno 1000 richieste consecutive registra il tempo di ciascuna fase e ne riporta la distribuzione."
+verifica: |
+  Misurazione: un benchmark ripetibile su almeno 1000 richieste consecutive registra il tempo di ciascuna fase e ne riporta la distribuzione.

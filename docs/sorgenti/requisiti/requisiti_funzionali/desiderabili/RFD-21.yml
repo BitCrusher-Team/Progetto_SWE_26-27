@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 14.2
+links:
+- BIS-020: TkQ4Alyg3S7-9yflVjf4tp5B062Y-QbN6_2MZq1oDvs=
+- UC-14: FLIV_Rpbg-VM8USYmjFjNSn3Gml1yWZesq8xi5CNYUU=
+normative: true
+note: ''
+ref: ''
+reviewed: LJKbZW6odRCXUIu2_2HUORZbmH78uvImTIz_n6WZrj8=
+stato: dichiarato
+text: |
+  Per le [richieste d'apertura](gls:richiesta-d-apertura) degli utenti di un team con [lettore in ombra](gls:lettore-in-ombra) attivo, il sistema deve inoltrare la richiesta senza riuso, restituire la risposta generata e registrare la richiesta, l'[elemento conservato](gls:elemento-conservato) che avrebbe usato con la sua forma di riuso, e la risposta finale generata.
+verifica: test

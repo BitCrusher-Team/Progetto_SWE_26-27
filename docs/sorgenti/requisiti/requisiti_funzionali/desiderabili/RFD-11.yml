@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 3.1
+links:
+- BIS-007: 5zcHH_uHwcfzlJC4RhnhJ0rxQ6vptUQ8ZSP4DVNzwSE=
+- BIS-027: tdySwRaNaWQ-9OlwhXD6tCT2xhrFCX5-lcdAsVZ1LDg=
+- UC-03: SFnsJPk5VUsOC-iRAbF3Uo_aYdAFNg3usMb9X454zSk=
+normative: true
+note: ''
+ref: ''
+reviewed: ctwh2vEECeteAxCDr76VTkGRexPGmDS10HZuQki2AAk=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'utente di attivare e disattivare la propria [impostazione di conservazione](gls:impostazione-di-conservazione).
+verifica: test

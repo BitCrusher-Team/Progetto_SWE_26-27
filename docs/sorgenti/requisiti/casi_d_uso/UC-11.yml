@@ -1,19 +1,20 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Consultare gli elementi conservati"
-importanza: "obbligatorio"
-include: ""
-level: '3.5'
+header: |
+  Consultare gli elementi conservati
+importanza: obbligatorio
+include: ''
+level: 3.5
 links:
-- BIS-012: null
-- BIS-013: null
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- BIS-013: d8UUUAqGh083Pt-WKJzZ8XUw1zWZ0NXCvumRBey1YS8=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: aCwcCCCi3cHcxGZqqRY1rii8Xx8CDxSy6hAQm2qRi5E=
+stato: dichiarato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) individua gli [elementi conservati](gls:elemento-conservato) da esaminare, ad esempio quelli con la maggiore [confidenza di sensibilità](gls:confidenza-di-sensibilita).
 

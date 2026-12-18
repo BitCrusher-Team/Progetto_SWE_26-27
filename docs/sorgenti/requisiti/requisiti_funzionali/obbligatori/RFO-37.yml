@@ -1,0 +1,18 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 16.1
+links:
+- BIS-015: u-tqZqbeEBrG22Sqy69RxJRmx0c5PwQ9uuQ2moi243o=
+- BIS-019: MlOjCYrUTeGdSFmU5QadV89T6lqUsn6zAbjzsJn2O7E=
+- UC-16: xFeo5QN3fnboYd2IaHuidg5ygna51Mmb77vENubrFl0=
+normative: true
+note: |
+  La «soglia di similarità» ottimale è scoperta durante la progettazione e sperimentazione col PoC.
+ref: ''
+reviewed: dYXN81z0wkuiE7VDfNn_MD55YRCvjyfifmSp2LzD3JM=
+stato: confermato
+text: |
+  Il sistema deve mostrare all'[amministratore LiteLLM](gls:amministratore-litellm) la [severità del riconoscimento](gls:severita-del-riconoscimento) in vigore e permettergli di impostarla separatamente per il [riuso integrale](gls:riuso-integrale) per equivalenza e per il [riuso di piano](gls:riuso-di-piano).
+verifica: test

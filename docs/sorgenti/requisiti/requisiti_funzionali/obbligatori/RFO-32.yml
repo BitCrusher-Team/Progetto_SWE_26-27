@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 10.1
+links:
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- UC-10: q85lg90_Y2xzu-dD11HgrXd87Wmo5MmjijMOOWTLY9k=
+normative: true
+note: ''
+ref: ''
+reviewed: TGQ8xWXfvMZZgf_2jZagYX0FkPd8zgy4yGM7hjoRy-4=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di impostare una [retention](gls:retention) predefinita positiva valida per tutti i [team](gls:team), separatamente per le risposte e per i piani, rifiutando con segnalazione le durate non positive.
+verifica: test

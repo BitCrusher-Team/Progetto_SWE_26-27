@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.1
+links:
+- BIS-032: QYnLeUEf0T-SLEpgaFtNN9ZkYZ242ynPxMHecqW4Qbw=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: Da confermare che si tratti di un documento da consegnare (V3D16).
+ref: ''
+reviewed: Bmw_Sa-UeqNApmkKhy1OBIUhEKs1cs9tcdoQvbYPu4o=
+stato: dichiarato
+text: |
+  Il gruppo deve consegnare un documento che elenca le aree delle [richieste del primo turno](gls:richiesta-di-primo-turno) in cui il [ragionamento](gls:ragionamento) dei modelli può essere ridotto, con il risultato del riuso di piano per ciascuna.
+verifica: revisione

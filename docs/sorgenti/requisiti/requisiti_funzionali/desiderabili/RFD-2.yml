@@ -1,0 +1,18 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.2
+links:
+- BIS-032: QYnLeUEf0T-SLEpgaFtNN9ZkYZ242ynPxMHecqW4Qbw=
+- BIS-033: s8QbEVUoLU0zSora-YJvSmHRK3oSdugbMejjR-LP8Vc=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Desiderabile perché Var Group ha indicato l'ottimizzazione delle parti dell'agente come opzionale (V3D9); il gruppo ha scelto di realizzarla (DP-3).
+ref: ''
+reviewed: 2SLspx25FjO0EKPw88ZRDrxMICgLOmmMyMDnlVyw-Bc=
+stato: dichiarato
+text: |
+  Quando per una [richiesta d'apertura](gls:richiesta-d-apertura) non c'è [riuso integrale](gls:riuso-integrale) ed esiste un [piano conservato](gls:piano-conservato) [valido](gls:elemento-valido) per il suo [intento](gls:intento), il cui [ambito di condivisione](gls:ambito-di-condivisione) comprende l'utente, e l'[impostazione effettiva](gls:impostazione-effettiva) di riuso è attiva, il sistema deve inoltrare la richiesta con il piano aggiunto.
+verifica: test

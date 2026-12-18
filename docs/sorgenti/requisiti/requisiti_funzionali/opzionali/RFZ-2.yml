@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 10.1
+links:
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- UC-10: q85lg90_Y2xzu-dD11HgrXd87Wmo5MmjijMOOWTLY9k=
+normative: true
+note: |
+  Non ritenuta necessaria da Var Group: è accettabile una retention uniforme (RFO-32).
+ref: ''
+reviewed: 2MQxZuuJAKBl4nxzNC7QGbJ_Wsq_-tQU_UtM9dwr_XQ=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di impostare una [retention](gls:retention) predefinita per un singolo [team](gls:team), che per quel team prevale su quella valida per tutti i team.
+verifica: test

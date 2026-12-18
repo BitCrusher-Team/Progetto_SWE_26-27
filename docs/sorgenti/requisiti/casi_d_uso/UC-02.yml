@@ -1,19 +1,21 @@
 active: true
-attore_primario: "Utente"
-attori_secondari: ""
+attore_primario: Utente
+attori_secondari: ''
 derived: false
-header: "Impostare il riuso per le proprie richieste"
-importanza: "desiderabile"
-include: ""
-level: '2.1'
+header: |
+  Impostare il riuso per le proprie richieste
+importanza: desiderabile
+include: ''
+level: 2.1
 links:
-- BIS-007: null
-- BIS-008: null
+- BIS-007: 5zcHH_uHwcfzlJC4RhnhJ0rxQ6vptUQ8ZSP4DVNzwSE=
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
 normative: true
-note: "Gli appunti chiedono il caching selettivo per utente senza dire chi lo imposta: che sia l'utente stesso è un'ipotesi interna."
+note: |
+  Gli appunti chiedono il caching selettivo per utente senza dire chi lo imposta: che sia l'utente stesso è un'ipotesi interna.
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: h2MLKMWjdEMTRIR6-7dcpZ5WCIzN94uVUF5KTTJrjkk=
+stato: ipotesi
 text: |
   **Obiettivo.** L'[utente](gls:utente) decide se alle proprie [richieste di primo turno](gls:richiesta-di-primo-turno) può essere restituito il contenuto di un [elemento conservato](gls:elemento-conservato), così da ricevere risposte immediate oppure sempre generate dal modello.
 

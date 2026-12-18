@@ -1,16 +1,18 @@
 active: true
 derived: false
-fonte: "ADR 0033"
-header: "Gruppo di controllo per il costo evitato del riuso di piano"
-level: '1.5'
+fonte: ADR 0033
+header: |
+  Gruppo di controllo per il costo evitato del riuso di piano
+level: 1.5
 links:
-- BIS-003: null
-- BIS-021: null
-motivazione: "Il costo evitato dal riuso di piano non è osservabile: il modello ha comunque generato, e quanto avrebbe speso senza piano non si sa. Senza un confronto la dashboard FinOps mostrerebbe un numero non verificabile."
+- BIS-003: vuK-iuddRiuJeYdyAIL9aPjTWdQcBlb6dTI0J2Y-p5o=
+- BIS-021: vscA7Z34fcU6d1E9fIDoFDr918_Gc9TFn4SbMxO30Q0=
+motivazione: |
+  Il costo evitato dal riuso di piano non è osservabile: il modello ha comunque generato, e quanto avrebbe speso senza piano non si sa. Senza un confronto la dashboard FinOps mostrerebbe un numero non verificabile.
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: QxqBcoohoDKXBcB_oeL_yJRxcg9ks0O2ZaNbH7mnGyo=
+stato: dichiarato
 text: |
   Una frazione delle richieste d'apertura che avrebbero un piano riusabile è servita senza piano: è il [gruppo di controllo](gls:gruppo-di-controllo). Il [costo evitato](gls:costo-evitato) del riuso di piano si stima dal confronto fra i due gruppi.

@@ -1,19 +1,20 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Prolungare la retention di elementi conservati"
-importanza: "obbligatorio"
-include: "UC-11"
-level: '3.7'
+header: |
+  Prolungare la retention di elementi conservati
+importanza: obbligatorio
+include: UC-11
+level: 3.7
 links:
-- BIS-012: null
-- BIS-014: null
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- BIS-014: OgDd1Y6dn0ijkakVVfhX02eduZcRUaBsGZkG2n23OIA=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: bpE2297E66f3RMEjeZaHf5F7sD-JY7nMkTbC2Hm1ERQ=
+stato: dichiarato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) mantiene riusabili più a lungo [elementi conservati](gls:elemento-conservato) che ritiene ancora corretti.
 
