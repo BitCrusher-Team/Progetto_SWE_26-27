@@ -1,0 +1,297 @@
+% Titolo: Rielaborazione del README, avvio della progettazione e del Piano di Qualifica
+% ==================================================================================================================
+% MODELLO DEL VERBALE INTERNO
+% - La riga «% Titolo:» qui sopra va completata: il sito e il README prendono da lì il titolo della riunione, e senza
+%   il controllo «Mosaico, documenti» della PR è rosso.
+% - XX è il numero del verbale: nell'intestazione, nel titolo e nei codici delle decisioni. Lo scrive il bot alla
+%   pubblicazione; a mano, si sostituisce ovunque.
+% - Ogni decisione ha il codice VI<M>D<N> (M = numero del verbale, N = numero della decisione, da 1), che è anche
+%   un'ancora del PDF compilato (Norme: bur:decisioni, cnv:ancore). Un codice non si riusa e non si rinumera.
+% - Ogni azione riporta nella colonna «Corroborazione decisionale» il campo omonimo della sua carta: \RifDecisione{...}
+%   per una decisione di un verbale, oppure l'etichetta di una norma (\cod{bur:verbale}) o l'identificativo di un
+%   requisito (Norme: org:corrdecisionale, bur:colonnadecisionale).
+% - Le parti in rosso (\dacompletare) si completano prima dell'approvazione.
+% ==================================================================================================================
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% --- CONFIGURAZIONE HEADER E FOOTER ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Interno N. 13}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Configurazione link indice
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Dati da completare prima dell'approvazione (in rosso)
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+% Codice o percorso in monospazio, che va a capo dopo - / _ : (come nelle Norme)
+\ExplSyntaxOn
+\tl_new:N \l__vi_cod_tl
+\NewDocumentCommand{\cod}{m}
+  {
+    \tl_set:Nn \l__vi_cod_tl {#1}
+    \tl_replace_all:Nnn \l__vi_cod_tl { - } { -\allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { / } { /\allowbreak }
+    \tl_replace_all:NVn \l__vi_cod_tl \c_colon_str { \c_colon_str \allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { \_ } { \_\allowbreak }
+    \texttt { \tl_use:N \l__vi_cod_tl }
+  }
+\ExplSyntaxOff
+
+% ==========================================
+% \RifDecisione{codice}: collegamento a una decisione di un verbale
+% (Norme di Progetto, bur:colonnadecisionale e cnv:ancore; ADR 0032).
+%   \RifDecisione{V3D2}   -> Verbale_esterno_03.pdf#nameddest=V3D2
+%   \RifDecisione{VI10D1} -> Verbale_interno_10.pdf#nameddest=VI10D1
+% Il codice dev'essere un codice vero: con le lettere al posto dei numeri (VI13D1) il comando non si compila.
+% ==========================================
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\begin{titlepage}
+    \centering
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Interna \#13}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v1.0.0 \\
+        \textbf{Data della riunione:} 2026-12-05 \\
+        \textbf{Data ultima modifica:} 18 dicembre 2026
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% (dalla versione più recente; all'approvazione: 1.0.0 la prima volta, poi i+1.0.0)
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|l|l|X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+1.0.0 & 2026-12-18 & Marco Bollettin & - & Approvazione per il rilascio. \\ \hline
+0.1.1 & 2026-12-17 & Erik Giuliano & Riccardo Pozzato & Inserimento di orari, presenze, carte, scadenze e verificatore; allineamento dei paragrafi del resoconto. \\ \hline
+0.1.0 & 2026-12-05 & Erik Giuliano & - & Prima stesura del verbale di riunione. \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+
+% ==========================================
+% INDICE
+% ==========================================
+\tableofcontents
+\newpage
+
+% ==========================================
+% 1. INFORMAZIONI GENERALI
+% ==========================================
+\section{Informazioni Generali}
+\begin{itemize}
+    \item \textbf{Luogo/Piattaforma:} Riunione Discord
+    \item \textbf{Data:} 2026-12-05
+    \item \textbf{Orario di inizio:} 17:00
+    \item \textbf{Orario di fine:} 18:30
+    \item \textbf{Responsabile:} Marco Bollettin
+    \item \textbf{Scriba:} Erik Giuliano
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Erik Giuliano & 2138012 \\ \hline
+Alex Singh & 2148621 \\ \hline
+Marco Bollettin & 2147955 \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+\end{tabularx}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Pietro Leonardo Acampora & 2146762 \\ \hline
+Alexandru Mitu & 2101083 \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+\end{tabularx}
+
+% ==========================================
+% 2. ORDINE DEL GIORNO
+% ==========================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+Gli argomenti previsti per la riunione odierna sono:
+\begin{enumerate}
+    \item rielaborazione del README del repository;
+    \item avvio della redazione del \emph{software design document} (Specifica Tecnica);
+    \item avvio della redazione del Piano di Qualifica.
+\end{enumerate}
+
+% ==========================================
+% 3. RESOCONTO DELLA RIUNIONE
+% (una sottosezione per argomento dell'ordine del giorno; le decisioni si citano col loro codice,
+% es. \RifDecisione{VI11D1})
+% ==========================================
+\newpage
+\section{Resoconto della Riunione}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+\subsection{Rielaborazione del README}
+Il README del repository descrive ancora il progetto com'era al momento della candidatura e non tiene conto del lavoro svolto in seguito, in particolare dell'Analisi dei Requisiti. Chi lo consulta oggi ne ricava un quadro non più attuale.
+
+Il gruppo ha quindi deciso di rielaborarlo, allineandone i contenuti a quanto stabilito nell'Analisi dei Requisiti (\RifDecisione{VI13D1}).
+
+\subsection{Avvio del \emph{software design document}}
+Con l'Analisi dei Requisiti avviata, il gruppo ha valutato di non attenderne la conclusione per cominciare la progettazione, così da procedere sulle due attività in parallelo.
+
+Si è deciso di redigere una prima bozza del \emph{software design document} (Specifica Tecnica), che servirà da base per il lavoro di progettazione (\RifDecisione{VI13D2}).
+
+\subsection{Avvio del Piano di Qualifica}
+Prima dell'inizio dello sviluppo il gruppo deve stabilire come verranno assicurate la qualità del prodotto e quella del processo.
+
+Si è pertanto deciso di avviare la redazione del Piano di Qualifica (\RifDecisione{VI13D3}).
+
+% ==========================================
+% 4. DECISIONI
+% (una riga per decisione; il codice VI<M>D<N> è l'ancora: \hypertarget{VI11D1}{VI11D1})
+% ==========================================
+\section{Decisioni}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.6cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+}
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endhead
+
+\hypertarget{VI13D1}{VI13D1}
+& Rielaborare il README del repository.
+& Il README attuale descrive lo stato del progetto alla candidatura e va allineato all'Analisi dei Requisiti. \\ \hline
+\hypertarget{VI13D2}{VI13D2}
+& Redigere una prima bozza del \emph{software design document} (Specifica Tecnica).
+& Avviare la progettazione in parallelo all'analisi. \\ \hline
+\hypertarget{VI13D3}{VI13D3}
+& Avviare la redazione del Piano di Qualifica.
+& Definire, prima dello sviluppo, come si assicura la qualità del prodotto e del processo. \\ \hline
+\end{longtable}
+
+% ==========================================
+% 5. AZIONI DA SVOLGERE (TO-DO)
+% (una riga per azione; «Codice Rif.» è la carta in OpenProject, OP\#n, o «da creare» finche' non c'è:
+% la carta si crea entro 24 ore, Norma bur:decisioni)
+% ==========================================
+\section{Azioni da Svolgere (To-Do)}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{4.3cm}|
+>{\raggedright\arraybackslash}p{2.7cm}|
+>{\raggedright\arraybackslash}p{2.0cm}|
+>{\raggedright\arraybackslash}p{3.0cm}|
+}
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endhead
+
+OP\#91 & Rielaborare il README del repository in base all'Analisi dei Requisiti. & Alexandru Mitu & 2026-12-11 & \RifDecisione{VI13D1} \\ \hline
+OP\#92 & Redigere la prima bozza del \emph{software design document} (Specifica Tecnica). & Alexandru Mitu & 2027-01-12 & \RifDecisione{VI13D2} \\ \hline
+OP\#93 & Avviare la redazione del Piano di Qualifica. & Alex Singh & 2026-12-28 & \RifDecisione{VI13D3} \\ \hline
+OP\#103 & Redazione del Verbale Interno \#13. & Erik Giuliano & 2026-12-17 & \cod{bur:verbale} \\ \hline
+OP\#101 & Verifica del Verbale Interno \#13. & Riccardo Pozzato & 2026-12-21 & \cod{org:indipendenza} \\ \hline
+\end{longtable}
+
+% ==========================================
+% 6. PROSSIMA RIUNIONE
+% ==========================================
+\section{Prossima Riunione}
+\begin{itemize}
+    \item \textbf{Data:} 2026-12-07
+    \item \textbf{Ora:} 17:30
+    \item \textbf{OdG preliminare:} riunione «Mosaico»: composizione e conferma dello sprint.
+\end{itemize}
+
+\end{document}
