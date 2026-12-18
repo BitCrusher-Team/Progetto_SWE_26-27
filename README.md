@@ -158,6 +158,11 @@ doorstop publish all docs/compilati/requisiti   # la pagina web
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-05</td>
+      <td>Rielaborazione del README, avvio della progettazione e del Piano di Qualifica</td>
+      <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_13.pdf">Verbale I13</a></td>
+    </tr>
+    <tr>
       <td>2026-12-01</td>
       <td>Organizzazione della documentazione, casi d'uso e formazione su LiteLLM e FinOps</td>
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf">Verbale I12</a></td>
