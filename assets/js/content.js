@@ -167,7 +167,11 @@ window.BC_CONTENT = {
     { id: "I13", tipo: "interno", data: "2026-12-05", titolo: "Rielaborazione del README, avvio della progettazione e del Piano di Qualifica",
       versione: "v1.0.0", redattore: "Erik Giuliano",
       verificatore: "Riccardo Pozzato",
-      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_13.pdf" }
+      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_13.pdf" },
+    { id: "I14", tipo: "interno", data: "2026-12-14", titolo: "Mosaico",
+      versione: "v1.0.0", redattore: "Riccardo Pozzato",
+      verificatore: "Antonio Tufano",
+      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_14.pdf" }  
   ],
 
   // Diari di bordo: il numero si legge dal nome del file. La data è quella

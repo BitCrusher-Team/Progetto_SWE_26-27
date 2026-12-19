@@ -1,0 +1,288 @@
+% Titolo: Mosaico
+% ==================================================================================================================
+% MODELLO DEL VERBALE INTERNO
+% - La riga «% Titolo:» qui sopra va completata: il sito e il README prendono da lì il titolo della riunione, e senza
+%   il controllo «Mosaico, documenti» della PR è rosso.
+% - XX è il numero del verbale: nell'intestazione, nel titolo e nei codici delle decisioni. Lo scrive il bot alla
+%   pubblicazione; a mano, si sostituisce ovunque.
+% - Ogni decisione ha il codice VI<M>D<N> (M = numero del verbale, N = numero della decisione, da 1), che è anche
+%   un'ancora del PDF compilato (Norme: bur:decisioni, cnv:ancore). Un codice non si riusa e non si rinumera.
+% - Ogni azione riporta nella colonna «Corroborazione decisionale» il campo omonimo della sua carta: \RifDecisione{...}
+%   per una decisione di un verbale, oppure l'etichetta di una norma (\cod{bur:verbale}) o l'identificativo di un
+%   requisito (Norme: org:corrdecisionale, bur:colonnadecisionale).
+% - Le parti in rosso (\dacompletare) si completano prima dell'approvazione.
+% ==================================================================================================================
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% --- CONFIGURAZIONE HEADER E FOOTER ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Interno N. 14}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Configurazione link indice
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Dati da completare prima dell'approvazione (in rosso)
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+% Codice o percorso in monospazio, che va a capo dopo - / _ : (come nelle Norme)
+\ExplSyntaxOn
+\tl_new:N \l__vi_cod_tl
+\NewDocumentCommand{\cod}{m}
+  {
+    \tl_set:Nn \l__vi_cod_tl {#1}
+    \tl_replace_all:Nnn \l__vi_cod_tl { - } { -\allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { / } { /\allowbreak }
+    \tl_replace_all:NVn \l__vi_cod_tl \c_colon_str { \c_colon_str \allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { \_ } { \_\allowbreak }
+    \texttt { \tl_use:N \l__vi_cod_tl }
+  }
+\ExplSyntaxOff
+
+% ==========================================
+% \RifDecisione{codice}: collegamento a una decisione di un verbale
+% (Norme di Progetto, bur:colonnadecisionale e cnv:ancore; ADR 0032).
+%   \RifDecisione{V3D2}   -> Verbale_esterno_03.pdf#nameddest=V3D2
+%   \RifDecisione{VI10D1} -> Verbale_interno_10.pdf#nameddest=VI10D1
+% Il codice dev'essere un codice vero: con le lettere al posto dei numeri (VI14D1) il comando non si compila.
+% ==========================================
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\begin{titlepage}
+    \centering
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Interna \#14}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v1.0.0 \\
+        \textbf{Data della riunione:} 2026-12-14 \\
+        \textbf{Data ultima modifica:} 18 dicembre 2026
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% (dalla versione più recente; all'approvazione: 1.0.0 la prima volta, poi i+1.0.0)
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|l|l|X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+1.0.0 & 2026-12-18 & Riccardo Pozzato & - & Approvazione per il rilascio. \\ \hline
+0.1.0 & 2026-12-17 & Riccardo Pozzato & Antonio Tufano & Prima stesura del verbale di riunione. \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+
+% ==========================================
+% INDICE
+% ==========================================
+\tableofcontents
+\newpage
+
+% ==========================================
+% 1. INFORMAZIONI GENERALI
+% ==========================================
+\section{Informazioni Generali}
+\begin{itemize}
+    \item \textbf{Luogo/Piattaforma:} Discord
+    \item \textbf{Data:} 2026-12-14
+    \item \textbf{Orario di inizio:} 17:30
+    \item \textbf{Orario di fine:} 19:20
+    \item \textbf{Responsabile:} Pietro L. Acampora
+    \item \textbf{Scriba:} Riccardo Pozzato
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Alex Singh & 2148621 \\ \hline
+Marco Bollettin & 2147955 \\ \hline
+Erik Giuliano & 2138012 \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+Pietro L. Acampora & 2146762 \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+Alexandru Mitu & 2101083 \\ \hline
+\end{tabularx}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+- & - \\ \hline
+\end{tabularx}
+
+% ==========================================
+% 2. ORDINE DEL GIORNO
+% ==========================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+Gli argomenti previsti per la riunione odierna sono:
+\begin{enumerate}
+    \item Creazione delle carte per le azioni.
+    \item Inizio terzo sprint e relativa suddivisione dei ruoli.
+\end{enumerate}
+
+% ==========================================
+% 3. RESOCONTO DELLA RIUNIONE
+% (una sottosezione per argomento dell'ordine del giorno; le decisioni si citano col loro codice,
+% es. \RifDecisione{VI11D1})
+% ==========================================
+\newpage
+\section{Resoconto della Riunione}
+\subsection{Creazione delle carte per le azioni}
+Sono state create le 13 carte operative per lo Sprint 3 (OP\#97–OP\#109), per un totale di 26 ore stimate, distribuendole nei relativi bucket con le rispettive dipendenze (\RifDecisione{VI14D1}).
+\subsection{Inizio terzo sprint e relativa suddivisione dei ruoli}
+È iniziato ufficialmente lo Sprint 3 ed è stata definita la suddivisione dei ruoli. In particolare, è stato designato Pietro L. Acampora come Responsabile dello sprint (\RifDecisione{VI14D2}).
+
+
+% ==========================================
+% 4. DECISIONI
+% (una riga per decisione; il codice VI<M>D<N> è l'ancora: \hypertarget{VI11D1}{VI11D1})
+% ==========================================
+\section{Decisioni}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.6cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+}
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endhead
+
+\hypertarget{VI14D1}{VI14D1}
+& Composto lo sprint Sprint 3: 13 carte (OP\#97, OP\#98, OP\#99, OP\#100, OP\#101, OP\#102, OP\#103, OP\#104, OP\#105, OP\#106, OP\#107, OP\#108, OP\#109), 26 ore stimate.
+& Le carte pronte, distribuite nei bucket alla riunione «Mosaico» con le loro dipendenze; ognuna nasce dalla decisione che cita nella sua corroborazione decisionale. \\ \hline % mosaico
+\hypertarget{VI14D2}{VI14D2}
+& Pietro Leonardo Acampora è il Responsabile dello sprint Sprint 3.
+& Ha il Responsabile come ruolo dominante: il ruolo con più ore stimate fra le sue carte dello sprint. \\ \hline % mosaico
+\end{longtable}
+
+% ==========================================
+% 5. AZIONI DA SVOLGERE (TO-DO)
+% (una riga per azione; «Codice Rif.» è la carta in OpenProject, OP\#n, o «da creare» finche' non c'è:
+% la carta si crea entro 24 ore, Norma bur:decisioni)
+% ==========================================
+\section{Azioni da Svolgere (To-Do)}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{4.3cm}|
+>{\raggedright\arraybackslash}p{2.7cm}|
+>{\raggedright\arraybackslash}p{2.0cm}|
+>{\raggedright\arraybackslash}p{3.0cm}|
+}
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endhead
+OP\#97 & Modifica al file CODEOWNERS per il passaggio di testimone a responsabile & Pietro L. Acampora & 2026-12-14 & \cod{org:fatto} \\ \hline 
+OP\#98 & Dichiarazione della specifica tecnica in Doorstop & Alexandru Mitu & 2026-12-23 & \RifDecisione{VI14D1} \\ \hline 
+OP\#99 & Inserire le prove del Piano di Qualifica per i requisiti & Alex Singh & 2026-12-21 & \RifDecisione{VI14D1} \\ \hline % mosaico
+OP\#100 & Continuazione del Piano di Progetto & Pietro L. Acampora & 2026-12-21 & \RifDecisione{VI14D1} \\ \hline % mosaico
+OP\#101 & Verifica del Verbale Interno \#13 & Riccardo Pozzato & 2026-12-21 & \RifDecisione{VI14D1} \\ \hline % mosaico
+OP\#102 & Verifica delle Norme di Progetto & Riccardo Pozzato & 2026-12-22 & \RifDecisione{VI14D1} \\ \hline % mosaico
+OP\#103 & Redazione del Verbale Interno \#13 & Erik Giuliano & 2026-12-17 & \RifDecisione{VI14D1} \\ \hline % mosaico
+OP\#104 & Redazione del Verbale Interno \#14 & Riccardo Pozzato & 2026-12-18 & bur:verbale \\ \hline
+OP\#105 & Verifica del Verbale Interno \#14 & Antonio Tufano & 2026-12-21 & org:indipendenza \\ \hline
+OP\#106 & Redazione del Diario di Bordo \#7 & Pietro L. Acampora & 2026-12-14 & \RifDecisione{VI14D1} \\ \hline
+OP\#107 & Allineare i requisiti ed integrare & Riccardo Pozzato & 2026-12-21 & \RifDecisione{VI14D1}\\ \hline % mosaico
+OP\#108 & Redazione del Verbale Esterno \#5 & Marco Bollettin & 2026-12-18 & \RifDecisione{VI14D1} \\ \hline % mosaico
+OP\#109 & Verifica del Verbale Esterno \#5 & Antonio Tufano & 2026-12-21 & \RifDecisione{VI14D1} \\ \hline % mosaico
+\end{longtable}
+
+% ==========================================
+% 6. PROSSIMA RIUNIONE
+% ==========================================
+\section{Prossima Riunione}
+\begin{itemize}
+    \item \textbf{Data:} 2026-12-21
+    \item \textbf{Ora:} 17:30
+    \item \textbf{OdG preliminare:} Mosaico
+\end{itemize}
+
+\end{document}
