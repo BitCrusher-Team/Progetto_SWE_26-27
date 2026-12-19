@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DT-G §Retention e controllo della cache"
-header: "Domande non permanenti"
-level: '1.14'
+fonte: DT-G §Retention e controllo della cache
+header: |
+  Domande non permanenti
+level: 1.14
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: OgDd1Y6dn0ijkakVVfhX02eduZcRUaBsGZkG2n23OIA=
+stato: dichiarato
 text: |
   Le domande di natura non permanente, come «che tempo fa oggi», non vanno conservate, oppure vanno conservate con una retention di un giorno o meno.

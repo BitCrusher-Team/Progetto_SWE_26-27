@@ -1,20 +1,23 @@
 active: true
-decisione: "V3D4; V3D14"
+decisione: V3D4; V3D14
 derived: false
-header: "Affidabilità della probabilità di equivalenza"
-level: '1.5'
+header: |
+  Affidabilità della probabilità di equivalenza
+level: 1.5
 links:
-- BIS-019: null
-- BIS-020: null
-- UC-15: null
-- UC-16: null
+- BIS-019: MlOjCYrUTeGdSFmU5QadV89T6lqUsn6zAbjzsJn2O7E=
+- BIS-020: TkQ4Alyg3S7-9yflVjf4tp5B062Y-QbN6_2MZq1oDvs=
+- UC-15: U-4_grPyTdSqj6Dr-aMTD1-u_ArvYIJCmt7mp4SRhoY=
+- UC-16: xFeo5QN3fnboYd2IaHuidg5ygna51Mmb77vENubrFl0=
 normative: true
-note: "Ipotesi del gruppo. Var Group chiede di calibrare le soglie con il lettore in ombra (BIS-020, V3D14) e di scegliere il punto di equilibrio tra costo e precisione (BIS-019): senza questa proprietà la severità del riconoscimento (UC-16) non avrebbe il significato promesso a Var Group. La voce «probabilità di equivalenza» va aggiunta al glossario."
+note: |
+  Ipotesi del gruppo. Var Group chiede di calibrare le soglie con il lettore in ombra (BIS-020, V3D14) e di scegliere il punto di equilibrio tra costo e precisione (BIS-019): senza questa proprietà la severità del riconoscimento (UC-16) non avrebbe il significato promesso a Var Group. La voce «probabilità di equivalenza» va aggiunta al glossario.
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: Mx9CjZT8RB9WDIIb2bJmvohAbFc4CsiZ5b46N_Iez8A=
+stato: ipotesi
 text: |
   Sull'insieme di valutazione, le coppie di richieste si raggruppano in intervalli di ampiezza 0,1 secondo la probabilità di equivalenza stimata dal sistema.
 
   In ogni intervallo che contiene almeno 30 coppie, la frazione di coppie di [richieste equivalenti](gls:richieste-equivalenti) differisce dal centro dell'intervallo di al più 0,1.
-verifica: "Valutazione probabilistica su coppie giudicate da valutatori umani: per ogni intervallo con almeno 30 coppie si confronta la frazione di coppie equivalenti con il centro dell'intervallo."
+verifica: |
+  Valutazione probabilistica su coppie giudicate da valutatori umani: per ogni intervallo con almeno 30 coppie si confronta la frazione di coppie equivalenti con il centro dell'intervallo.

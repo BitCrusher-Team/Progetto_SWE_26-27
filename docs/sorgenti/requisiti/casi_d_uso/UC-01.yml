@@ -1,28 +1,30 @@
 active: true
-attore_primario: "Client Claude"
-attori_secondari: "Provider (Anthropic)"
+attore_primario: Client Claude
+attori_secondari: Provider (Anthropic)
 derived: false
-header: "Ottenere la risposta a una richiesta di primo turno"
-importanza: "obbligatorio"
-include: ""
-level: '1.1'
+header: |
+  Ottenere la risposta a una richiesta di primo turno
+importanza: obbligatorio
+include: ''
+level: 1.1
 links:
-- BIS-001: null
-- BIS-002: null
-- BIS-009: null
-- BIS-010: null
-- BIS-011: null
-- BIS-014: null
-- BIS-015: null
-- BIS-017: null
-- BIS-018: null
-- BIS-022: null
-- BIS-023: null
+- BIS-001: 9U5PM8Sru91zjoEoOunvyWs213vUxyOuvZyXnKvk3MU=
+- BIS-002: BJi_4Bdwbx84qK_bOGZ28u8-BEGFgHvVkmPKCEW3XXM=
+- BIS-009: HTnKwDIkVyRIl28TYNNTCUJ8pu9uyYyrKtfPkX4WuFk=
+- BIS-010: -KNmzdtTs_Ngnu_BNMqJms1HVdjyiWDu0uXLSbexhb8=
+- BIS-011: yn4w7I0_2xK6COyif0HKkCUhrfld3g5X2cDHN59UblM=
+- BIS-014: OgDd1Y6dn0ijkakVVfhX02eduZcRUaBsGZkG2n23OIA=
+- BIS-015: u-tqZqbeEBrG22Sqy69RxJRmx0c5PwQ9uuQ2moi243o=
+- BIS-017: YRbsyOzz1f_v4Tb2yAnNF_QIXdzWxNGqwl8pVmZj9k0=
+- BIS-018: 4U7HtDD8LNh-hdyTlpM87xeFCGqSEsAJuAtLt_d1prc=
+- BIS-022: zkD94JlH-DID4EvAKh9RpDTmcaEqm2o0EyJkpBGMjJI=
+- BIS-023: Va-0fPFGqz2CVZS_JwJt9ogQHqHA6aPKsMExeo7jfFs=
 normative: true
-note: "Le richieste di generazione che non sono di primo turno attraversano il sistema senza riuso né conservazione (RF-003): non hanno un caso d'uso proprio perché il sistema non vi aggiunge comportamento."
+note: |
+  Le richieste di generazione che non sono di primo turno attraversano il sistema senza riuso né conservazione (RF-003): non hanno un caso d'uso proprio perché il sistema non vi aggiunge comportamento.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: HdBd0Myw893uJWClPDd7EXXS7BrVm8jTPag58-F7WeM=
+stato: dichiarato
 text: |
   **Obiettivo.** Il [client Claude](gls:client-claude) ottiene una risposta a una [richiesta di primo turno](gls:richiesta-di-primo-turno) inviata per conto di un [utente](gls:utente).
 

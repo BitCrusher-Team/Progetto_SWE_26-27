@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: '1.10'
+links:
+- BIS-014: OgDd1Y6dn0ijkakVVfhX02eduZcRUaBsGZkG2n23OIA=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Non conservare affatto la risposta soddisfa il requisito. Il piano dello stesso turno non ha questo limite: il modo di rispondere non invecchia come la risposta.
+ref: ''
+reviewed: RhuXhNFKdAP6avjI_DbZlx7IIptsPg1QjRHalPUh4dA=
+stato: dichiarato
+text: |
+  Il sistema deve assegnare a ogni [risposta conservata](gls:risposta-conservata) nata da una [richiesta non permanente](gls:richiesta-non-permanente) una [scadenza](gls:scadenza) non successiva a 1 settimana dall'istante di conservazione.
+verifica: test

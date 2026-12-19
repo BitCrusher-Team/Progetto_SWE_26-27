@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.18
+links:
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Non è previsto un archivio storico: la cache viene sovrascritta e l'amministratore può eliminare gli elementi.
+ref: ''
+reviewed: WLLX9JNtNshfjDZONJaK_fGZcs_1mdgtCKuY0G5cEv0=
+stato: dichiarato
+text: |
+  Il sistema non deve usare un [elemento conservato](gls:elemento-conservato) né mostrarlo in alcun elenco dopo la sua [scadenza](gls:scadenza).
+verifica: test

@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 16.1
+links:
+- BIS-019: MlOjCYrUTeGdSFmU5QadV89T6lqUsn6zAbjzsJn2O7E=
+- BIS-020: TkQ4Alyg3S7-9yflVjf4tp5B062Y-QbN6_2MZq1oDvs=
+- UC-16: xFeo5QN3fnboYd2IaHuidg5ygna51Mmb77vENubrFl0=
+normative: true
+note: ''
+ref: ''
+reviewed: 91Sm91qCkDRkuYYXbaOtz4piZlBNa5puZpqn_RjXYGA=
+stato: dichiarato
+text: |
+  Il sistema deve mostrare all'[amministratore LiteLLM](gls:amministratore-litellm), per ciascuna forma di [riuso](gls:riuso) e per ciascun livello di [severità del riconoscimento](gls:severita-del-riconoscimento), l'[hit rate](gls:hit-rate) e la quota di riusi giudicati adatti, stimati sulle coppie giudicate del [lettore in ombra](gls:lettore-in-ombra), segnalando l'eventuale mancanza di coppie giudicate.
+verifica: test

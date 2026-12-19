@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 9.2
+links:
+- UC-09: dxAcTeV-2L9jLiNV-v2IGp8YsuzTxqvBGJ8eA-btfqU=
+normative: true
+note: |
+  La soglia di 0,2 è confermata come ipotesi da validare nel PoC: traduce l'«informazione comune» del verbale (VE3 §2) in una condizione verificabile. È stata discussa l'opportunità di rendere la soglia configurabile dall'amministratore e di mostrarne il valore per valutazioni successive.
+ref: ''
+reviewed: tThbS0xK6m9OzJyDwqFjDSGgIP5ZVaONX3DUzLlxq8k=
+stato: ipotesi
+text: |
+  Quando l'ambito globale è consentito per un [team](gls:team), il sistema deve assegnare l'ambito globale ai nuovi [elementi conservati](gls:elemento-conservato) nati nel team la cui [confidenza di sensibilità](gls:confidenza-di-sensibilita) è inferiore a 0,2.
+verifica: test

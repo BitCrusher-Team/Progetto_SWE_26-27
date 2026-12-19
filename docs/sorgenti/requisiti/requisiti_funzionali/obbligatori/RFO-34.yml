@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 12.1
+links:
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- UC-12: W3gRRfO1CqeoPff0SJOpClCqOewjRUx-mO4WYzwOYxc=
+normative: true
+note: |
+  Var Group chiede che la retention sia verificabile alla fine del flusso, in produzione: il test va ripetuto nell'ambiente di sviluppo condiviso da Var Group (V3D11).
+ref: ''
+reviewed: sjOdXL9f7fzkLG_6hh7zfIXuNJmwF4WEdrgefS-TXng=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di selezionare uno o più [elementi conservati](gls:elemento-conservato) e, previa conferma, portarne la [scadenza](gls:scadenza) all'istante presente confermando l'esito, senza apportare modifiche in caso di annullamento.
+verifica: test

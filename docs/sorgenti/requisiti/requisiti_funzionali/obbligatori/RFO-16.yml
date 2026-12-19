@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.16
+links:
+- BIS-001: 9U5PM8Sru91zjoEoOunvyWs213vUxyOuvZyXnKvk3MU=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Deriva dalla terza postcondizione di UC1, non dal passo 5: si verifica con una seconda richiesta d'apertura identica.
+ref: ''
+reviewed: IRuR84NkxPaa93q2B63Mr6DUTQUKbIRJyjz1GrmUEwg=
+stato: dichiarato
+text: |
+  Il sistema deve rendere riusabile fino alla [scadenza](gls:scadenza) la [risposta finale](gls:risposta-finale) di un [turno riuscito](gls:turno-riuscito) del primo turno, quando la [conservazione](gls:conservazione) non è esclusa da RFO-9, RFO-12 o RFO-14.
+verifica: test

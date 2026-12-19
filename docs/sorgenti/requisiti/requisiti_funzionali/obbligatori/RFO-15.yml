@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.15
+links:
+- BIS-002: BJi_4Bdwbx84qK_bOGZ28u8-BEGFgHvVkmPKCEW3XXM=
+- BIS-003: vuK-iuddRiuJeYdyAIL9aPjTWdQcBlb6dTI0J2Y-p5o=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: ''
+ref: ''
+reviewed: SoJ2QVArhBurO07gV_pXQv2leOL-lrjoYs6QqihM34U=
+stato: confermato
+text: |
+  Il sistema deve registrare, per ogni [richiesta di generazione](gls:richiesta-di-generazione), l'utente, il [team](gls:team), il modello indicato, l'istante, il [costo sostenuto](gls:costo-sostenuto) (anche in caso di errore o interruzione da parte del provider), la forma di [riuso](gls:riuso) applicata e, se la richiesta è servita con [riuso integrale](gls:riuso-integrale), il [costo evitato](gls:costo-evitato).
+verifica: test

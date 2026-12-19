@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 14.1
+links:
+- BIS-020: TkQ4Alyg3S7-9yflVjf4tp5B062Y-QbN6_2MZq1oDvs=
+- UC-14: FLIV_Rpbg-VM8USYmjFjNSn3Gml1yWZesq8xi5CNYUU=
+normative: true
+note: ''
+ref: ''
+reviewed: Qs1iyHuCmJCvLDtZSXNwSyDRDuaRXROIx7AZo-sb6f0=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di attivare e disattivare il [lettore in ombra](gls:lettore-in-ombra) per un [team](gls:team) o per tutti i team.
+verifica: test

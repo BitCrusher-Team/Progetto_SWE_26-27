@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DOM-ANT"
-header: "Vincoli dell'ambiente Anthropic"
-level: '1.28'
+fonte: DOM-ANT
+header: |
+  Vincoli dell'ambiente Anthropic
+level: 1.28
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: 2Eu6o_14UFBFkM_hNCo8E9P7Dd4xlnvPehT8GBOeyGU=
+stato: confermato
 text: |
   Nei modelli Claude attuali un blocco di ragionamento è legato a tutto ciò che lo precede: istruzioni di sistema, strumenti e messaggi. Se cambia, il blocco non è più valido. Il prompt caching di Anthropic riconosce solo prefissi identici.

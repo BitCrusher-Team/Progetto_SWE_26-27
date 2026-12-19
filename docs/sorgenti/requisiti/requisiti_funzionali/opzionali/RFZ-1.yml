@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 6.1
+links:
+- BIS-034: IyYjlgTKgtrwMpsfmjBzJUBt8Zum-Qby1La5uD2A-tw=
+- UC-06: 24tdAedjuCMTaph6IduU4yQPyPNgBFB-xTCij2Vvp_Y=
+normative: true
+note: Sviluppo futuro secondo Var Group (V3D10).
+ref: ''
+reviewed: 75cM3Zwy7BlsCFqdxTZ3TU7d5uGt_pPYqKi2mGzw23o=
+stato: dichiarato
+text: |
+  Quando l'utente chiede di rigenerare una risposta restituita con [riuso integrale](gls:riuso-integrale), il sistema deve inoltrare la richiesta al provider senza riuso, restituire la risposta generata e registrarne il [costo sostenuto](gls:costo-sostenuto).
+verifica: test

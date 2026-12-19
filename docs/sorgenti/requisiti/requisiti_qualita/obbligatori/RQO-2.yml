@@ -1,18 +1,21 @@
 active: true
-decisione: "V3D14"
+decisione: V3D14
 derived: false
-header: "Continuità del servizio"
-level: '1.2'
+header: |
+  Continuità del servizio
+level: 1.2
 links:
-- BIS-023: null
-- UC-01: null
+- BIS-023: Va-0fPFGqz2CVZS_JwJt9ogQHqHA6aPKsMExeo7jfFs=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
 normative: true
-note: "Il comportamento («si prosegue come se l'elemento non esistesse») è anche in UC-01, scenario 2b: qui si fissa la proprietà di affidabilità. Da chiarire se la continuità riguarda anche la registrazione dei costi, e se un costo non registrato durante un guasto si recupera dopo o si perde."
+note: |
+  Il comportamento («si prosegue come se l'elemento non esistesse») è anche in UC-01, scenario 2b: qui si fissa la proprietà di affidabilità. Da chiarire se la continuità riguarda anche la registrazione dei costi, e se un costo non registrato durante un guasto si recupera dopo o si perde.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: 1D6SQEnYfLUljOK1ayRu0ppKdJavY07swWtXYtE1SIk=
+stato: dichiarato
 text: |
   Un guasto o un'indisponibilità del sistema non impedisce a una [richiesta di generazione](gls:richiesta-di-generazione) di ricevere risposta.
 
   Quando il sistema non riesce a stabilire se esiste un [elemento valido](gls:elemento-valido) riusabile, la richiesta è servita dal [provider](gls:provider) come se l'elemento non esistesse.
-verifica: "Test A/B: lo stesso insieme di richieste di prova si invia con il sistema funzionante e con le funzioni di riuso e di conservazione rese indisponibili; in entrambi i casi tutte le richieste ricevono risposta."
+verifica: |
+  Test A/B: lo stesso insieme di richieste di prova si invia con il sistema funzionante e con le funzioni di riuso e di conservazione rese indisponibili; in entrambi i casi tutte le richieste ricevono risposta.

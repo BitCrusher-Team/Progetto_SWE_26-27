@@ -1,0 +1,15 @@
+active: true
+decisione: DP-5
+derived: true
+header: ''
+level: 17.1
+links: []
+normative: true
+note: |
+  La frazione è un compromesso: più grande dà una stima più precisa, ma rinuncia a più risparmio.
+ref: ''
+reviewed: 9EtNymV8h5PO2pMoyX-kfpqaXvZDwFnThWMeCToHHkA=
+stato: ipotesi
+text: |
+  Per il 10% delle richieste d'apertura per cui esiste un [piano conservato](gls:piano-conservato) riusabile, scelte a caso, il sistema deve inoltrare la richiesta senza piano e registrarla nel [gruppo di controllo](gls:gruppo-di-controllo).
+verifica: test

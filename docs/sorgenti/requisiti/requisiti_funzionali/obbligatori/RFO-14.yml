@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.14
+links:
+- BIS-018: 4U7HtDD8LNh-hdyTlpM87xeFCGqSEsAJuAtLt_d1prc=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: ''
+ref: ''
+reviewed: 7f6MauE3YwRYdDCr-fNhdQp80P_2Gx26I_RZa0v22c0=
+stato: dichiarato
+text: |
+  Il sistema non deve conservare né la risposta né il [piano](gls:piano) di un [turno](gls:turno) che non è [riuscito](gls:turno-riuscito) o in cui il provider ha restituito un errore, è andato in timeout o ha interrotto la risposta.
+verifica: test

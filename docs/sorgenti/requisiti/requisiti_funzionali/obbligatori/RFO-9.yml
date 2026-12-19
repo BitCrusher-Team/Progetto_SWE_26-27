@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.9
+links:
+- BIS-011: yn4w7I0_2xK6COyif0HKkCUhrfld3g5X2cDHN59UblM=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Come il sistema riconosca l'accesso differenziato dipende da come Var Group rappresenta i permessi sui dati: che dipende dall'organizzazione di LiteLLM.
+ref: ''
+reviewed: xr0bf24lD1JHBUsLkXb-942TtxMfkQbyGGLn3whjSy0=
+stato: dichiarato
+text: |
+  Il sistema non deve conservare né la [risposta finale](gls:risposta-finale) né il [piano](gls:piano) di un [turno](gls:turno) con [accesso differenziato](gls:accesso-differenziato).
+verifica: test

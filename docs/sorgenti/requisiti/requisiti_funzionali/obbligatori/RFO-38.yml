@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 17.1
+links:
+- BIS-002: BJi_4Bdwbx84qK_bOGZ28u8-BEGFgHvVkmPKCEW3XXM=
+- BIS-003: vuK-iuddRiuJeYdyAIL9aPjTWdQcBlb6dTI0J2Y-p5o=
+- UC-17: RVPEA17spwM7lR1b3BzZFSVCur8ggFRMiPWWZP2TRHg=
+normative: true
+note: La definizione di risparmio netto va confermata con Var Group.
+ref: ''
+reviewed: _KJlPktszkg2Kt3rkfVgf768nq9wihsrV9x6LJf7eVA=
+stato: confermato
+text: |
+  Il sistema deve mostrare all'[amministratore LiteLLM](gls:amministratore-litellm), per un intervallo di date scelto, il [costo sostenuto](gls:costo-sostenuto), il [costo evitato](gls:costo-evitato) per ciascuna forma di [riuso](gls:riuso) e il [risparmio netto](gls:risparmio-netto) per ciascun utente, per ciascun [team](gls:team) e in totale, giorno per giorno, con l'[intervallo di confidenza](gls:intervallo-di-confidenza) del costo evitato dal riuso di piano, segnalando l'eventuale assenza di richieste nell'intervallo.
+verifica: test

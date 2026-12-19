@@ -1,19 +1,21 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Impostare la retention predefinita"
-importanza: "obbligatorio"
-include: ""
-level: '3.4'
+header: |
+  Impostare la retention predefinita
+importanza: obbligatorio
+include: ''
+level: 3.4
 links:
-- BIS-012: null
-- BIS-015: null
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- BIS-015: u-tqZqbeEBrG22Sqy69RxJRmx0c5PwQ9uuQ2moi243o=
 normative: true
-note: "Che ogni elemento abbia una retention è dichiarato; che la imposti l'amministratore, per tutti o per team, è un'ipotesi interna."
+note: |
+  Che ogni elemento abbia una retention è dichiarato; che la imposti l'amministratore, per tutti o per team, è un'ipotesi interna.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: ojupH9k7fhhGrnsXmKDdmJ_ygvC5Fh3ykVCkcmTnJ6g=
+stato: dichiarato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) stabilisce per quanto tempo restano riusabili i nuovi [elementi conservati](gls:elemento-conservato), per tutti i team o per un singolo [team](gls:team).
 

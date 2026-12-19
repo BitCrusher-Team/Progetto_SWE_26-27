@@ -1,21 +1,24 @@
 active: true
-decisione: "V3D4; V3D15"
+decisione: V3D4; V3D15
 derived: false
-header: "Accuratezza del riuso"
-level: '1.1'
+header: |
+  Accuratezza del riuso
+level: 1.1
 links:
-- BIS-018: null
-- BIS-019: null
-- UC-15: null
-- UC-16: null
-- UC-18: null
+- BIS-018: 4U7HtDD8LNh-hdyTlpM87xeFCGqSEsAJuAtLt_d1prc=
+- BIS-019: MlOjCYrUTeGdSFmU5QadV89T6lqUsn6zAbjzsJn2O7E=
+- UC-15: U-4_grPyTdSqj6Dr-aMTD1-u_ArvYIJCmt7mp4SRhoY=
+- UC-16: xFeo5QN3fnboYd2IaHuidg5ygna51Mmb77vENubrFl0=
+- UC-18: agTZ0H1DMmDMbr8MuqbxIb8sDX5--OUMxXawJFVgG40=
 normative: true
-note: "La soglia è ancora da decidere, in base all'efficacia raggiungibile dal sistema che stiamo costruendo. Il gruppo propone il 90%. Il punto di equilibrio con il risparmio (RQD-1) resta da trovare. «Sul 95% dei campioni» è inteso come livello di confidenza del 95%: da confermare. Da decidere se distinguere i riusi «imprecisi ma pertinenti» da quelli «non pertinenti» (BIS-019) con una seconda soglia."
+note: |
+  La soglia è ancora da decidere, in base all'efficacia raggiungibile dal sistema che stiamo costruendo. Il gruppo propone il 90%. Il punto di equilibrio con il risparmio (RQD-1) resta da trovare. «Sul 95% dei campioni» è inteso come livello di confidenza del 95%: da confermare. Da decidere se distinguere i riusi «imprecisi ma pertinenti» da quelli «non pertinenti» (BIS-019) con una seconda soglia.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: ucG2Bw0s-8JLKBImXRuTP8uViHAafPRdmRJyHWWEYrE=
+stato: dichiarato
 text: |
   Sul carico di riferimento, in almeno l'80% delle richieste servite con [riuso](gls:riuso) la richiesta e la [richiesta d'origine](gls:richiesta-d-origine) dell'[elemento conservato](gls:elemento-conservato) riusato sono [richieste equivalenti](gls:richieste-equivalenti) secondo valutatori umani, con un livello di confidenza del 95%.
 
   Equivalentemente, i [falsi hit](gls:falso-hit) sono al più il 20% dei riusi.
-verifica: "Valutazione probabilistica su un campione di coppie (richiesta, richiesta d'origine) giudicate da valutatori umani, provenienti dal lettore in ombra (UC-15) e dall'insieme di valutazione del gruppo: il limite inferiore dell'intervallo di confidenza al 95% non è sotto l'80%."
+verifica: |
+  Valutazione probabilistica su un campione di coppie (richiesta, richiesta d'origine) giudicate da valutatori umani, provenienti dal lettore in ombra (UC-15) e dall'insieme di valutazione del gruppo: il limite inferiore dell'intervallo di confidenza al 95% non è sotto l'80%.

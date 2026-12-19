@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 7.2
+links:
+- BIS-007: 5zcHH_uHwcfzlJC4RhnhJ0rxQ6vptUQ8ZSP4DVNzwSE=
+- UC-07: mBq1QUrjcnRBS51K4ohmzqmofNInYPjs-dIt5ZTa160=
+normative: true
+note: ''
+ref: ''
+reviewed: KV3dNF-UcR7zNdW424B6lN64aDFGw3PgS6kx2S_YQHw=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di disattivare il [riuso](gls:riuso) per un singolo utente e di revocare la disattivazione.
+verifica: test

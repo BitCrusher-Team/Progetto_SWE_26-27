@@ -1,19 +1,20 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Impostare il riuso per un team o un utente"
-importanza: "obbligatorio"
-include: ""
-level: '3.1'
+header: |
+  Impostare il riuso per un team o un utente
+importanza: obbligatorio
+include: ''
+level: 3.1
 links:
-- BIS-007: null
-- BIS-008: null
+- BIS-007: 5zcHH_uHwcfzlJC4RhnhJ0rxQ6vptUQ8ZSP4DVNzwSE=
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: JWahg5fWKOS_N-C0G8emZddtgCJ5KGt6lfMa-DdDICQ=
+stato: dichiarato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) esclude dal [riuso](gls:riuso) un [team](gls:team) o un [utente](gls:utente), oppure revoca l'esclusione, per controllare dove il riuso è ammesso.
 

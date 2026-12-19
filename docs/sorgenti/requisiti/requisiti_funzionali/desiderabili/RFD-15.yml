@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 5.1
+links:
+- BIS-027: tdySwRaNaWQ-9OlwhXD6tCT2xhrFCX5-lcdAsVZ1LDg=
+- UC-05: mSHudRtHEPuk_P4mAi-qlnJJcaEM3yrEo7wA1QY3e-U=
+normative: true
+note: ''
+ref: ''
+reviewed: xd_fB2FnNqbGBPa83JHjMgNCrrW8Nrd_7NwuX4I5iYQ=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'utente di selezionare uno o più [elementi conservati](gls:elemento-conservato) nati dai suoi turni e, previa conferma, eliminarli confermando l'esito, senza apportare modifiche in caso di annullamento.
+verifica: test

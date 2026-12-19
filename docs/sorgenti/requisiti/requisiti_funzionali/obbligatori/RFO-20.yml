@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: '1.20'
+links:
+- BIS-010: -KNmzdtTs_Ngnu_BNMqJms1HVdjyiWDu0uXLSbexhb8=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: 'Comportamento già offerto da LiteLLM: verificarlo sulla v1.106.7.'
+ref: ''
+reviewed: MAJS7ao8mvvnSOJT2IwV4F-KUtuS9ddJbVHyugEdEjI=
+stato: dichiarato
+text: |
+  Se la credenziale di una [richiesta di generazione](gls:richiesta-di-generazione) non è valida, il sistema deve rifiutare la richiesta.
+verifica: test

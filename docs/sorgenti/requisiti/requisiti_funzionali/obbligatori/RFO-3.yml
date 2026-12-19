@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.3
+links:
+- BIS-022: zkD94JlH-DID4EvAKh9RpDTmcaEqm2o0EyJkpBGMjJI=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: V3D6 ammette inizio o fine; la fine è la scelta del gruppo.
+ref: ''
+reviewed: 5zO52Hx_vjKGjL6JA7oPX1EdgrW0Smajap24se4zzu4=
+stato: dichiarato
+text: |
+  Il sistema deve aggiungere al termine di ogni risposta restituita con [riuso integrale](gls:riuso-integrale) la [segnalazione di riuso](gls:segnalazione-di-riuso).
+verifica: test

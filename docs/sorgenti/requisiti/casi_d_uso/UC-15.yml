@@ -1,18 +1,20 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Giudicare le coppie registrate dal lettore in ombra"
-importanza: "desiderabile"
-include: ""
-level: '3.9'
+header: |
+  Giudicare le coppie registrate dal lettore in ombra
+importanza: desiderabile
+include: ''
+level: 3.9
 links:
-- BIS-020: null
+- BIS-020: TkQ4Alyg3S7-9yflVjf4tp5B062Y-QbN6_2MZq1oDvs=
 normative: true
-note: "Da chiedere a Var Group chi giudica le coppie: l'amministratore, gli utenti, un altro modello?"
+note: |
+  Da chiedere a Var Group chi giudica le coppie: l'amministratore, gli utenti, un altro modello?
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: g9sjwN5r7Bija4uNW3OuidhxTflmU_dF5yZaXxwe8SA=
+stato: ipotesi
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) indica, per le coppie registrate dal [lettore in ombra](gls:lettore-in-ombra), se l'[elemento conservato](gls:elemento-conservato) individuato sarebbe stato una risposta corretta, così che il sistema possa stimarne la correttezza.
 

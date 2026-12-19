@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 11.1
+links:
+- BIS-013: d8UUUAqGh083Pt-WKJzZ8XUw1zWZ0NXCvumRBey1YS8=
+- UC-11: IpDvMBO5Crepn7-H9QOFL6xE2U6HrX69ovcCZhCeodY=
+normative: true
+note: ''
+ref: ''
+reviewed: k90SKocviVnZyYg5UAd8ZbsQxA70Pi6bGjBBHflvHIw=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di restringere l'elenco degli elementi per tipo, per team d'origine, per [ambito di condivisione](gls:ambito-di-condivisione), per intervallo di [scadenza](gls:scadenza) e per valore minimo di [confidenza di sensibilità](gls:confidenza-di-sensibilita), e di ordinarlo per confidenza di sensibilità.
+verifica: test

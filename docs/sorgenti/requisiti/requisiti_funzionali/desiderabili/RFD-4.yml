@@ -1,0 +1,15 @@
+active: true
+decisione: DP-3
+derived: true
+header: ''
+level: 1.4
+links: []
+normative: true
+note: |
+  Il prompt caching di Anthropic riconosce solo prefissi identici (BIS-028): un piano inserito nelle istruzioni di sistema annullerebbe la cache del provider a ogni richiesta.
+ref: ''
+reviewed: p-6Y74nenOiGDWgSDiZUrbSitCmyvvoR9z2njU8u024=
+stato: dichiarato
+text: |
+  Nel [riuso di piano](gls:riuso-di-piano) il sistema deve aggiungere il [piano](gls:piano) in coda all'ultimo messaggio dell'utente della [richiesta d'apertura](gls:richiesta-d-apertura), lasciando invariati istruzioni di sistema, strumenti e messaggi precedenti.
+verifica: test

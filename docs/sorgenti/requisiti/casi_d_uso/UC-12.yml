@@ -1,18 +1,19 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Far scadere elementi conservati"
-importanza: "obbligatorio"
-include: "UC-11"
-level: '3.6'
+header: |
+  Far scadere elementi conservati
+importanza: obbligatorio
+include: UC-11
+level: 3.6
 links:
-- BIS-012: null
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: QRLa1uSksyq38QwJTTHXMSBd18K_wbRZKofvcwDRa_4=
+stato: dichiarato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) impedisce subito il [riuso](gls:riuso) di [elementi conservati](gls:elemento-conservato), ad esempio perché contengono [dati sensibili](gls:dato-sensibile).
 

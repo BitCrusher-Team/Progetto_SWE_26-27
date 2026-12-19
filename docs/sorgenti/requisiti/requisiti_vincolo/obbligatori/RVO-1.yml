@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.1
+links:
+- BIS-025: FnYkHvLegY_PSdPf7kP90h--u2TANGamoPEwKC8zaDo=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Var Group ammette di sostituire LiteLLM solo se impone limiti strutturali: in quel caso il vincolo va rinegoziato.
+ref: ''
+reviewed: SWkscKy8-9xtyq0YVG_JFTyuxds5GuV7HXzRXva7vg8=
+stato: dichiarato
+text: |
+  Il sistema deve funzionare come estensione del fork di [LiteLLM](gls:litellm) di Var Group alla versione v1.106.7.
+verifica: revisione

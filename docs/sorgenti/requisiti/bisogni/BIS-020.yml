@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DT-A"
-header: "Lettore in ombra"
+fonte: DT-A
+header: |
+  Lettore in ombra
 level: '1.20'
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: TkQ4Alyg3S7-9yflVjf4tp5B062Y-QbN6_2MZq1oDvs=
+stato: dichiarato
 text: |
   Var Group suggerisce un «lettore in ombra» per stimare la confidenza e calibrare le soglie sul ragionamento.

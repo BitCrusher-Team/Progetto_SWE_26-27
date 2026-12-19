@@ -1,0 +1,18 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.4
+links:
+- BIS-027: tdySwRaNaWQ-9OlwhXD6tCT2xhrFCX5-lcdAsVZ1LDg=
+- UC-05: mSHudRtHEPuk_P4mAi-qlnJJcaEM3yrEo7wA1QY3e-U=
+- UC-12: W3gRRfO1CqeoPff0SJOpClCqOewjRUx-mO4WYzwOYxc=
+normative: true
+note: |
+  Derivato dal [GDPR](gls:gdpr) (art. 17): il termine massimo di 1 settimana per la cancellazione definitiva dei dati derivati da elementi eliminati o scaduti è stato confermato.
+ref: ''
+reviewed: NmQy2EnpCJRz6LokxtbL5ws7_07mtrRcj9o8sXXkMno=
+stato: dichiarato
+text: |
+  Il sistema deve cancellare il contenuto, la [richiesta d'origine](gls:richiesta-d-origine) e ogni dato ricavato da essi di un [elemento conservato](gls:elemento-conservato) eliminato o scaduto entro 1 settimana dall'eliminazione o dalla [scadenza](gls:scadenza).
+verifica: revisione

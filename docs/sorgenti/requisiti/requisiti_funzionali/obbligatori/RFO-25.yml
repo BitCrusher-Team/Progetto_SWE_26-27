@@ -1,0 +1,15 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 5.1
+links:
+- UC-05: mSHudRtHEPuk_P4mAi-qlnJJcaEM3yrEo7wA1QY3e-U=
+normative: true
+note: ''
+ref: ''
+reviewed: AC9Ly6Xc24gTpj73W938eUQfaphtLvtUj-NHIzn6hfQ=
+stato: dichiarato
+text: |
+  Dopo l'eliminazione di un [elemento conservato](gls:elemento-conservato), il sistema non deve più usarlo né mostrarlo in alcun elenco.
+verifica: test

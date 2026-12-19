@@ -1,17 +1,20 @@
 active: true
-decisione: "V3D9"
+decisione: V3D9
 derived: false
-header: "Risparmio dal riuso del piano"
-level: '1.2'
+header: |
+  Risparmio dal riuso del piano
+level: 1.2
 links:
-- BIS-001: null
-- BIS-032: null
-- BIS-033: null
+- BIS-001: 9U5PM8Sru91zjoEoOunvyWs213vUxyOuvZyXnKvk3MU=
+- BIS-032: QYnLeUEf0T-SLEpgaFtNN9ZkYZ242ynPxMHecqW4Qbw=
+- BIS-033: s8QbEVUoLU0zSora-YJvSmHRK3oSdugbMejjR-LP8Vc=
 normative: true
-note: "Ipotesi del gruppo. Il numero di casi dell'insieme di valutazione è da definire. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: i collegamenti più vicini sono BIS-032 e BIS-033 (V3D9), che Var Group indica come ottimizzazione opzionale del ragionamento dell'agente. Da chiarire con BIS-009 se le richieste che proseguono il primo turno dopo l'uso di strumenti rientrano nel perimetro. La voce «piano» va aggiunta al glossario."
+note: |
+  Ipotesi del gruppo. Il numero di casi dell'insieme di valutazione è da definire. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: i collegamenti più vicini sono BIS-032 e BIS-033 (V3D9), che Var Group indica come ottimizzazione opzionale del ragionamento dell'agente. Da chiarire con BIS-009 se le richieste che proseguono il primo turno dopo l'uso di strumenti rientrano nel perimetro. La voce «piano» va aggiunta al glossario.
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: ykna4oauZBcOxX9aHnI50gaXQXnqhVghGdnymHlvtDY=
+stato: ipotesi
 text: |
   Sull'insieme di valutazione, il [costo sostenuto](gls:costo-sostenuto) medio per rispondere a una [richiesta di primo turno](gls:richiesta-di-primo-turno) con il riuso di un piano, comprese le [richieste di generazione](gls:richiesta-di-generazione) che la proseguono dopo l'uso di [strumenti](gls:strumento), è inferiore di almeno il 20% a quello per rispondere alla stessa richiesta senza piano.
-verifica: "Valutazione probabilistica: le stesse richieste si servono con e senza riuso del piano e si confrontano i costi medi, con il loro intervallo di confidenza."
+verifica: |
+  Valutazione probabilistica: le stesse richieste si servono con e senza riuso del piano e si confrontano i costi medi, con il loro intervallo di confidenza.

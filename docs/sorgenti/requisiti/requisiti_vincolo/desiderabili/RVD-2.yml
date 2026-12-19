@@ -1,0 +1,21 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.2
+links:
+- BIS-002: BJi_4Bdwbx84qK_bOGZ28u8-BEGFgHvVkmPKCEW3XXM=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+- UC-07: mBq1QUrjcnRBS51K4ohmzqmofNInYPjs-dIt5ZTa160=
+- UC-08: nkuOW7PhpHH0ly8lMat-W8MPJRNpqz-zxfHnmsBdflU=
+- UC-17: RVPEA17spwM7lR1b3BzZFSVCur8ggFRMiPWWZP2TRHg=
+- UC-19: dQ--MEswyivoGg-kqGnVVb1CigwKenK1mraMOB0CmLY=
+normative: true
+note: |
+  Ipotesi assunta nella definizione di team in Glossario_Casi_d_uso; da confermare con Var Group.
+ref: ''
+reviewed: AbIrwnZXA6tt9rv8fSuxqbKk3wDwNOWaf3_JbfVEq4c=
+stato: ipotesi
+text: |
+  Ogni [utente](gls:utente) registrato in [LiteLLM](gls:litellm) deve appartenere a uno e un solo [team](gls:team) ai fini dell'attribuzione dei costi, dell'applicazione delle [impostazioni effettive](gls:impostazione-effettiva) e dell'[ambito di condivisione](gls:ambito-di-condivisione).
+verifica: revisione

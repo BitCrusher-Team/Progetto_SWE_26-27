@@ -1,18 +1,20 @@
 active: true
-attore_primario: "Utente"
-attori_secondari: "Provider (Anthropic)"
+attore_primario: Utente
+attori_secondari: Provider (Anthropic)
 derived: false
-header: "Ottenere una nuova generazione al posto di una risposta riusata"
-importanza: "opzionale"
-include: ""
-level: '2.5'
+header: |
+  Ottenere una nuova generazione al posto di una risposta riusata
+importanza: opzionale
+include: ''
+level: 2.5
 links:
-- BIS-034: null
+- BIS-034: IyYjlgTKgtrwMpsfmjBzJUBt8Zum-Qby1La5uD2A-tw=
 normative: true
-note: "Var Group lo indica come sviluppo futuro. Va definito come il client Claude comunica al sistema la richiesta di rigenerazione."
+note: |
+  Var Group lo indica come sviluppo futuro. Va definito come il client Claude comunica al sistema la richiesta di rigenerazione.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: utzOki-SwRKRPXajpM94B5rBD0ii0Ji8s0ZpoyKZXiw=
+stato: dichiarato
 text: |
   **Obiettivo.** L'[utente](gls:utente) che ha ricevuto una risposta con [riuso](gls:riuso) ottiene, per la stessa richiesta, una risposta generata dal modello.
 

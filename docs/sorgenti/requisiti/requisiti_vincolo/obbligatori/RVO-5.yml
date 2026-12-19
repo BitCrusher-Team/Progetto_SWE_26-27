@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.5
+links:
+- BIS-029: T_0rSFmja7vOxnOfhX8nuNgfGUmwNlsz8X5mUcwucrU=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Il capitolato (CAP p. 10) richiede una copertura di almeno il 70% senza specificare il criterio; il gruppo adotta la copertura delle istruzioni.
+ref: ''
+reviewed: xo8AvyZVz2JhZcxjxt2NOWuco98rHeYhnvdlMrL49xo=
+stato: confermato
+text: |
+  Il codice prodotto dal gruppo deve avere una [coverage](gls:coverage) delle istruzioni di almeno il 70%.
+verifica: misurazione

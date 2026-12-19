@@ -1,19 +1,20 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Attivare il lettore in ombra"
-importanza: "desiderabile"
-include: ""
-level: '3.8'
+header: |
+  Attivare il lettore in ombra
+importanza: desiderabile
+include: ''
+level: 3.8
 links:
-- BIS-020: null
-- BIS-019: null
+- BIS-019: MlOjCYrUTeGdSFmU5QadV89T6lqUsn6zAbjzsJn2O7E=
+- BIS-020: TkQ4Alyg3S7-9yflVjf4tp5B062Y-QbN6_2MZq1oDvs=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: kV7qjKZcMzEvV4bFjR4LfqxPsDB_tAIsmiOAujhfo8Q=
+stato: dichiarato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) raccoglie dati su ciò che il sistema riuserebbe, senza riusarlo, per valutarne la correttezza prima di attivare il [riuso](gls:riuso).
 

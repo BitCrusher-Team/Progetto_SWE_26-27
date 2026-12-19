@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.4
+links:
+- BIS-024: hT3gAPzYbpZ85PVdIca06GJjA__RO9Dd56EfRq3Ud3Q=
+- BIS-028: 2Eu6o_14UFBFkM_hNCo8E9P7Dd4xlnvPehT8GBOeyGU=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: ''
+ref: ''
+reviewed: vA0tB2u6YObbweD40nb80vorW3a4xzssZxtmGAYMObw=
+stato: dichiarato
+text: |
+  Il sistema deve inoltrare al provider ogni [richiesta di generazione](gls:richiesta-di-generazione) senza modificarla, salvo l'aggiunta del [piano](gls:piano) prevista dal [riuso di piano](gls:riuso-di-piano).
+verifica: test

@@ -1,18 +1,20 @@
 active: true
 derived: false
-fonte: "ADR 0033"
-header: "Riuso a cascata su tre livelli"
-level: '1.1'
+fonte: ADR 0033
+header: |
+  Riuso a cascata su tre livelli
+level: 1.1
 links:
-- BIS-001: null
-- BIS-038: null
-- BIS-033: null
-- BIS-032: null
-motivazione: "Il livello esatto è deterministico e quasi gratuito; quello per equivalenza costa modelli ausiliari ma copre le domande ripetute con parole diverse; il riuso di piano costa comunque una generazione, ma copre i compiti agentici simili che non hanno la stessa risposta. Ogni livello è più caro e meno sicuro del precedente, quindi si prova solo quando il precedente non basta."
+- BIS-001: 9U5PM8Sru91zjoEoOunvyWs213vUxyOuvZyXnKvk3MU=
+- BIS-032: QYnLeUEf0T-SLEpgaFtNN9ZkYZ242ynPxMHecqW4Qbw=
+- BIS-033: s8QbEVUoLU0zSora-YJvSmHRK3oSdugbMejjR-LP8Vc=
+- BIS-038: SsHO5gvf3GY10son5BdjeiF25ezuI1FUwfbMQHEusRE=
+motivazione: |
+  Il livello esatto è deterministico e quasi gratuito; quello per equivalenza costa modelli ausiliari ma copre le domande ripetute con parole diverse; il riuso di piano costa comunque una generazione, ma copre i compiti agentici simili che non hanno la stessa risposta. Ogni livello è più caro e meno sicuro del precedente, quindi si prova solo quando il precedente non basta.
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: J60BmSBEUCpOSh3fsNDimUNzf_GSFcRR5wDzyoB7oTo=
+stato: dichiarato
 text: |
   Per ogni [richiesta d'apertura](gls:richiesta-d-apertura) il sistema prova tre forme di riuso, ciascuna solo se la precedente non riesce: (1) [riuso integrale](gls:riuso-integrale) per [richieste identiche](gls:richieste-identiche), con una ricerca esatta; (2) riuso integrale per [richieste equivalenti](gls:richieste-equivalenti), con il riconoscimento in due stadi di DP-2; (3) [riuso di piano](gls:riuso-di-piano), come in DP-3. Se nessuna riesce, la richiesta va al provider senza modifiche.

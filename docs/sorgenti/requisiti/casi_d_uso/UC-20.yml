@@ -1,18 +1,19 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Consultare la previsione di spesa"
-importanza: "obbligatorio"
-include: ""
-level: '3.14'
+header: |
+  Consultare la previsione di spesa
+importanza: obbligatorio
+include: ''
+level: 3.14
 links:
-- BIS-005: null
+- BIS-005: 4ohiA1-AK2Y9FMHkxR9q7ylBNCMqqdEVn7BHUFEoC_I=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: Ee2d_r3LJzgT5olSg32woqIHPrVH4En85YQC4l7S3Vw=
+stato: confermato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) stima la spesa del mese in corso, per [team](gls:team) e in totale, per pianificare il [budget](gls:budget).
 
