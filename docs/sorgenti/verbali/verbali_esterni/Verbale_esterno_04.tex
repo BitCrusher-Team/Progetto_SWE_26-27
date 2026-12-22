@@ -1,0 +1,582 @@
+% Titolo: Revisione dei casi d'uso e dei requisiti con Var Group
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI E CONFIGURAZIONE ---
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{longtable}
+% Testo barrato senza il pacchetto ulem (non va a capo)
+\newsavebox{\soutbox}
+\newcommand{\sout}[1]{%
+  \leavevmode
+  \sbox{\soutbox}{#1}%
+  \rlap{\rule[0.55ex]{\wd\soutbox}{0.4pt}}%
+  \usebox{\soutbox}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Esterno N. 4}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Dati da completare prima dell'approvazione (in rosso)
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+
+% Nomi dei revisori per le firme (se non già definiti altrove)
+\providecommand{\revinterno}{Marco Bollettin}
+\providecommand{\revesterno}{Alessio Borgheresi}
+
+% ==========================================
+% \RifDecisione{codice}: collegamento a una decisione di un verbale
+% (Norme di Progetto, bur:colonnadecisionale e cnv:ancore; ADR 0032).
+%   \RifDecisione{V3D2}   -> Verbale_esterno_03.pdf#nameddest=V3D2
+%   \RifDecisione{VI10D1} -> Verbale_interno_10.pdf#nameddest=VI10D1
+% Il codice dev'essere un codice vero: con le lettere al posto dei numeri (VXXD1) il comando non si compila.
+% ==========================================
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\begin{titlepage}
+    \centering
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Esterna \#4}
+
+    \vspace{0.3cm}
+    {\large con Var Group}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v1.0.0 \\
+        \textbf{Data della riunione:} 2026-12-03 e 2026-12-11 \\
+        \textbf{Data ultima modifica:} 14 Dicembre 2026
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% (dalla versione più recente; all'approvazione: 1.0.0 la prima volta, poi i+1.0.0)
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{3.5cm}|X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+1.0.0 & 2026-12-16 & Marco Bollettin & - & Approvazione per il rilascio. \\ \hline
+0.1.1 & 2026-12-14 & Antonio Tufano & Alex Singh & Modifica delle sezioni sulla settimana di retention; la inclusione dell'intero ciclo per il primo turno; la confidenzialità invece della percentuale di campioni in R. 400; risoluzione della contraddizione nel punto 5 ed 8; specifica dell'interpretazione in Rr. 333–334. \\ \hline
+0.1.0 & 2026-12-12 & Antonio Tufano & Alex Singh & Prima stesura del verbale, unico per gli incontri del 2026-12-03 e del 2026-12-11. \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+\tableofcontents
+\newpage
+
+% ==================================================================
+% 1 Informazioni generali
+% ==================================================================
+\section{Informazioni Generali}
+
+Il verbale raccoglie due incontri con l'azienda: la revisione dei casi d'uso del 2026-12-03 e lo stand-up del 2026-12-11, che ha ripreso alcune decisioni del primo incontro e ha discusso i requisiti prestazionali e di qualità.
+
+\subsection{Incontro del 2026-12-03}
+
+\begin{itemize}
+  \item \textbf{Luogo/Piattaforma:} Riunione Microsoft Teams
+  \item \textbf{Data:} 2026-12-03
+  \item \textbf{Orario di inizio:} 16:30
+  \item \textbf{Orario di fine:} 17:45
+  \item \textbf{Responsabile:} Marco Bollettin
+  \item \textbf{Scriba:} Pietro Leonardo Acampora
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Alex Singh & 2148621 \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+Marco Bollettin & 2147955 \\ \hline
+Pietro Leonardo Acampora & 2146762 \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:} 
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Alexandru Mitu & 2101083 \\ \hline
+Erik Giuliano & 2138012 \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{0.5cm}
+\textbf{Partecipanti per l'azienda:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|}
+\hline
+\textbf{Nome e Cognome} \\ \hline
+Alessio Borgheresi \\ \hline
+Laura Ferretti \\ \hline
+Federico Pivetta \\ \hline
+\end{tabularx}
+\end{center}
+
+\subsection{Incontro del 2026-12-11}
+
+\begin{itemize}
+  \item \textbf{Luogo/Piattaforma:} Riunione Microsoft Teams
+  \item \textbf{Data:} 2026-12-11
+  \item \textbf{Orario di inizio:} 17:10
+  \item \textbf{Orario di fine:} 17:30
+  \item \textbf{Responsabile:} Marco Bollettin  
+  \item \textbf{Scriba:} Antonio Tufano
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Alex Singh & 2148621 \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+Marco Bollettin & 2147955 \\ \hline
+Pietro Leonardo Acampora & 2146762 \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+Erik Giuliano & 2138012 \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+Alexandru Mitu & 2101083 \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{0.5cm}
+\textbf{Partecipanti per l'azienda:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|}
+\hline
+\textbf{Nome e Cognome} \\ \hline
+Alessio Borgheresi \\ \hline
+Michele Massaro \\ \hline
+Laura Ferretti \\ \hline
+Federico Pivetta \\ \hline
+
+\end{tabularx}
+\end{center}
+
+% ==================================================================
+% 2 Ordine del giorno
+% ==================================================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+
+Incontro del 2026-12-03:
+\begin{enumerate}
+  \item Casi d'uso lato client e utente (UC-01 -- UC-06)
+  \item Casi d'uso lato amministratore di LiteLLM (UC-07 -- UC-20)
+  \item Funzionamento del caching semantico: percorso della richiesta, ambiti di condivisione, riconoscimento di equivalenza
+  \item Skill, tool e server MCP
+  \item Ricerca sul riuso del reasoning dell'agente
+  \item Formazione e organizzazione
+\end{enumerate}
+
+Incontro del 2026-12-11:
+\begin{enumerate}
+  \setcounter{enumi}{6}
+  \item Controllo e visibilità delle ottimizzazioni per l'utente
+  \item Requisiti prestazionali
+  \item Requisiti di qualità
+  \item Ciclo agentico del primo turno e rischio sul budget
+  \item Approvazione dei requisiti e prossimi passi
+\end{enumerate}
+
+% ==================================================================
+% 3 Resoconto
+% ==================================================================
+\vspace{0.5cm}
+\section{Resoconto della Riunione}
+
+Nel primo incontro il gruppo ha presentato sul proprio sito i casi d'uso del sistema di caching semantico integrato in LiteLLM, ciascuno con la propria scheda e con i diagrammi. Gli attori individuati sono il client Claude, che agisce per conto dell'utente, l'amministratore di LiteLLM e il provider Anthropic, attore esterno. L'azienda ha accettato la maggior parte dei casi d'uso e ne ha indicati alcuni da modificare. Ha ribadito la priorità: una cache che si attivi quando deve e che faccia risparmiare; le funzionalità accessorie possono partire in una forma semplice.
+
+Il secondo incontro, più breve, è stato un allineamento sullo stato dell'analisi dei requisiti, ormai quasi conclusa. Ha rivisto la decisione sul controllo dell'utente presa nel primo incontro e ha fissato i valori dei requisiti prestazionali e di qualità.
+
+\subsection{Punto 1: Casi d'uso lato client e utente}
+
+\textbf{UC-01, ottenere la risposta a una richiesta di primo turno.} Il gruppo ha illustrato il caso nel dettaglio:
+\begin{itemize}
+    \item \textbf{precondizioni:} il client invia le richieste al sistema; l'utente è registrato in LiteLLM con una chiave e appartiene a un team;
+    \item \textbf{trigger:} il client invia una richiesta di primo turno;
+    \item \textbf{postcondizioni:} il client riceve la risposta, oppure un errore con la causa; il costo sostenuto o evitato è attribuito a utente e team; se la richiesta era ammessa e il provider ha risposto, la risposta diventa riusabile fino alla scadenza;
+    \item se la cache non riesce a decidere, il sistema prosegue come se non esistesse un elemento riusabile.
+\end{itemize}
+
+\textbf{UC-02 e UC-03, impostare il riuso e la conservazione per le proprie richieste.} Il gruppo ha proposto di intercettare in LiteLLM una stringa riconoscibile, invocata tramite una skill, per mostrare all'utente l'impostazione scelta e quella effettiva e permettergli di cambiarla per le richieste successive. Se l'amministratore ha disattivato la conservazione per l'utente o per il suo team, il sistema lo indica. Nella parte finale dell'incontro l'azienda si è però detta contraria a lasciare all'utente il controllo delle ottimizzazioni: l'utente le ``subisce'' e ne beneficia, perché
+\begin{itemize}
+    \item se funzionano male, sono i data analyst a spegnerle o a modificarle;
+    \item se gli utenti le disattivano, non si raccolgono i dati per migliorarle.
+\end{itemize}
+La decisione è stata rivista nell'incontro del 2026-12-11 (Punto 7).
+
+\textbf{UC-04 e UC-05, consultare ed eliminare i propri elementi conservati.} L'utente vede l'elenco, apre la risposta e può cancellare una voce. Per l'azienda sono casi minori, da considerare opzionali, perché il controllo spetta soprattutto all'amministratore.
+
+\textbf{UC-06, ottenere una nuova generazione al posto di una risposta riusata.} Il caso è stato presentato senza un esito esplicito. Nel verbale precedente la rigenerazione era stata indicata come sviluppo futuro (\RifDecisione{V3D10}).
+
+\subsection{Punto 2: Casi d'uso lato amministratore di LiteLLM}
+
+\begin{itemize}
+    \item \textbf{Riuso e conservazione per team o utente (UC-07, UC-08)} e \textbf{ambito globale per gli elementi di un team (UC-09)}: presentati senza osservazioni. Riuso e conservazione restano due impostazioni distinte; conta l'impostazione effettiva, che tiene conto delle scelte dell'amministratore.
+    \item \textbf{Retention predefinita (UC-10)}: approvata la granularità per team, oltre al valore valido per tutti i team.
+    \item \textbf{Consultare gli elementi conservati e farli scadere (UC-11, UC-12)}: presentati. Sull'accesso dell'amministratore ai dati le posizioni non coincidono. Per l'azienda l'amministratore deve poter accedere a tutto, anche per gestire incidenti di sicurezza, e possibilmente agire sulle singole voci. Il gruppo ritiene che non debba consultare liberamente le richieste sensibili e che, nei casi estremi, possa cancellare l'intera cache di un utente. Il punto resta aperto.
+    \item \textbf{Prolungare la retention (UC-13)}: approvato, per tenere riusabili più a lungo gli elementi ancora corretti.
+    \item \textbf{Lettore in ombra (UC-14, UC-15)}: approvato come fase precedente al deploy. Le richieste attivano la cache entro il limite di latenza, ma nulla viene riusato; quando precision e recall sono buoni si attiva il riuso. I giudizi dell'amministratore sulle coppie registrate stimano la correttezza e possono ampliare il dataset per addestrare il classificatore.
+    \item \textbf{Compromesso tra costo evitato e correttezza (UC-16)}: presentato; il valore predefinito sta sul punto della curva che massimizza entrambi ed è modificabile.
+    \item \textbf{Costi e risparmio (UC-17)}: presentato; speso ed evitato per utente, per team e in totale.
+    \item \textbf{Efficacia del riuso (UC-18)}: accettato come statistiche. L'azienda chiede dashboard pronte solo per le informazioni che portano a un'azione; il resto può essere una query ad hoc del data analyst, purché i dati registrati permettano di rispondere. Il gruppo osserva che le statistiche del lettore in ombra aiutano a trovare i team che generano molto ma riusano poco.
+    \item \textbf{Budget (UC-19)}: da rivedere. Il blocco avviene solo a budget esaurito. Il portale aziendale gestisce già i budget, impostati dai circle lead per team e per utente; gli utenti non accedono a LiteLLM e vedono speso e residuo dal portale, che usa le API. Manca l'alerting: va verificato se LiteLLM invia già delle mail e, in quel caso, va usato quel meccanismo. Il gruppo ha ipotizzato una soglia globale, ad esempio l'80\%, con una mail all'utente, disattivabile. Le richieste di aumento del budget non passano dal sistema: si fanno con una mail diretta.
+    \item \textbf{Previsione di spesa (UC-20)}: approvata, con la stima del mese in corso per team e in totale.
+\end{itemize}
+
+\subsection{Punto 3: Funzionamento del caching semantico}
+
+La cache è un processo di supporto interno e deve integrarsi nel sistema esistente senza intralciarlo. Il percorso di una richiesta è:
+\begin{enumerate}
+    \item l'utente invia la richiesta al client Claude;
+    \item la richiesta passa per LiteLLM, che interroga il modulo di caching tramite gli endpoint che espone;
+    \item se non c'è una risposta riusabile, LiteLLM chiama Anthropic;
+    \item il modulo di caching registra nella parte FinOps i costi sostenuti o evitati.
+\end{enumerate}
+Altri punti chiariti:
+\begin{itemize}
+    \item \textbf{ambiti di condivisione:} un utente può riusare i propri elementi, quelli del suo team e quelli della rete globale, mai quelli di un altro utente. Il livello progetto previsto dal capitolato per ora non si gestisce: eventualmente un progetto si tratta come un team;
+    \item \textbf{riconoscimento di equivalenza:} una prima fase di recall cerca per similarità tra gli elementi conservati (top K, con 100 come valore predefinito); una seconda fase raffina tra i candidati (top 3); la decisione combina i punteggi di un bi-encoder e di un cross-encoder e la similarità del coseno con una regressione logistica, con una soglia legata a precision e recall.
+    \item una risposta riusata è segnalata come proveniente dalla cache e non interpella il provider; un gating valuta se una risposta si può conservare;
+    \item per l'archiviazione si ipotizzano database in memoria, Redis o Qdrant;
+    \item le richieste non permanenti scadono entro una settimana, l'affermazione dichiarata sovrascrive la V3D3;
+    \item se la cache si guasta o supera la latenza consentita, la richiesta prosegue verso il provider.
+\end{itemize}
+
+\subsection{Punto 4: Skill, tool e server MCP}
+
+\begin{itemize}
+    \item L'azienda non ha un server MCP interno per LiteLLM, che non si raggiunge via MCP; usa server MCP per servizi esterni, come Outlook, Teams e Canva.
+    \item Le skill vengono distribuite a tutti gli utenti tramite un registro di skill; un server MCP espone funzioni richiamabili dall'agente, non skill. Interpretazione: l'agente non decide la cache per la singola richiesta, lo fa il back-end, le impostazioni cambiano solo se l'utente lo chiede esplicitamente.
+    \item Per le impostazioni della cache \textbf{basta una skill}: l'operazione è deterministica e la esegue il back-end, che riconosce l'invocazione. Un server MCP non serve.
+    \item \textbf{Non deve essere l'agente a decidere} se attivare la cache.
+\end{itemize}
+
+\subsection{Punto 5: Ricerca sul riuso del reasoning}
+
+Il gruppo ha presentato un sistema per riusare i passi di ragionamento dell'agente quando la risposta non è in cache, individuato nella letteratura \emph{Agentic Plan Caching (APC), Stanford}. Il funzionamento è il seguente:
+\begin{enumerate}
+    \item il registro parte quasi vuoto e richiede un periodo di warm-up con molti miss;
+    \item a ogni embedding si associa un dato strutturato, ad esempio in JSON, con i passi svolti; i passi formano i nodi di un grafo decisionale;
+    \item bi-encoder, cross-encoder, similarità del coseno e regressione logistica scelgono i nodi pertinenti;
+    \item la lista dei passi con i loro output viene accodata alla domanda dell'utente e l'agente riparte dal passo successivo.
+\end{enumerate}
+Secondo le verifiche riferite dal gruppo il risparmio di token è elevato ("Cost-Efficient Serving of LLM Agents via Test-Time Plan Caching", paper: arXiv:2506.14852, da misurare nel PoC). \sout{La costruzione del percorso non usa un LLM}, i modelli di machine learning sono piccoli e si ipotizza che girino anche su CPU (da verificare nel PoC), e il reasoning dell'agente non viene modificato: si agisce solo sul prompt. Per il riuso delle chiamate ai tool potrebbe servire un approccio diverso.
+
+L'azienda lo ritiene un buon punto di partenza, da testare, e invita a continuare la ricerca. Alcune implementazioni di riferimento sono in repository private, ma esiste documentazione sufficiente a ricostruirle. Il gruppo propone di portarlo già nel PoC; si lavorerà in un ambiente Docker che il gruppo può definire.
+
+\subsection{Punto 6: Formazione e organizzazione}
+
+\begin{itemize}
+    \item \textbf{LiteLLM:} la formazione è già stata svolta con l'altro gruppo; l'azienda condivide la registrazione.
+    \item \textbf{Embedding dei prompt:} formazione in programma giovedì 2026-12-10, con invito da parte dell'azienda e registrazione per chi non partecipa.
+    \item \textbf{React per il frontend:} non la tengono i referenti presenti; Michele Massaro doveva individuare chi la eroga.
+    \item Fissare nuove date è difficile per gli impegni dell'azienda con i clienti e per la chiusura dell'anno; non è stato fissato un altro incontro: il gruppo scrive via mail quando ha nuove domande.
+    \item Il gruppo carica sul sito il glossario con le ancore ai termini. Un referente ha comunicato di aver firmato i due documenti del gruppo inviati in precedenza.
+\end{itemize}
+
+\subsection{Punto 7: Controllo e visibilità delle ottimizzazioni per l'utente}
+
+Nell'incontro del 2026-12-11 l'azienda ha rivisto la posizione espressa il 2026-12-03 (Punto 1):
+\begin{itemize}
+    \item l'utente deve poter scegliere se usare la cache semantica, sia per il \textbf{riuso} sia per la \textbf{rielaborazione} (riuso del piano dell'agente);
+    \item entrambe sono \textbf{attive per impostazione predefinita}: l'utente compie un'azione per disattivarle;
+    \item è stata accettata la soluzione con un pulsante (toggle); i casi d'uso sono stati giudicati coerenti.
+\end{itemize}
+
+Sulla visibilità:
+\begin{itemize}
+    \item l'utente deve vedere quando c'è stato riconoscimento di equivalenza e riuso per equivalenza semantica;
+    \item anche il riuso del piano dell'agente va segnalato, con un indicatore distinto, perché l'agente riceve contesto iniettato;
+    \item il sistema registra nel database quante volte vengono usati i meccanismi di ottimizzazione, anche per decidere se disattivare quelli mai usati dopo alcuni mesi;
+    \item per l'indicatore si riusa il codice già previsto per la segnalazione nella chat.
+\end{itemize}
+
+\subsection{Punto 8: Requisiti prestazionali}
+
+Il gruppo ha mostrato la tabella dei requisiti, divisi in prestazionali e di qualità e in obbligatori e desiderabili, con le ipotesi ancora da discutere.
+\begin{center}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{4cm}|>{\raggedright\arraybackslash}p{3.5cm}|X|}
+\hline
+\textbf{Requisito} & \textbf{Valore} & \textbf{Note} \\ \hline
+Latenza aggiunta & $\leq$ 500\,ms & Conferma \RifDecisione{V3D4}; percentile, punto di misura e campione da concordare \\ \hline
+Campione per le misure & 100 richieste sequenziali & Il gruppo proponeva 1000; l'azienda suggerisce 100 come baseline, migliorabile in seguito \\ \hline
+Risparmio sui costi & circa 50\% & Ipotesi; la baseline è da definire \\ \hline
+Aggiornamento dei dati di costo & entro 1 giorno & Già dichiarato (\RifDecisione{V3D13}) \\ \hline
+Ricerca per corrispondenza esatta & $\leq$ 10\,ms & L'esito hit/miss deve essere immediato \\ \hline
+Riconoscimento di equivalenza semantica & $\leq$ 200\,ms & Due fasi: bi-encoder e cross-encoder, similarità del coseno, regressione logistica \\ \hline
+Riuso del piano dell'agente (APC) & $\leq$ 250\,ms & Richiede un LLM piccolo, ad esempio Gemma 2B (circa 136\,ms, non su CPU però), oltre al riconoscimento di equivalenza - rispetto a quanto presentato il 2026-12-03 (Punto 5), la scelta del piano usa un LLM piccolo per generare le etichette \\ \hline
+\end{tabularx}
+\end{center}
+Sui modelli, un reranker generico già provato non ha dato prestazioni soddisfacenti: il gruppo punta su due modelli specializzati, uno per il recall e uno per la precisione. Nel riuso del piano il modello piccolo genera delle etichette, che sono le chiavi di una mappa verso un insieme di passi per il ragionamento dell'LLM; resta da verificare quanto l'LLM segua i passi senza divagare.
+
+\subsection{Punto 9: Requisiti di qualità}
+
+\begin{itemize}
+    \item \textbf{Accuratezza del riuso:} almeno il \textbf{90\%} con confidenza del \textbf{95\%} dei campioni (accuratezza vera maggiore o uguale di 96 corrette). Il valore chiude la questione aperta in \RifDecisione{V3D15}, ma la misura adeguata è ancora da trovare. Se il sistema si ferma all'80\% non va scartato: la soglia può essere abbassata se il massimo raggiungibile è inferiore.
+    \item \textbf{Continuità del servizio:} se il riuso si guasta, il sistema continua a funzionare come se nulla fosse. Si verifica con test A/B, test di mutazione e le metodologie da dettagliare nel Piano di Qualifica.
+    \item \textbf{Copertura del codice:} almeno il \textbf{70\%}, con test di ogni tipo; come strumento si ipotizza SonarQube.
+\end{itemize}
+
+\subsection{Punto 10: Ciclo agentico del primo turno e rischio sul budget}
+
+Il primo turno (one-shot) comprende l'intero ciclo dell'agente fino alla risposta finale: l'utente vede solo quella. Nel ciclo l'agente può fare 100, 200 o 300 chiamate interne; l'azienda ha citato un utente che ha esaurito il budget quasi subito con circa 300 passaggi. Il gruppo lo registra come rischio di costo e di controllo del ciclo agentico.
+
+\subsection{Punto 11: Approvazione dei requisiti e prossimi passi}
+
+\begin{itemize}
+    \item I requisiti prestazionali e di qualità sono quasi conclusi; manca una piccola parte sulla rielaborazione e sono emersi nuovi casi da approfondire. I requisiti funzionali sono numerosi e serve una sessione di domande e risposte dedicata.
+    \item L'azienda propone di gestire parte delle domande in modo asincrono: il gruppo carica domande e requisiti nella cartella condivisa entro la fine della giornata del 2026-12-11; l'azienda li legge e li approva, e i requisiti minori si possono considerare concordati senza una presentazione dedicata.
+    \item È proposto un incontro dedicato martedì 2026-12-15, dalle 15:00 alle 16:00, oltre all'incontro finale di 30 minuti. Per i requisiti prestazionali serve la presenza di Alessio Borgheresi o di Laura Ferretti.
+\end{itemize}
+
+% ==================================================================
+% 4 Conclusioni
+% ==================================================================
+\section{Conclusioni}
+
+I due incontri hanno permesso di validare la maggior parte dei casi d'uso, di chiarire l'uso di una skill al posto di un server MCP, di fissare i valori dei requisiti prestazionali e di qualità e di avviare la valutazione del riuso del reasoning per il PoC. Il controllo dell'utente sulle ottimizzazioni, escluso nel primo incontro, è stato riammesso nel secondo, con riuso e rielaborazione attivi per impostazione predefinita.
+\newline
+Restano da chiarire: l'estensione della decisione alla conservazione (UC-03); l'esito di UC-06; quanto l'amministratore possa vedere e cancellare le voci dei singoli utenti; se LiteLLM offra già gli avvisi di budget via mail e se l'alerting rientri nel perimetro; i valori esatti delle latenze e la baseline del risparmio; la misura dell'accuratezza; i ruoli dei due modelli nel riconoscimento di equivalenza.
+\newline
+L'incontro del 2026-12-03 si è concluso alle ore 17:45, quello del 2026-12-11 alle ore 17:30.
+
+\subsection*{Tabella di tracciamento}
+\renewcommand{\arraystretch}{1.4}
+
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{3.6cm}|
+>{\raggedright\arraybackslash}p{3.5cm}|
+>{\raggedright\arraybackslash}p{2.6cm}|
+>{\raggedright\arraybackslash}p{2.6cm}|
+}
+\hline
+\textbf{Codice} &
+\textbf{Decisione} &
+\textbf{Azione associata} &
+\textbf{Assegnatario in OpenProject} &
+\textbf{Scadenza} \\ \hline
+\endfirsthead
+
+\hline
+\textbf{Codice} &
+\textbf{Decisione} &
+\textbf{Azione associata} &
+\textbf{Assegnatario in OpenProject} &
+\textbf{Scadenza} \\ \hline
+\endhead
+
+\hypertarget{V4D1}{V4D1}
+& Ambiti di condivisione solo utente, team e globale; il livello progetto per ora non si gestisce
+& Aggiornare casi d'uso e glossario; segnalare la differenza rispetto al capitolato
+& Analista/i
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D2}{V4D2}
+& Impostazioni della cache tramite una skill riconosciuta dal back-end, senza server MCP; l'agente non decide l'attivazione della cache
+& Riflettere la scelta nei casi d'uso dell'utente
+& Analista/i
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D3}{V4D3}
+& L'utente può disattivare riuso e rielaborazione con un toggle; entrambi attivi per impostazione predefinita (rivede la posizione del 2026-12-03)
+& Aggiornare UC-02, aggiungere la rielaborazione; chiedere all'azienda se vale anche per la conservazione (UC-03)
+& Analista/i, Responsabile
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D4}{V4D4}
+& Consultare ed eliminare i propri elementi conservati (UC-04, UC-05) sono casi minori e opzionali
+& Classificare i requisiti corrispondenti come opzionali
+& Analista/i
+& 2026-12-15 \\ \hline
+
+\hypertarget{V4D5}{V4D5}
+& Approvati retention per team (UC-10), prolungamento della retention (UC-13), lettore in ombra prima del deploy (UC-14) e previsione di spesa (UC-20)
+& Consolidare i casi d'uso approvati
+& Analista/i
+& 2026-12-15 \\ \hline
+
+\hypertarget{V4D6}{V4D6}
+& Efficacia del riuso (UC-18) come statistiche: dashboard solo per le informazioni che portano a un'azione
+& Ridefinire UC-18 e verificare che i dati registrati permettano le query ad hoc
+& Analista/i
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D7}{V4D7}
+& Budget (UC-19) da rivedere: blocco solo a budget esaurito, aumenti richiesti via mail
+& Rivedere UC-19; verificare se LiteLLM invia già avvisi via mail e chiedere se l'alerting è nel perimetro
+& Analista/i
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D8}{V4D8}
+& Accesso dell'amministratore ai singoli elementi conservati non ancora concordato
+& Definire con l'azienda fin dove l'amministratore vede e cancella le voci dei singoli utenti
+& Responsabile
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D9}{V4D9}
+& Riuso del reasoning: buon punto di partenza, da testare e valutare per il PoC, in un ambiente Docker definito dal gruppo
+& Continuare la ricerca, ricostruire l'implementazione e testarla
+& Analista/i, Progettista/i
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D10}{V4D10}
+& Indicatori distinti per riuso per equivalenza e riuso del piano; registrazione nel database dell'uso di ogni ottimizzazione
+& Formalizzare i requisiti di visibilità e di registrazione
+& Analista/i
+& 2026-12-15 \\ \hline
+
+\hypertarget{V4D11}{V4D11}
+& Requisiti prestazionali: latenza aggiunta $\leq$ 500\,ms, campione di 100 richieste sequenziali, risparmio di circa il 50\%, soglie per corrispondenza esatta, equivalenza semantica e riuso del piano
+& Verificare sulla registrazione i valori delle soglie; definire percentile, punto di misura e baseline del risparmio
+& Analista/i
+& 2026-12-15 \\ \hline
+
+\hypertarget{V4D12}{V4D12}
+& Requisiti di qualità: accuratezza $\geq$ 90\% sul 95\% dei campioni (chiude \RifDecisione{V3D15}), continuità del servizio, copertura $\geq$ 70\%
+& Inserire i valori nell'Analisi dei Requisiti e le metodologie di verifica nel Piano di Qualifica
+& Analista/i, Verificatore/i
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D13}{V4D13}
+& Costo del ciclo agentico del primo turno (fino a circa 300 chiamate) come rischio
+& Registrare il rischio nell'analisi dei rischi del Piano di Progetto
+& Responsabile
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D14}{V4D14}
+& Domande e requisiti approvati in modo asincrono; incontro dedicato il 2026-12-15, 15:00--16:00
+& Caricare domande e requisiti nella chat condivisa; organizzare l'incontro con Alessio Borgheresi o Laura Ferretti
+& Responsabile
+& 2026-12-13 \\ \hline
+
+\hypertarget{V4D15}{V4D15}
+& Formazione Front-End/React da organizzare
+& Sentire Michele Massaro sulla formazione Front-End/React
+& Responsabile
+& 2026-12-18 \\ \hline
+
+\hypertarget{V4D16}{V4D16}
+& Il primo turno (one-shot) comprende l'intero ciclo dell'agente fino alla risposta finale
+& Aggiornare BIS-009, UC1 e la voce del glossario
+& Analista/i
+& 2026-12-15 \\ \hline
+
+\end{longtable}
+
+% ==================================================================
+% 5 Firme
+% ==================================================================
+\section{Firme dei Rappresentanti della Riunione}
+
+\vspace{2.5cm}
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
+  \textbf{Revisore interno}\\
+  \revinterno
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
+  \textbf{Revisore esterno}\\
+  \revesterno
+\end{minipage}
+
+\end{document}
