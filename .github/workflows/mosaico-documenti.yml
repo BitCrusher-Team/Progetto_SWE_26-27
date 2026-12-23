@@ -33,7 +33,7 @@ jobs:
     name: Mosaico, documenti
     if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
     runs-on: ubuntu-latest
-    # Su ubuntu-latest (TeX Live 2023) make4ht falliva per VI08, VE02 e VE03.
+    # Su ubuntu-latest (TeX Live 2023) make4ht falliva per VI08, VE02 e VE03, che sulla Pi e sul Nano si compilano.
     container: debian:trixie
     # la shell di prima: «shell: bash» accenderebbe anche pipefail, e `pdflatex -version | head -1` cadrebbe per SIGPIPE
     defaults:
@@ -53,6 +53,7 @@ jobs:
           DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
             git ca-certificates openssh-client python3 python3-venv > /dev/null
           git --version
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
       - uses: actions/checkout@v4
         with:
@@ -63,11 +64,16 @@ jobs:
         id: tocca
         run: |
           if git diff --quiet "$BASE" HEAD -- docs/tex docs/compiled docs/sorgenti docs/compilati assets/images/LogoVerbali; then
-            echo "si=no" >> "$GITHUB_OUTPUT"
-            echo "niente documenti in questa modifica: niente da controllare"
+            esito=0
           else
-            echo "si=si" >> "$GITHUB_OUTPUT"
+            esito=$?
           fi
+          case $esito in
+            0) echo "si=no" >> "$GITHUB_OUTPUT"
+               echo "niente documenti in questa modifica: niente da controllare" ;;
+            1) echo "si=si" >> "$GITHUB_OUTPUT" ;;
+            *) echo "::error::git diff non riesce (uscita $esito): non si sa se ci sono documenti"; exit 1 ;;
+          esac
 
       - uses: actions/checkout@v4
         if: steps.tocca.outputs.si == 'si'
@@ -86,9 +92,7 @@ jobs:
           rm -rf strumenti
 
       # Lo stesso TeX di Mosaico sul server: latex base, recommended, extra, l'italiano e cm-super (la codifica T1),
-      # nella stessa versione, perche' il contenitore e' Debian trixie come quello di Mosaico      
-      - name: Il TeX
-        if: steps.tocca.outputs.si == 'si'
+      # nella stessa versione, perche' il contenitore e' Debian trixie come quello di Mosaico
         run: |
           DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
             texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-lang-italian cm-super > /dev/null
@@ -134,6 +138,7 @@ jobs:
           DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
             git ca-certificates openssh-client python3 python3-venv > /dev/null
           git --version
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
       # la cima del ramo quando il lavoro parte (non il commit che l'ha fatto partire): cosi' il push e' un avanzamento
       - uses: actions/checkout@v4
