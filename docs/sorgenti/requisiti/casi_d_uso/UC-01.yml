@@ -1,54 +1,69 @@
 active: true
-attore_primario: "Client Claude"
-attori_secondari: "Provider (Anthropic)"
+attore_primario: Client Claude
+attori_secondari: Provider (Anthropic)
 derived: false
-header: "Ottenere la risposta a una richiesta di primo turno"
-importanza: "obbligatorio"
-include: ""
-level: '1.1'
+header: |
+  Ottenere la risposta finale del primo turno
+importanza: obbligatorio
+include: ''
+level: 1.1
 links:
-- BIS-001: null
-- BIS-002: null
-- BIS-009: null
-- BIS-010: null
-- BIS-011: null
-- BIS-014: null
-- BIS-015: null
-- BIS-017: null
-- BIS-018: null
-- BIS-022: null
-- BIS-023: null
+- BIS-001: 9U5PM8Sru91zjoEoOunvyWs213vUxyOuvZyXnKvk3MU=
+- BIS-002: BJi_4Bdwbx84qK_bOGZ28u8-BEGFgHvVkmPKCEW3XXM=
+- BIS-003: vuK-iuddRiuJeYdyAIL9aPjTWdQcBlb6dTI0J2Y-p5o=
+- BIS-007: 7gXBU6MWY4Jqe5zDpCOhfP2--Jwyof4hMoCqrg7Z2Rk=
+- BIS-009: Jnh9DR_1PO-IRkuCKcI_ODekbXArKJZrxfnCdno6LOU=
+- BIS-010: hucrrdNtmHaAOEJzoYPTtcM-t4GhcJ6dyj8rHbMzkvU=
+- BIS-011: yn4w7I0_2xK6COyif0HKkCUhrfld3g5X2cDHN59UblM=
+- BIS-012: YVjcWH2ZIGhzmCAm7_jzkNoAgsWIQrfxWKYtjkEfUtA=
+- BIS-013: d8UUUAqGh083Pt-WKJzZ8XUw1zWZ0NXCvumRBey1YS8=
+- BIS-014: xNex1CKSMwXKCyd7fbE0m5158xjwuiA5eVN_1LhyhLA=
+- BIS-015: u-tqZqbeEBrG22Sqy69RxJRmx0c5PwQ9uuQ2moi243o=
+- BIS-017: gG7-yvtEZrxWkig-rV9lrvL7MqeIkt0Q07uYzBcjOlQ=
+- BIS-018: Jl6q_sMjklTNWNpCdOunkQzOb0SO3ptkk8dct73tw6I=
+- BIS-020: R_FNsuPyf-0tiqulW24OHDMoPJP4O5yxi-1GgbFcmxk=
+- BIS-022: W-Th8pG4wg5BbzzjCb5u2yMO3MlBq3uow_Qx1TTcQXM=
+- BIS-023: Va-0fPFGqz2CVZS_JwJt9ogQHqHA6aPKsMExeo7jfFs=
+- BIS-024: ToqBLCw9zgY33aFwapwCmosEd9Zce-Oz5HVL9L1QPoM=
+- BIS-028: 2Eu6o_14UFBFkM_hNCo8E9P7Dd4xlnvPehT8GBOeyGU=
+- BIS-032: KRYnuxGDwq8BkW_uqV9tPiE-qvX-Jvmzqu1eCp0towQ=
+- BIS-033: ZF5IvlmmoQlf1VtUxG3G11w_CTFsBNjwKx_94ojW9IQ=
+- BIS-038: yke539FuLxpluGEMNztY0k6t39CrWSKKTFpIf_dKi80=
 normative: true
-note: "Le richieste di generazione che non sono di primo turno attraversano il sistema senza riuso né conservazione (RF-003): non hanno un caso d'uso proprio perché il sistema non vi aggiunge comportamento."
+note: |
+  V4D16: il primo turno comprende l'intero ciclo dell'agente. Le richieste dei turni successivi attraversano il sistema senza riuso né conservazione (RFO-6): non hanno un caso d'uso proprio. Gli scenari 2a e 2b prendono forma dalle decisioni DP-1, DP-2 e DP-3. Lo scenario 2e è un'ipotesi da validare nel PoC (V5D7, DP-5). Nello scenario 5b la settimana è un massimo: una durata minore, o non conservare, soddisfa comunque il requisito.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: CrTe7clrVFHAMD1WKp5P-8SEEU4grzU0oKKsa1-1FsU=
+stato: confermato
 text: |
-  **Obiettivo.** Il [client Claude](gls:client-claude) ottiene una risposta a una [richiesta di primo turno](gls:richiesta-di-primo-turno) inviata per conto di un [utente](gls:utente).
+  **Obiettivo.** Il [client Claude](gls:client-claude) ottiene la [risposta finale](gls:risposta-finale) del primo [turno](gls:turno) di una [conversazione](gls:conversazione) avviata da un [utente](gls:utente).
 
   **Precondizioni.**
   - Il client Claude invia le proprie [richieste di generazione](gls:richiesta-di-generazione) al sistema.
   - L'utente è registrato in [LiteLLM](gls:litellm) e appartiene a un [team](gls:team).
 
-  **Trigger.** Il client Claude invia una richiesta di primo turno.
+  **Trigger.** Il client Claude invia la [richiesta d'apertura](gls:richiesta-d-apertura) di una conversazione.
 
   **Postcondizioni.**
-  - Il client Claude ha ricevuto una risposta alla richiesta, oppure un errore che ne indica la causa.
-  - Il [costo sostenuto](gls:costo-sostenuto) o il [costo evitato](gls:costo-evitato) della richiesta è registrato e attribuito all'utente e al suo team.
-  - Se la richiesta era ammessa alla [conservazione](gls:conservazione) e la risposta è arrivata dal [provider](gls:provider), la risposta è riusabile fino alla sua [scadenza](gls:scadenza).
+  - Il client Claude ha ricevuto la risposta finale del turno, oppure un errore che ne indica la causa.
+  - Per ogni richiesta di generazione del turno sono registrati l'utente, il team, il modello, il [costo sostenuto](gls:costo-sostenuto) e la forma di [riuso](gls:riuso) applicata; se c'è stato [riuso integrale](gls:riuso-integrale), anche il [costo evitato](gls:costo-evitato).
+  - Se il turno è [riuscito](gls:turno-riuscito) e la sua [conservazione](gls:conservazione) non è esclusa, la risposta finale è una [risposta conservata](gls:risposta-conservata) fino alla [scadenza](gls:scadenza); se nel turno l'agente ha usato [strumenti](gls:strumento), anche il suo [piano](gls:piano) è un [piano conservato](gls:piano-conservato).
 
   **Scenario principale.**
-  1. Il client Claude invia la richiesta.
-  2. Il sistema inoltra la richiesta al provider.
-  3. Il provider restituisce la risposta.
-  4. Il sistema restituisce la risposta al client Claude.
-  5. Il sistema registra la risposta come [elemento conservato](gls:elemento-conservato).
+  1. Il client Claude invia la richiesta d'apertura.
+  2. Il sistema inoltra la richiesta al [provider](gls:provider), senza modificarla e per il modello che vi è indicato.
+  3. Il provider restituisce una risposta. Se chiede di usare uno strumento, il client Claude lo esegue e invia la richiesta successiva del [ciclo dell'agente](gls:ciclo-dell-agente), che il sistema inoltra allo stesso modo; si ripete fino alla risposta finale.
+  4. Il sistema restituisce la risposta finale al client Claude.
+  5. Il sistema conserva la risposta finale e, se nel turno l'agente ha usato strumenti, il piano. A ogni [elemento conservato](gls:elemento-conservato) assegna un [ambito di condivisione](gls:ambito-di-condivisione), una scadenza e una [confidenza di sensibilità](gls:confidenza-di-sensibilita).
   6. Il sistema registra il costo sostenuto.
 
   **Scenari alternativi.**
   - **1a.** La credenziale della richiesta non è valida: il sistema rifiuta la richiesta. Fine.
-  - **2a.** Il sistema riconosce ([riconoscimento di equivalenza](gls:riconoscimento-di-equivalenza)) la richiesta come equivalente alla [richiesta d'origine](gls:richiesta-d-origine) di un [elemento valido](gls:elemento-valido), il cui [ambito di condivisione](gls:ambito-di-condivisione) comprende l'utente, e l'[impostazione effettiva](gls:impostazione-effettiva) di riuso dell'utente è attiva: il sistema restituisce il contenuto dell'elemento con la [segnalazione di riuso](gls:segnalazione-di-riuso), senza interpellare il provider, e registra il costo evitato. Fine.
-  - **2b.** Il sistema non riesce a stabilire se esiste un elemento riusabile, per un guasto o perché supererebbe il limite di [latenza aggiunta](gls:latenza-aggiunta): si prosegue dal passo 2 come se non esistesse.
-  - **3a.** Il provider restituisce un errore o interrompe la risposta: il sistema restituisce l'errore al client Claude, non conserva nulla e registra il costo sostenuto. Fine.
-  - **5a.** La richiesta ha [accesso differenziato](gls:accesso-differenziato), oppure l'impostazione effettiva di conservazione dell'utente è disattiva: il sistema non conserva la risposta. Si prosegue dal passo 6.
-  - **5b.** La richiesta è [non permanente](gls:richiesta-non-permanente): il sistema conserva la risposta con una scadenza non successiva a 1 settimana dalla conservazione. Si prosegue dal passo 6.
+  - **2a.** *Riuso integrale.* Esiste una risposta conservata [valida](gls:elemento-valido), generata dal modello indicato nella richiesta e con un ambito di condivisione che comprende l'utente; la sua [richiesta d'origine](gls:richiesta-d-origine) è [identica](gls:richieste-identiche) alla richiesta d'apertura, oppure il sistema la riconosce come equivalente ([riconoscimento di equivalenza](gls:riconoscimento-di-equivalenza)); l'[impostazione effettiva](gls:impostazione-effettiva) di riuso dell'utente è attiva. Il sistema restituisce la risposta conservata con la [segnalazione di riuso](gls:segnalazione-di-riuso), senza interpellare il provider, e registra il costo evitato. Fine.
+  - **2b.** *Riuso di piano.* Non c'è riuso integrale, ma esiste un piano conservato valido per l'[intento](gls:intento) della richiesta, con un ambito di condivisione che comprende l'utente, e l'impostazione effettiva di riuso è attiva. Il sistema inoltra la richiesta con il piano aggiunto e aggiunge lo stesso piano a tutte le richieste del ciclo dell'agente; al termine della risposta finale aggiunge la segnalazione di riuso di piano. Si prosegue dal passo 3.
+  - **2c.** Il sistema non riesce a stabilire una forma di riuso, per un guasto o perché supererebbe il limite di tempo fissato per essa: prosegue senza quella forma. Se non ne resta alcuna, si prosegue dal passo 2.
+  - **2d.** Il [lettore in ombra](gls:lettore-in-ombra) è attivo per il team dell'utente: il sistema non applica alcuna forma di riuso. Si prosegue dal passo 2; al termine il sistema registra la richiesta d'apertura, l'elemento conservato che avrebbe usato con la sua forma di riuso e la risposta finale generata.
+  - **2e.** Esiste un piano conservato riusabile, ma la richiesta è scelta a caso per il [gruppo di controllo](gls:gruppo-di-controllo): il sistema la registra nel gruppo di controllo e la inoltra senza piano. Si prosegue dal passo 2.
+  - **3a.** Il provider restituisce un errore, non risponde in tempo o interrompe la risposta: il sistema restituisce l'errore al client Claude, non conserva né la risposta né il piano e registra il costo sostenuto. Fine.
+  - **5a.** Il turno ha [accesso differenziato](gls:accesso-differenziato), oppure l'impostazione effettiva di conservazione dell'utente è disattiva: il sistema non conserva né la risposta né il piano. Si prosegue dal passo 6.
+  - **5b.** La richiesta d'apertura è [non permanente](gls:richiesta-non-permanente): il sistema conserva la risposta finale con una scadenza non successiva a 1 settimana dalla conservazione, e il piano con la [retention](gls:retention) ordinaria. Si prosegue dal passo 6.

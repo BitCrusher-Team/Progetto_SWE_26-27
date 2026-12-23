@@ -1,27 +1,32 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Attivare il lettore in ombra"
-importanza: "desiderabile"
-include: ""
-level: '3.8'
+header: |
+  Attivare il lettore in ombra
+importanza: desiderabile
+include: ''
+level: 3.8
 links:
-- BIS-020: null
-- BIS-019: null
+- BIS-019: MlOjCYrUTeGdSFmU5QadV89T6lqUsn6zAbjzsJn2O7E=
+- BIS-020: R_FNsuPyf-0tiqulW24OHDMoPJP4O5yxi-1GgbFcmxk=
+- BIS-035: WbgTvVIfiSWKguYB_po7_G2bll-7DRiJ7RFn7iU2Iw8=
 normative: true
-note: ""
+note: |
+  Approvato come fase precedente al rilascio (V4D5). Ciò che accade alle richieste mentre è attivo è nello scenario 2d di UC-01.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: hJEtIEn4NABnFdK2ScgjUhkFcEv0osmqpV7VtZ0hR3M=
+stato: confermato
 text: |
-  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) raccoglie dati su ciò che il sistema riuserebbe, senza riusarlo, per valutarne la correttezza prima di attivare il [riuso](gls:riuso).
+  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) raccoglie dati su ciò che il sistema riuserebbe, in entrambe le forme di [riuso](gls:riuso), senza riusarlo, per valutarne la correttezza prima di attivarlo.
 
   **Precondizioni.** L'amministratore è autenticato come amministratore di LiteLLM.
 
   **Trigger.** L'amministratore sceglie di attivare o disattivare il [lettore in ombra](gls:lettore-in-ombra).
 
-  **Postcondizioni.** Il lettore in ombra è attivo, o disattivo, per i team scelti.
+  **Postcondizioni.**
+  - Il lettore in ombra è attivo, o disattivo, per i team scelti.
+  - Finché è attivo per un team, il sistema non usa alcuna forma di riuso per le richieste dei suoi utenti.
 
   **Scenario principale.**
   1. L'amministratore sceglie un [team](gls:team) o tutti i team.

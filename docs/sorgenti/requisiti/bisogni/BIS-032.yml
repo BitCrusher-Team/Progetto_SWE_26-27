@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-A"
-header: "Dove si può ottimizzare il ragionamento"
-level: '1.32'
+fonte: V3D16; VE3 §1
+header: |
+  Dove si può ottimizzare il ragionamento
+level: 1.32
 links: []
 normative: true
-note: "Da confermare se è un'analisi da consegnare o una funzione del prodotto."
+note: |
+  Aperto in V3D16: va chiarito se è un documento da consegnare o una funzione del prodotto. RVD-1 assume il documento.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: KRYnuxGDwq8BkW_uqV9tPiE-qvX-Jvmzqu1eCp0towQ=
+stato: dichiarato
 text: |
-  Var Group chiede di individuare dove si può ottimizzare il ragionamento nei prompt one-shot, con un elenco delle aree.
+  Var Group chiede di individuare dove si può ottimizzare il ragionamento nei prompt one-shot, con un elenco delle aree; indica le [skill](gls:skill) e gli [strumenti](gls:strumento) come aree candidate.

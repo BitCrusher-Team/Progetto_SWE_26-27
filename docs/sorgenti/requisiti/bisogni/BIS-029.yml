@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "CAP p. 10"
-header: "Qualità contrattuale"
-level: '1.29'
+fonte: CAP p. 10
+header: |
+  Qualità contrattuale
+level: 1.29
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: T_0rSFmja7vOxnOfhX8nuNgfGUmwNlsz8X5mUcwucrU=
+stato: confermato
 text: |
   Il capitolato richiede test con copertura del codice di almeno il 70% e la separazione tra test deterministici e valutazione probabilistica.

@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DT-G §Caching semantico; DT-A"
-header: "Solo il primo turno"
-level: '1.9'
+fonte: V3D1; V4D16
+header: |
+  Solo il primo turno
+level: 1.9
 links: []
 normative: true
-note: "Da chiarire se le richieste che proseguono il primo turno dopo l'uso di uno strumento rientrano nel perimetro."
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: Jnh9DR_1PO-IRkuCKcI_ODekbXArKJZrxfnCdno6LOU=
+stato: confermato
 text: |
-  Il caching riguarda soltanto il primo turno delle conversazioni (prompt one-shot); le conversazioni a più turni sono affidate a un altro gruppo.
+  Il caching riguarda soltanto il primo turno delle conversazioni (prompt one-shot), che comprende l'intero ciclo dell'agente fino alla risposta finale; le conversazioni a più turni sono affidate a un altro gruppo.

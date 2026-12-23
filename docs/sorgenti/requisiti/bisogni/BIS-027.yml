@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "NOR-GDPR artt. 15 e 17; CAP p. 5"
-header: "Dati personali conservati"
-level: '1.27'
+fonte: NOR-GDPR artt. 15 e 17; CAP p. 5; V5D12
+header: |
+  Dati personali conservati
+level: 1.27
 links: []
 normative: true
-note: "Ipotesi interna: va confermata con Var Group e con il responsabile del trattamento."
+note: |
+  Var Group ha confermato il termine di cancellazione (V5D12). Resta da indicare il responsabile del trattamento (CAP p. 5).
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: lLxNeHRXa9bt36J_PiCrgkhpL7hHUb_xDCRQw0gFYnQ=
+stato: confermato
 text: |
-  Le richieste conservate possono contenere dati personali: l'interessato ha diritto di accedervi e di ottenerne la cancellazione, e il capitolato richiede un responsabile del trattamento.
+  Le richieste conservate possono contenere dati personali: l'interessato ha diritto di accedervi e di ottenerne la cancellazione, e il capitolato richiede un responsabile del trattamento. Il contenuto derivato da un elemento eliminato o scaduto va cancellato entro una settimana.

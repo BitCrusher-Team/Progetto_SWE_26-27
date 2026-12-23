@@ -1,20 +1,23 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Consultare l'efficacia del riuso"
-importanza: "obbligatorio"
-include: ""
-level: '3.12'
+header: |
+  Consultare l'efficacia del riuso
+importanza: obbligatorio
+include: ''
+level: 3.12
 links:
-- BIS-021: null
+- BIS-021: Q8hueh0SLXfwDJTeNtkORBAb52fJgksLVY098K9WU5w=
+- BIS-036: yGQIfkS0x2ASinWqjmLjgoPnE16GsVJjjSqAiIbZw8U=
 normative: true
-note: ""
+note: |
+  V4D6: una vista pronta serve solo per le informazioni che portano a un'azione; per le altre bastano i dati registrati (RFO-15). Qui l'azione è correggere la severità (UC-16) o il riuso di un team (UC-07).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: wXZicVrhiN1W73bv9Vx_6F3QuopWZdw2qSjOXTT0jlI=
+stato: confermato
 text: |
-  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) capisce se il [riuso](gls:riuso) funziona, e per quali [team](gls:team).
+  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) capisce se ciascuna forma di [riuso](gls:riuso) funziona, e per quali [team](gls:team), per decidere se regolarla o disattivarla.
 
   **Precondizioni.** L'amministratore è autenticato come amministratore di LiteLLM.
 
@@ -24,7 +27,7 @@ text: |
 
   **Scenario principale.**
   1. L'amministratore sceglie l'intervallo di date.
-  2. Il sistema mostra, per ciascun team e in totale, l'[hit rate](gls:hit-rate), il numero di richieste servite con riuso, il [costo evitato](gls:costo-evitato), la [latenza aggiunta](gls:latenza-aggiunta) e, se esistono coppie giudicate del [lettore in ombra](gls:lettore-in-ombra), la quota di riusi giudicati corretti.
+  2. Il sistema mostra, per ciascuna forma di riuso, per ciascun team e in totale, l'[hit rate](gls:hit-rate), il numero di richieste servite, il [costo evitato](gls:costo-evitato), la [latenza aggiunta](gls:latenza-aggiunta) tipica e quella dei casi peggiori e, se esistono coppie giudicate del [lettore in ombra](gls:lettore-in-ombra), la quota di riusi giudicati adatti.
 
   **Scenari alternativi.**
   - **2a.** Nell'intervallo non ci sono richieste: il sistema lo indica. Fine.

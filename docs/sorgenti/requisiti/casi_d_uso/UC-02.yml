@@ -1,30 +1,32 @@
 active: true
-attore_primario: "Utente"
-attori_secondari: ""
+attore_primario: Utente
+attori_secondari: ''
 derived: false
-header: "Impostare il riuso per le proprie richieste"
-importanza: "desiderabile"
-include: ""
-level: '2.1'
+header: |
+  Impostare il riuso per le proprie richieste
+importanza: desiderabile
+include: ''
+level: 2.1
 links:
-- BIS-007: null
-- BIS-008: null
+- BIS-007: 7gXBU6MWY4Jqe5zDpCOhfP2--Jwyof4hMoCqrg7Z2Rk=
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
 normative: true
-note: "Gli appunti chiedono il caching selettivo per utente senza dire chi lo imposta: che sia l'utente stesso è un'ipotesi interna."
+note: |
+  Che sia l'utente a impostarlo è confermato (V4D3, V5D2). Un solo comando vale per il riuso integrale e per il riuso di piano, che VE4 chiama «rielaborazione». Il canale concordato è una skill riconosciuta dal back-end, e non è l'agente a decidere (V4D2).
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: iXOgeZBoy5noTu5hghsOXWoTEF3upRVXZMBAeKMG8YU=
+stato: confermato
 text: |
-  **Obiettivo.** L'[utente](gls:utente) decide se alle proprie [richieste di primo turno](gls:richiesta-di-primo-turno) può essere restituito il contenuto di un [elemento conservato](gls:elemento-conservato), così da ricevere risposte immediate oppure sempre generate dal modello.
+  **Obiettivo.** L'[utente](gls:utente) decide se per le proprie [richieste d'apertura](gls:richiesta-d-apertura) il sistema può usare il [riuso](gls:riuso), così da avvantaggiarsi di risposte e piani già conservati oppure ricevere sempre risposte generate dal modello senza aiuti.
 
   **Precondizioni.** L'utente è autenticato presso il sistema.
 
-  **Trigger.** L'utente apre le proprie impostazioni.
+  **Trigger.** L'utente chiede esplicitamente di vedere o cambiare le proprie impostazioni.
 
-  **Postcondizioni.** L'[impostazione di riuso](gls:impostazione-di-riuso) dell'utente ha il valore scelto.
+  **Postcondizioni.** L'[impostazione di riuso](gls:impostazione-di-riuso) dell'utente ha il valore scelto; vale per le richieste successive.
 
   **Scenario principale.**
-  1. Il sistema mostra l'impostazione di riuso dell'utente e l'[impostazione effettiva](gls:impostazione-effettiva) di riuso.
+  1. Il sistema mostra l'impostazione di riuso dell'utente, che è attiva se l'utente non l'ha mai modificata, e l'[impostazione effettiva](gls:impostazione-effettiva) di riuso.
   2. L'utente attiva o disattiva l'impostazione di riuso.
   3. Il sistema registra il nuovo valore e mostra l'impostazione effettiva risultante.
 

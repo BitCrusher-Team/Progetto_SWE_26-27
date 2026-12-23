@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-G §Retention e controllo della cache; DT-A"
-header: "Retention e controllo"
-level: '1.12'
+fonte: V3D3; VE3 §3; V4D5; V5D5; V5D11
+header: |
+  Retention e controllo
+level: 1.12
 links: []
 normative: true
-note: ""
+note: |
+  V4D5 aveva approvato la retention per team; V5D5 la giudica non necessaria (scrive «per singolo tema»: si intende team). Resta come requisito opzionale (RFZ-2).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: YVjcWH2ZIGhzmCAm7_jzkNoAgsWIQrfxWKYtjkEfUtA=
+stato: confermato
 text: |
-  Ogni elemento in cache deve avere una retention. Un amministratore della cache deve poter far scadere gli elementi o prolungarne la retention, anche per eliminare un dato sensibile finito in cache. La retention deve essere verificabile alla fine del flusso, in produzione.
+  Ogni elemento in cache deve avere una retention, verificabile alla fine del flusso, in produzione; è accettabile una retention uniforme per tutti i team. Un amministratore della cache deve poter far scadere gli elementi o prolungarne la retention, anche per eliminare un dato sensibile finito in cache. Gli elementi scaduti non vanno più usati né mostrati, e non serve un archivio storico.

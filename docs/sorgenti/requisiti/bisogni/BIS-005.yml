@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "CAP p. 8-9"
-header: "Prevedere la spesa"
-level: '1.5'
+fonte: CAP p. 8-9; V4D5
+header: |
+  Prevedere la spesa
+level: 1.5
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: 4ohiA1-AK2Y9FMHkxR9q7ylBNCMqqdEVn7BHUFEoC_I=
+stato: confermato
 text: |
   Var Group vuole una previsione della spesa mensile, non solo la fattura a posteriori.

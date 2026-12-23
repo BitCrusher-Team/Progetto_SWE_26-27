@@ -1,12 +1,10 @@
 % ==========================================
 % Glossario C6 -- Casi d'uso
 % ==========================================
-% Documento del gruppo Bit Crusher, compilabile con pdfLaTeX, autonomo
-% come il modello del Glossario: non include altri sorgenti.
 % Le voci sono scritte con \VoceGlossario{id}{nome}{definizione}, come nel
 % Glossario di progetto, e la pagina glossario.html le legge da questo file.
 % Livelli, ereditarieta' e regole: vedi l'Introduzione e
-% docs/requisiti/glossari.yml. Controllo: strumenti/verifica_requisiti.py.
+% docs/sorgenti/requisiti/glossari.yml. Controllo: strumenti/verifica_requisiti.py.
 
 \documentclass[a4paper, 11pt]{article}
 
@@ -22,11 +20,11 @@
 \usepackage[hidelinks, hypertexnames=false]{hyperref}
 
 % --- METADATI ---
-\newcommand{\VersioneDocumento}{0.1.0}
-\newcommand{\DataDocumento}{2026-11-26}
+\newcommand{\VersioneDocumento}{1.0.0}
+\newcommand{\DataDocumento}{2026-12-25}
 \newcommand{\RedattoriDocumento}{Alex Singh}
-\newcommand{\VerificatoriDocumento}{[Nome Cognome]}
-\newcommand{\ApprovatoreDocumento}{[Nome Cognome]}
+\newcommand{\VerificatoriDocumento}{Riccardo Pozzato}
+\newcommand{\ApprovatoreDocumento}{Marco Bollettin}
 
 \hypersetup{
     pdftitle={Glossario C6 -- Casi d'uso},
@@ -130,7 +128,9 @@
     \begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
         \hline
         \textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
-        0.1.0 & 2026-11-26 & Alex Singh & [Nome Cognome] & Prima stesura delle voci. \\ \hline
+        1.0.0 & 2026-12-25 & Pietro L. Acampora & - & Approvazione rilascio versione finale. \\ \hline
+        0.2.0 & 2026-12-23 & Alex Singh & Riccardo Pozzato & Voci usate dai requisiti e dai casi d'uso allineati ai verbali esterni 4 e 5: turno, ciclo dell'agente, piano, riuso integrale e di piano, gruppo di controllo, intento e collegate; ridefinite richiesta del primo turno, richiesta non permanente, elemento conservato, riuso, costo evitato, severità; indirizzi dei PDF secondo il nuovo layout di \texttt{docs/}. \\ \hline
+        0.1.0 & 2026-11-26 & Alex Singh & Riccardo Pozzato & Prima stesura delle voci. \\ \hline
     \end{tabularx}
 \end{center}
 \newpage
@@ -148,7 +148,7 @@ I glossari del capitolato C6 sono tre, uno per livello: casi d'uso, requisiti e 
 \begin{center}
 Glossario di progetto $\rightarrow$ C6 casi d'uso $\rightarrow$ C6 requisiti $\rightarrow$ C6 progettazione
 \end{center}
-Questo glossario eredita le voci del \href{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{Glossario di progetto}, che non ripete. Le sue voci sono a loro volta ereditate dal glossario dei requisiti e da quello di progettazione.
+Questo glossario eredita le voci del \href{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{Glossario di progetto}, che non ripete. Le sue voci sono a loro volta ereditate dal glossario dei requisiti e da quello di progettazione.
 
 \subsection{Regole di univocità}
 \begin{itemize}
@@ -174,81 +174,95 @@ Questo glossario eredita le voci del \href{https://bitcrusher-team.github.io/Pro
 \section{A}
 
 \VoceGlossario{accesso-differenziato}{Accesso differenziato}{
-    Proprietà di una \RifGlossario{richiesta-di-primo-turno}{\textit{richiesta di primo turno}} la cui risposta corretta dipende da dati che non tutti gli utenti del suo \RifGlossario{ambito-di-condivisione}{\textit{ambito di condivisione}} possono consultare: posta da utenti diversi, la stessa richiesta può avere risposte corrette diverse. Esempio: una domanda a cui l'agente risponde consultando documenti riservati del reparto HR.
+    Proprietà di un \RifGlossario{turno}{\textit{turno}} la cui risposta corretta dipende da dati che non tutti gli utenti dell'\RifGlossario{ambito-di-condivisione}{\textit{ambito di condivisione}} possono consultare: posta da utenti diversi, la stessa \RifGlossario{richiesta-d-apertura}{\textit{richiesta d'apertura}} può avere risposte corrette diverse. Esempio: una domanda a cui l'agente risponde consultando documenti riservati del reparto HR.
 }
 
 \VoceGlossario{ambito-di-condivisione}{Ambito di condivisione}{
-    Insieme degli utenti a cui può essere restituito il contenuto di un \RifGlossario{elemento-conservato}{\textit{elemento conservato}}. Ha uno di tre valori: \textit{ambito utente}, il solo utente d'origine; \textit{ambito team}, gli utenti del team d'origine; \textit{ambito globale}, tutti gli utenti (vedi \RifGlossario{richiesta-d-origine}{\textit{Richiesta d'origine}}).
+    Insieme degli utenti per cui può essere usato un \RifGlossario{elemento-conservato}{\textit{elemento conservato}}. Ha uno di tre valori: \textit{ambito utente}, il solo utente d'origine; \textit{ambito team}, gli utenti del team d'origine; \textit{ambito globale}, tutti gli utenti (vedi \RifGlossario{richiesta-d-origine}{\textit{Richiesta d'origine}}). Il progetto non è un ambito di condivisione.
 }
 
 \VoceGlossario{amministratore-litellm}{Amministratore LiteLLM}{
-    Persona con il ruolo di amministratore nell'istanza di \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{litellm}{\textit{LiteLLM}} di Var Group. Ne monitora costi e consumi e, nel prodotto, gestisce le impostazioni di riuso e di conservazione, la \RifGlossario{retention}{\textit{retention}} e gli \RifGlossario{elemento-conservato}{\textit{elementi conservati}}. Da non confondere con l'\RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{amministratore}{\textit{Amministratore}}, ruolo del progetto didattico.
+    Persona con il ruolo di amministratore nell'istanza di \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{litellm}{\textit{LiteLLM}} di Var Group. Ne monitora costi e consumi e, nel prodotto, gestisce le impostazioni di riuso e di conservazione, la \RifGlossario{retention}{\textit{retention}} e gli \RifGlossario{elemento-conservato}{\textit{elementi conservati}}. Da non confondere con l'\RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{amministratore}{\textit{Amministratore}}, ruolo del progetto didattico.
 }
 
 \section{C}
+
+\VoceGlossario{ciclo-dell-agente}{Ciclo dell'agente}{
+    Sequenza di \RifGlossario{richiesta-di-generazione}{\textit{richieste di generazione}} con cui il \RifGlossario{client-claude}{\textit{client Claude}} porta a termine un \RifGlossario{turno}{\textit{turno}}: dopo ogni risposta che chiede di usare uno \RifGlossario{strumento}{\textit{strumento}}, il client esegue lo strumento e invia una nuova richiesta con il risultato, finché il modello non dà la \RifGlossario{risposta-finale}{\textit{risposta finale}}.
+}
 
 \VoceGlossario{client-claude}{Client Claude}{
     Applicazione Claude di Anthropic, nella versione desktop, usata dagli utenti di Var Group. Invia le \RifGlossario{richiesta-di-generazione}{\textit{richieste di generazione}} dei suoi utenti a LiteLLM, e quindi al sistema, di cui è l'attore che chiede le risposte.
 }
 
 \VoceGlossario{confidenza-di-sensibilita}{Confidenza di sensibilità}{
-    Numero compreso tra 0 e 1 che il sistema associa a ogni \RifGlossario{elemento-conservato}{\textit{elemento conservato}} per stimare la probabilità che la richiesta d'origine o la risposta contengano \RifGlossario{dato-sensibile}{\textit{dati sensibili}}.
+    Numero compreso tra 0 e 1 che il sistema associa a ogni \RifGlossario{elemento-conservato}{\textit{elemento conservato}} per stimare la probabilità che la richiesta d'origine o il contenuto contengano \RifGlossario{dato-sensibile}{\textit{dati sensibili}}.
 }
 
 \VoceGlossario{conservazione}{Conservazione}{
-    Operazione con cui il sistema registra la risposta a una \RifGlossario{richiesta-di-primo-turno}{\textit{richiesta di primo turno}} come \RifGlossario{elemento-conservato}{\textit{elemento conservato}}.
+    Operazione con cui il sistema registra la \RifGlossario{risposta-finale}{\textit{risposta finale}} o il \RifGlossario{piano}{\textit{piano}} di un \RifGlossario{turno}{\textit{turno}} come \RifGlossario{elemento-conservato}{\textit{elemento conservato}}.
 }
 
 \VoceGlossario{conversazione}{Conversazione}{
-    Sequenza di messaggi scambiati tra un utente e il modello nel \RifGlossario{client-claude}{\textit{client Claude}}. Ogni \RifGlossario{richiesta-di-generazione}{\textit{richiesta di generazione}} di una conversazione contiene tutti i messaggi precedenti.
+    Sequenza di \RifGlossario{turno}{\textit{turni}} tra un utente e il modello nel \RifGlossario{client-claude}{\textit{client Claude}}. Ogni \RifGlossario{richiesta-di-generazione}{\textit{richiesta di generazione}} di una conversazione contiene tutti i messaggi precedenti.
 }
 
 \VoceGlossario{costo-evitato}{Costo evitato}{
-    Per una richiesta servita con \RifGlossario{riuso}{\textit{riuso}}, costo che la richiesta avrebbe comportato se fosse stata inoltrata al \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{provider}{\textit{provider}}. Si calcola come il \RifGlossario{costo-sostenuto}{\textit{costo sostenuto}} per generare la risposta dell'elemento riusato.
+    Costo che il \RifGlossario{riuso}{\textit{riuso}} ha risparmiato. Per una richiesta servita con \RifGlossario{riuso-integrale}{\textit{riuso integrale}} è il \RifGlossario{costo-sostenuto}{\textit{costo sostenuto}} per generare la risposta riusata. Per il \RifGlossario{riuso-di-piano}{\textit{riuso di piano}} non si osserva, perché il modello ha comunque generato: si stima confrontando i turni con piano con quelli del \RifGlossario{gruppo-di-controllo}{\textit{gruppo di controllo}}.
 }
 
 \VoceGlossario{costo-sostenuto}{Costo sostenuto}{
-    Costo addebitato a Var Group dal \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{provider}{\textit{provider}} per una \RifGlossario{richiesta-di-generazione}{\textit{richiesta di generazione}} inoltrata, calcolato sui \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{token}{\textit{token}} consumati con le tariffe applicate a Var Group.
+    Costo addebitato a Var Group dal \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{provider}{\textit{provider}} per una \RifGlossario{richiesta-di-generazione}{\textit{richiesta di generazione}} inoltrata, calcolato sui \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{token}{\textit{token}} consumati con le tariffe applicate a Var Group.
 }
 
 \section{D}
 
 \VoceGlossario{dato-sensibile}{Dato sensibile}{
-    Nel prodotto: qualsiasi dato personale nel senso del \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{gdpr}{\textit{GDPR}} o informazione aziendale riservata di Var Group. Il termine è più ampio delle «categorie particolari di dati personali» dell'articolo 9 del GDPR, con cui non va confuso.
+    Nel prodotto: qualsiasi dato personale nel senso del \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{gdpr}{\textit{GDPR}} o informazione aziendale riservata di Var Group. Il termine è più ampio delle «categorie particolari di dati personali» dell'articolo 9 del GDPR, con cui non va confuso.
 }
 
 \section{E}
 
 \VoceGlossario{elemento-conservato}{Elemento conservato}{
-    Risposta che il sistema ha registrato per poterla restituire ad altre \RifGlossario{richiesta-di-primo-turno}{\textit{richieste di primo turno}}, insieme alla \RifGlossario{richiesta-d-origine}{\textit{richiesta d'origine}}, all'utente e al team d'origine, al modello che l'ha generata, all'\RifGlossario{ambito-di-condivisione}{\textit{ambito di condivisione}}, all'istante di conservazione e alla \RifGlossario{scadenza}{\textit{scadenza}}. Negli appunti di Var Group è l'elemento in cache.
+    Ciò che il sistema registra di un \RifGlossario{turno}{\textit{turno}} per poterlo usare in turni successivi: una \RifGlossario{risposta-conservata}{\textit{risposta conservata}} o un \RifGlossario{piano-conservato}{\textit{piano conservato}}. Ogni elemento ha una \RifGlossario{richiesta-d-origine}{\textit{richiesta d'origine}}, un utente e un team d'origine, il modello che ha generato il turno, un \RifGlossario{ambito-di-condivisione}{\textit{ambito di condivisione}}, un istante di conservazione e una \RifGlossario{scadenza}{\textit{scadenza}}. Negli appunti di Var Group è l'elemento in cache.
 }
 
 \VoceGlossario{elemento-valido}{Elemento valido}{
     \RifGlossario{elemento-conservato}{\textit{Elemento conservato}} la cui \RifGlossario{scadenza}{\textit{scadenza}} non è ancora trascorsa e che non è stato eliminato.
 }
 
+\section{G}
+
+\VoceGlossario{gruppo-di-controllo}{Gruppo di controllo}{
+    Insieme di \RifGlossario{richiesta-d-apertura}{\textit{richieste d'apertura}}, scelte a caso fra quelle per cui esiste un \RifGlossario{piano-conservato}{\textit{piano conservato}} riusabile, che il sistema serve senza piano. Il confronto con i turni serviti con piano permette di stimare il \RifGlossario{costo-evitato}{\textit{costo evitato}} e la perdita di correttezza del \RifGlossario{riuso-di-piano}{\textit{riuso di piano}}.
+}
+
 \section{I}
 
 \VoceGlossario{impostazione-di-conservazione}{Impostazione di conservazione}{
-    Scelta di un \RifGlossario{utente}{\textit{utente}}, attiva o disattiva, che stabilisce se le risposte alle sue \RifGlossario{richiesta-di-primo-turno}{\textit{richieste di primo turno}} possono diventare \RifGlossario{elemento-conservato}{\textit{elementi conservati}}. Il sistema applica l'\RifGlossario{impostazione-effettiva}{\textit{impostazione effettiva}}.
+    Scelta di un \RifGlossario{utente}{\textit{utente}}, attiva o disattiva, che stabilisce se le risposte e i piani dei suoi \RifGlossario{turno}{\textit{turni}} possono diventare \RifGlossario{elemento-conservato}{\textit{elementi conservati}}; è attiva finché l'utente non la modifica. Il sistema applica l'\RifGlossario{impostazione-effettiva}{\textit{impostazione effettiva}}.
 }
 
 \VoceGlossario{impostazione-di-riuso}{Impostazione di riuso}{
-    Scelta di un \RifGlossario{utente}{\textit{utente}}, attiva o disattiva, che stabilisce se alle sue \RifGlossario{richiesta-di-primo-turno}{\textit{richieste di primo turno}} può essere restituito il contenuto di un \RifGlossario{elemento-conservato}{\textit{elemento conservato}}. Il sistema applica l'\RifGlossario{impostazione-effettiva}{\textit{impostazione effettiva}}.
+    Scelta di un \RifGlossario{utente}{\textit{utente}}, attiva o disattiva, che stabilisce se per le sue \RifGlossario{richiesta-d-apertura}{\textit{richieste d'apertura}} il sistema può usare il \RifGlossario{riuso}{\textit{riuso}}. Vale insieme per entrambe le forme, \RifGlossario{riuso-integrale}{\textit{integrale}} e \RifGlossario{riuso-di-piano}{\textit{di piano}}; è attiva finché l'utente non la modifica. Il sistema applica l'\RifGlossario{impostazione-effettiva}{\textit{impostazione effettiva}}.
 }
 
 \VoceGlossario{impostazione-effettiva}{Impostazione effettiva}{
     Valore che il sistema applica a un \RifGlossario{utente}{\textit{utente}} per il riuso e, separatamente, per la conservazione. È attiva se e solo se l'impostazione dell'utente è attiva e l'\RifGlossario{amministratore-litellm}{\textit{amministratore LiteLLM}} non ha disattivato quella funzione né per l'utente né per il suo \RifGlossario{team}{\textit{team}}. Ne segue che l'amministratore può disattivare una funzione per un utente, ma non attivarla al suo posto.
 }
 
+\VoceGlossario{intento}{Intento}{
+    Ciò che una \RifGlossario{richiesta-d-apertura}{\textit{richiesta d'apertura}} chiede di ottenere, indipendentemente dai dati specifici che contiene (nomi, numeri, documenti). Due richieste con lo stesso intento possono avere risposte diverse ma lo stesso modo di arrivarci.
+}
+
 \section{L}
 
 \VoceGlossario{latenza-aggiunta}{Latenza aggiunta}{
-    Tempo che il sistema aggiunge a una \RifGlossario{richiesta-di-generazione}{\textit{richiesta di generazione}}. Per una richiesta inoltrata al \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{provider}{\textit{provider}}: tempo trascorso nel sistema tra la ricezione della richiesta e il suo inoltro, più il tempo tra l'arrivo del primo frammento della risposta del provider e la sua restituzione al \RifGlossario{client-claude}{\textit{client Claude}}. Per una richiesta servita con \RifGlossario{riuso}{\textit{riuso}}: tempo tra la ricezione della richiesta e la restituzione del primo frammento della risposta.
+    Tempo che il sistema aggiunge a una \RifGlossario{richiesta-di-generazione}{\textit{richiesta di generazione}}. Per una richiesta inoltrata al \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{provider}{\textit{provider}}: tempo trascorso nel sistema tra la ricezione della richiesta e il suo inoltro, più il tempo tra l'arrivo del primo frammento della risposta del provider e la sua restituzione al \RifGlossario{client-claude}{\textit{client Claude}}. Per una richiesta servita con \RifGlossario{riuso-integrale}{\textit{riuso integrale}}: tempo tra la ricezione della richiesta e la restituzione del primo frammento della risposta.
 }
 
 \VoceGlossario{lettore-in-ombra}{Lettore in ombra}{
-    Modalità di funzionamento, attivabile per \RifGlossario{team}{\textit{team}}, in cui il sistema stabilisce per ogni \RifGlossario{richiesta-di-primo-turno}{\textit{richiesta di primo turno}} quale \RifGlossario{elemento-conservato}{\textit{elemento conservato}} riuserebbe, ma inoltra comunque la richiesta al \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{provider}{\textit{provider}} e restituisce la risposta generata. Registra la richiesta, l'elemento individuato e la risposta generata, in modo da poterli confrontare. In inglese si dice \textit{shadow mode}.
+    Modalità di funzionamento, attivabile per \RifGlossario{team}{\textit{team}}, in cui il sistema stabilisce per ogni \RifGlossario{richiesta-d-apertura}{\textit{richiesta d'apertura}} quale \RifGlossario{elemento-conservato}{\textit{elemento conservato}} userebbe, e con quale forma di \RifGlossario{riuso}{\textit{riuso}}, ma serve comunque la richiesta senza riuso di alcun tipo. Registra la richiesta, l'elemento individuato e la \RifGlossario{risposta-finale}{\textit{risposta finale}} generata, in modo da poterli confrontare. In inglese si dice \textit{shadow mode}.
 }
 
 \section{M}
@@ -260,63 +274,97 @@ Questo glossario eredita le voci del \href{https://bitcrusher-team.github.io/Pro
 \section{O}
 
 \VoceGlossario{one-shot}{One-shot}{
-    Termine con cui Var Group indica le \RifGlossario{richiesta-di-primo-turno}{\textit{richieste di primo turno}}. Da non confondere con il \textit{one-shot prompting}, in cui il prompt contiene un solo esempio del compito. Vedi anche \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{single-shot}{\textit{Single-shot}}.
+    Termine con cui Var Group indica il primo \RifGlossario{turno}{\textit{turno}} di una conversazione (vedi \RifGlossario{richiesta-di-primo-turno}{\textit{Richiesta del primo turno}}). Da non confondere con il \textit{one-shot prompting}, in cui il prompt contiene un solo esempio del compito. Vedi anche \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{single-shot}{\textit{Single-shot}}.
+}
+
+\section{P}
+
+\VoceGlossario{piano}{Piano}{
+    Descrizione dei passi con cui l'agente ha costruito la \RifGlossario{risposta-finale}{\textit{risposta finale}} di un \RifGlossario{turno}{\textit{turno}}: quali \RifGlossario{strumento}{\textit{strumenti}} ha usato, in che ordine e a quale scopo. Si ricava dal \RifGlossario{ciclo-dell-agente}{\textit{ciclo dell'agente}} e si ripulisce dai dati specifici del turno (nomi, numeri, contenuti dei documenti), così che valga per altre richieste con lo stesso \RifGlossario{intento}{\textit{intento}}.
+}
+
+\VoceGlossario{piano-conservato}{Piano conservato}{
+    \RifGlossario{elemento-conservato}{\textit{Elemento conservato}} che contiene il \RifGlossario{piano}{\textit{piano}} di un \RifGlossario{turno-riuscito}{\textit{turno riuscito}}, usabile nel \RifGlossario{riuso-di-piano}{\textit{riuso di piano}}.
 }
 
 \section{R}
 
 \VoceGlossario{ragionamento}{Ragionamento (reasoning)}{
-    Parte dell'elaborazione di un modello che precede la risposta. Nei modelli Claude è restituita in blocchi separati dal testo della risposta, ciascuno legato a tutto ciò che lo precede nella richiesta, ed è fatturata come \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{token}{\textit{token}} in uscita.
+    Parte dell'elaborazione di un modello che precede la risposta. Nei modelli Claude è restituita in blocchi separati dal testo della risposta, ciascuno legato a tutto ciò che lo precede nella richiesta, ed è fatturata come \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{token}{\textit{token}} in uscita.
 }
 
 \VoceGlossario{retention}{Retention}{
-    Durata per cui un nuovo \RifGlossario{elemento-conservato}{\textit{elemento conservato}} resta riusabile: la sua \RifGlossario{scadenza}{\textit{scadenza}} è l'istante di conservazione più la retention in vigore. È il termine usato da Var Group; la sua realizzazione, ad esempio con un \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{ttl}{\textit{TTL}}, è materia di progettazione.
+    Durata per cui un nuovo \RifGlossario{elemento-conservato}{\textit{elemento conservato}} resta usabile: la sua \RifGlossario{scadenza}{\textit{scadenza}} è l'istante di conservazione più la retention in vigore per il suo tipo e per il suo team. È il termine usato da Var Group; la sua realizzazione, ad esempio con un \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{ttl}{\textit{TTL}}, è materia di progettazione.
+}
+
+\VoceGlossario{richiesta-d-apertura}{Richiesta d'apertura}{
+    Prima \RifGlossario{richiesta-di-generazione}{\textit{richiesta di generazione}} di un \RifGlossario{turno}{\textit{turno}}: contiene il nuovo messaggio dell'utente e, nel primo turno, nessun messaggio del modello. È la richiesta su cui il sistema decide il \RifGlossario{riuso}{\textit{riuso}}.
 }
 
 \VoceGlossario{richiesta-d-origine}{Richiesta d'origine}{
-    \RifGlossario{richiesta-di-primo-turno}{\textit{Richiesta di primo turno}} la cui risposta è diventata un \RifGlossario{elemento-conservato}{\textit{elemento conservato}}. L'utente e il team che l'hanno inviata sono l'\textit{utente d'origine} e il \textit{team d'origine} dell'elemento.
+    \RifGlossario{richiesta-d-apertura}{\textit{Richiesta d'apertura}} del \RifGlossario{turno}{\textit{turno}} da cui è nato un \RifGlossario{elemento-conservato}{\textit{elemento conservato}}. L'utente e il team che l'hanno inviata sono l'\textit{utente d'origine} e il \textit{team d'origine} dell'elemento.
+}
+
+\VoceGlossario{richiesta-di-primo-turno}{Richiesta del primo turno}{
+    \RifGlossario{richiesta-di-generazione}{\textit{Richiesta di generazione}} che appartiene al primo \RifGlossario{turno}{\textit{turno}} di una \RifGlossario{conversazione}{\textit{conversazione}}: la \RifGlossario{richiesta-d-apertura}{\textit{richiesta d'apertura}} e le richieste successive del \RifGlossario{ciclo-dell-agente}{\textit{ciclo dell'agente}} fino alla \RifGlossario{risposta-finale}{\textit{risposta finale}}. Var Group chiama questo turno \RifGlossario{one-shot}{\textit{one-shot}}.
 }
 
 \VoceGlossario{richiesta-di-generazione}{Richiesta di generazione}{
     Richiesta inviata dal \RifGlossario{client-claude}{\textit{client Claude}} per ottenere una risposta da un modello. Contiene il modello scelto, le istruzioni di sistema, gli \RifGlossario{strumento}{\textit{strumenti}} disponibili e tutti i messaggi della \RifGlossario{conversazione}{\textit{conversazione}} fino a quel momento.
 }
 
-\VoceGlossario{richiesta-di-primo-turno}{Richiesta di primo turno}{
-    \RifGlossario{richiesta-di-generazione}{\textit{Richiesta di generazione}} che contiene un solo messaggio dell'utente e nessun messaggio del modello. Le richieste che proseguono una risposta dopo l'uso di uno \RifGlossario{strumento}{\textit{strumento}} contengono messaggi del modello, quindi non sono di primo turno. Var Group le chiama \RifGlossario{one-shot}{\textit{one-shot}}.
-}
-
 \VoceGlossario{richiesta-non-permanente}{Richiesta non permanente}{
-    \RifGlossario{richiesta-di-primo-turno}{\textit{Richiesta di primo turno}} la cui risposta corretta può cambiare entro un giorno, perché dipende dall'istante in cui è posta. Esempio: «che tempo fa oggi a Padova?».
+    \RifGlossario{richiesta-d-apertura}{\textit{Richiesta d'apertura}} la cui risposta corretta può cambiare entro una settimana, perché dipende dall'istante in cui è posta. La settimana è anche il limite massimo di conservazione della sua risposta. Esempio: «che tempo fa oggi a Padova?».
 }
 
 \VoceGlossario{richieste-equivalenti}{Richieste equivalenti}{
-    Due \RifGlossario{richiesta-di-primo-turno}{\textit{richieste di primo turno}} rivolte allo stesso modello sono equivalenti quando ogni risposta corretta all'una è corretta anche per l'altra, e viceversa. L'equivalenza riguarda il significato, non il testo: richieste scritte in modo diverso possono essere equivalenti. Stabilirla spetta a valutatori umani; il giudizio del sistema è il \RifGlossario{riconoscimento-di-equivalenza}{\textit{riconoscimento di equivalenza}}.
+    Due \RifGlossario{richiesta-d-apertura}{\textit{richieste d'apertura}} rivolte allo stesso modello sono equivalenti quando ogni risposta corretta all'una è corretta anche per l'altra, e viceversa. L'equivalenza riguarda il significato, non il testo: richieste scritte in modo diverso possono essere equivalenti. Stabilirla spetta a valutatori umani; il giudizio del sistema è il \RifGlossario{riconoscimento-di-equivalenza}{\textit{riconoscimento di equivalenza}}.
+}
+
+\VoceGlossario{richieste-identiche}{Richieste identiche}{
+    Due \RifGlossario{richiesta-d-apertura}{\textit{richieste d'apertura}} sono identiche quando hanno, carattere per carattere, lo stesso modello, le stesse istruzioni di sistema, gli stessi \RifGlossario{strumento}{\textit{strumenti}} e lo stesso messaggio dell'utente. Due richieste identiche sono anche \RifGlossario{richieste-equivalenti}{\textit{equivalenti}}, salvo quando sono \RifGlossario{richiesta-non-permanente}{\textit{non permanenti}} e poste in istanti diversi: «che tempo fa oggi?» non chiede la stessa cosa il lunedì e il giovedì.
 }
 
 \VoceGlossario{riconoscimento-di-equivalenza}{Riconoscimento di equivalenza}{
-    Giudizio con cui il sistema stabilisce che una \RifGlossario{richiesta-di-primo-turno}{\textit{richiesta di primo turno}} è \RifGlossario{richieste-equivalenti}{\textit{equivalente}} alla \RifGlossario{richiesta-d-origine}{\textit{richiesta d'origine}} di un \RifGlossario{elemento-conservato}{\textit{elemento conservato}}. Può sbagliare: un riconoscimento errato seguito da riuso è un \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{falso-hit}{\textit{falso hit}}. La sua prudenza dipende dalla \RifGlossario{severita-del-riconoscimento}{\textit{severità del riconoscimento}}.
+    Giudizio con cui il sistema stabilisce che una \RifGlossario{richiesta-d-apertura}{\textit{richiesta d'apertura}} è \RifGlossario{richieste-equivalenti}{\textit{equivalente}} alla \RifGlossario{richiesta-d-origine}{\textit{richiesta d'origine}} di una \RifGlossario{risposta-conservata}{\textit{risposta conservata}}. Può sbagliare: un riconoscimento errato seguito da riuso è un \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{falso-hit}{\textit{falso hit}}. La sua prudenza dipende dalla \RifGlossario{severita-del-riconoscimento}{\textit{severità del riconoscimento}}.
 }
 
 \VoceGlossario{risparmio-netto}{Risparmio netto}{
-    Per un intervallo di tempo: somma dei \RifGlossario{costo-evitato}{\textit{costi evitati}} meno i costi che il sistema sostiene nello stesso intervallo per il \RifGlossario{riconoscimento-di-equivalenza}{\textit{riconoscimento di equivalenza}} e per la \RifGlossario{conservazione}{\textit{conservazione}}.
+    Per un intervallo di tempo: somma dei \RifGlossario{costo-evitato}{\textit{costi evitati}} meno i costi che il sistema sostiene nello stesso intervallo per decidere il \RifGlossario{riuso}{\textit{riuso}} e per la \RifGlossario{conservazione}{\textit{conservazione}}.
+}
+
+\VoceGlossario{risposta-conservata}{Risposta conservata}{
+    \RifGlossario{elemento-conservato}{\textit{Elemento conservato}} che contiene la \RifGlossario{risposta-finale}{\textit{risposta finale}} di un \RifGlossario{turno-riuscito}{\textit{turno riuscito}}, usabile nel \RifGlossario{riuso-integrale}{\textit{riuso integrale}}.
+}
+
+\VoceGlossario{risposta-finale}{Risposta finale}{
+    Risposta del modello che conclude un \RifGlossario{turno}{\textit{turno}}, cioè quella che non chiede di usare altri \RifGlossario{strumento}{\textit{strumenti}} ed è mostrata all'utente.
 }
 
 \VoceGlossario{riuso}{Riuso}{
-    Restituzione al \RifGlossario{client-claude}{\textit{client Claude}}, come risposta a una \RifGlossario{richiesta-di-primo-turno}{\textit{richiesta di primo turno}}, del contenuto di un \RifGlossario{elemento-conservato}{\textit{elemento conservato}} al posto di una risposta generata dal modello per quella richiesta. Una richiesta servita con riuso è un \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{cache-hit}{\textit{cache hit}}.
+    Uso di un \RifGlossario{elemento-conservato}{\textit{elemento conservato}} per servire una \RifGlossario{richiesta-d-apertura}{\textit{richiesta d'apertura}}. Ha due forme: il \RifGlossario{riuso-integrale}{\textit{riuso integrale}} e il \RifGlossario{riuso-di-piano}{\textit{riuso di piano}}.
+}
+
+\VoceGlossario{riuso-di-piano}{Riuso di piano}{
+    Forma di \RifGlossario{riuso}{\textit{riuso}} in cui il sistema inoltra la \RifGlossario{richiesta-d-apertura}{\textit{richiesta d'apertura}} al modello indicato aggiungendo un \RifGlossario{piano-conservato}{\textit{piano conservato}} con lo stesso \RifGlossario{intento}{\textit{intento}}. Il modello genera comunque la risposta: il piano gli evita di ricostruire da capo come arrivarci. Nel verbale esterno 4 è chiamato «rielaborazione».
+}
+
+\VoceGlossario{riuso-integrale}{Riuso integrale}{
+    Forma di \RifGlossario{riuso}{\textit{riuso}} in cui il sistema restituisce al \RifGlossario{client-claude}{\textit{client Claude}} una \RifGlossario{risposta-conservata}{\textit{risposta conservata}} al posto di una risposta generata dal modello, senza inoltrare la richiesta. Una richiesta servita con riuso integrale è un \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{cache-hit}{\textit{cache hit}}.
 }
 
 \section{S}
 
 \VoceGlossario{scadenza}{Scadenza}{
-    Istante dopo il quale il contenuto di un \RifGlossario{elemento-conservato}{\textit{elemento conservato}} non può più essere restituito.
+    Istante dopo il quale un \RifGlossario{elemento-conservato}{\textit{elemento conservato}} non può più essere usato.
 }
 
 \VoceGlossario{segnalazione-di-riuso}{Segnalazione di riuso}{
-    Testo che il sistema aggiunge a una risposta restituita con \RifGlossario{riuso}{\textit{riuso}} per indicare all'utente che proviene da un \RifGlossario{elemento-conservato}{\textit{elemento conservato}}.
+    Testo che il sistema aggiunge a una \RifGlossario{risposta-finale}{\textit{risposta finale}} servita con \RifGlossario{riuso}{\textit{riuso}}. Per il \RifGlossario{riuso-integrale}{\textit{riuso integrale}} indica che la risposta proviene dalla cache; per il \RifGlossario{riuso-di-piano}{\textit{riuso di piano}}, che è stata generata seguendo un piano riusato.
 }
 
 \VoceGlossario{severita-del-riconoscimento}{Severità del riconoscimento}{
-    Parametro, impostato dall'\RifGlossario{amministratore-litellm}{\textit{amministratore LiteLLM}}, che stabilisce quanto deve essere prudente il \RifGlossario{riconoscimento-di-equivalenza}{\textit{riconoscimento di equivalenza}}: a una severità maggiore corrispondono meno riusi e meno \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{falso-hit}{\textit{falsi hit}}. Il capitolato la chiama \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{soglia-di-similarita}{\textit{soglia di similarità}}, nome che descrive una possibile realizzazione.
+    Parametro, impostato dall'\RifGlossario{amministratore-litellm}{\textit{amministratore LiteLLM}} per ciascuna forma di \RifGlossario{riuso}{\textit{riuso}}, che stabilisce quanto deve essere prudente il sistema nel decidere che un \RifGlossario{elemento-conservato}{\textit{elemento conservato}} è adatto a una richiesta: a una severità maggiore corrispondono meno riusi e meno \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{falso-hit}{\textit{falsi hit}}. Il capitolato la chiama \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{soglia-di-similarita}{\textit{soglia di similarità}}, nome che descrive una possibile realizzazione.
 }
 
 \VoceGlossario{skill}{Skill}{
@@ -324,19 +372,27 @@ Questo glossario eredita le voci del \href{https://bitcrusher-team.github.io/Pro
 }
 
 \VoceGlossario{strumento}{Strumento (tool)}{
-    Funzione esterna che il modello può chiedere al \RifGlossario{client-claude}{\textit{client Claude}} di eseguire durante una risposta, ad esempio una ricerca in un archivio. Il risultato torna al modello in una \RifGlossario{richiesta-di-generazione}{\textit{richiesta di generazione}} successiva. Gli strumenti possono essere offerti da server \RifGlossario{mcp}{\textit{MCP}}.
+    Funzione esterna che il modello può chiedere al \RifGlossario{client-claude}{\textit{client Claude}} di eseguire durante un \RifGlossario{turno}{\textit{turno}}, ad esempio una ricerca in un archivio. Il risultato torna al modello nella richiesta successiva del \RifGlossario{ciclo-dell-agente}{\textit{ciclo dell'agente}}. Gli strumenti possono essere offerti da server \RifGlossario{mcp}{\textit{MCP}}.
 }
 
 \section{T}
 
 \VoceGlossario{team}{Team}{
-    Gruppo di utenti definito in \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{litellm}{\textit{LiteLLM}}, a cui si attribuiscono costi e impostazioni. Nel prodotto si assume che ogni utente appartenga a uno e un solo team; l'ipotesi va confermata con Var Group.
+    Gruppo di utenti definito in \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{litellm}{\textit{LiteLLM}}, a cui si attribuiscono costi e impostazioni. Nel prodotto si assume che ogni utente appartenga a uno e un solo team; l'ipotesi va confermata con Var Group.
+}
+
+\VoceGlossario{turno}{Turno}{
+    Parte di una \RifGlossario{conversazione}{\textit{conversazione}} che va da un messaggio dell'utente alla \RifGlossario{risposta-finale}{\textit{risposta finale}} del modello. Comprende la \RifGlossario{richiesta-d-apertura}{\textit{richiesta d'apertura}} e tutte le richieste del \RifGlossario{ciclo-dell-agente}{\textit{ciclo dell'agente}}.
+}
+
+\VoceGlossario{turno-riuscito}{Turno riuscito}{
+    \RifGlossario{turno}{\textit{Turno}} che termina con una \RifGlossario{risposta-finale}{\textit{risposta finale}} del modello, senza errori, attese scadute (timeout) o interruzioni del \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{provider}{\textit{provider}}. Non dice che la risposta è corretta, ma solo che è stata prodotta.
 }
 
 \section{U}
 
 \VoceGlossario{utente}{Utente}{
-    Dipendente di Var Group che usa il \RifGlossario{client-claude}{\textit{client Claude}} ed è registrato in \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf}{litellm}{\textit{LiteLLM}}.
+    Dipendente di Var Group che usa il \RifGlossario{client-claude}{\textit{client Claude}} ed è registrato in \RifGlossarioWeb{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf}{litellm}{\textit{LiteLLM}}.
 }
 
 \end{document}

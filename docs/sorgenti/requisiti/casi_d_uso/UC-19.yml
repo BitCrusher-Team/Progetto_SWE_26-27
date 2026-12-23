@@ -1,18 +1,22 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Impostare un budget"
-importanza: "obbligatorio"
-include: ""
-level: '3.13'
+header: |
+  Impostare un budget
+importanza: obbligatorio
+include: ''
+level: 3.13
 links:
-- BIS-004: null
+- BIS-002: BJi_4Bdwbx84qK_bOGZ28u8-BEGFgHvVkmPKCEW3XXM=
+- BIS-004: WFUm6x1ZX_NZfzvxbEWePVY-cN1rw7zaz4Lez2rzkLc=
+- BIS-036: yGQIfkS0x2ASinWqjmLjgoPnE16GsVJjjSqAiIbZw8U=
 normative: true
-note: "LiteLLM gestisce già un budget per persona: verificare sulla v1.106.7 che cosa resta da realizzare."
+note: |
+  V4D7 lo dà da rivedere: LiteLLM e il portale aziendale gestiscono già i budget, e va verificato se LiteLLM invia già gli avvisi. Il caso d'uso resta com'è nei requisiti (RFO-40, RFO-41) finché Var Group non risponde. Il canale dell'avviso è da concordare.
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: qZmItCyi9AL6oG9HtNKgATdULHYEr5biFipaAL89xg4=
+stato: confermato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) fissa un limite mensile di spesa per un [utente](gls:utente) o un [team](gls:team), per essere avvisato quando viene superato.
 
@@ -20,7 +24,9 @@ text: |
 
   **Trigger.** L'amministratore sceglie di impostare un [budget](gls:budget).
 
-  **Postcondizioni.** Il budget è registrato e vale dal mese in corso.
+  **Postcondizioni.**
+  - Il budget è registrato e vale dal mese in corso.
+  - Se nel mese la spesa dell'utente o del team supera il budget, l'amministratore riceve un [alert](gls:alert) entro 24 ore dal superamento.
 
   **Scenario principale.**
   1. L'amministratore seleziona un utente o un team.

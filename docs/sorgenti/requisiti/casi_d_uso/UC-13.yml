@@ -1,19 +1,22 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Prolungare la retention di elementi conservati"
-importanza: "obbligatorio"
-include: "UC-11"
-level: '3.7'
+header: |
+  Prolungare la retention di elementi conservati
+importanza: obbligatorio
+include: UC-11
+level: 3.7
 links:
-- BIS-012: null
-- BIS-014: null
+- BIS-012: YVjcWH2ZIGhzmCAm7_jzkNoAgsWIQrfxWKYtjkEfUtA=
+- BIS-014: xNex1CKSMwXKCyd7fbE0m5158xjwuiA5eVN_1LhyhLA=
+- BIS-035: WbgTvVIfiSWKguYB_po7_G2bll-7DRiJ7RFn7iU2Iw8=
+- BIS-039: d7aareKeB8CPbgpRZsGnkiMN2hGv-VdrN3sBjGBPNIg=
 normative: true
-note: ""
+note: Approvato in V4D5. Il limite dello scenario 3a è quello di V5D13.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: S23I1-SdwlyKU8z94RjJ_MWX_PJTy2KMf35Ac5dScJc=
+stato: confermato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) mantiene riusabili più a lungo [elementi conservati](gls:elemento-conservato) che ritiene ancora corretti.
 
@@ -24,9 +27,9 @@ text: |
   **Postcondizioni.** La [scadenza](gls:scadenza) degli elementi scelti è spostata in avanti.
 
   **Scenario principale.**
-  1. L'amministratore seleziona gli elementi (UC-11, incluso).
+  1. L'amministratore seleziona uno o più elementi (UC-11, incluso).
   2. L'amministratore indica la nuova scadenza.
   3. Il sistema registra la nuova scadenza e conferma l'esito.
 
   **Scenari alternativi.**
-  - **3a.** Un elemento è nato da una [richiesta non permanente](gls:richiesta-non-permanente) e la nuova scadenza supererebbe le 24 ore dalla conservazione: il sistema non la applica a quell'elemento e lo indica.
+  - **3a.** Un elemento è la risposta a una [richiesta non permanente](gls:richiesta-non-permanente) e la nuova scadenza supererebbe 1 settimana dalla conservazione: il sistema non la applica a quell'elemento e segnala il rifiuto.

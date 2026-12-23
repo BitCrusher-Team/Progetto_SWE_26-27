@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DT-G §Informazioni; DT-A"
-header: "Esclusioni dal perimetro"
-level: '1.26'
+fonte: V3D7; V3D12; V4D1
+header: |
+  Esclusioni dal perimetro
+level: 1.26
 links: []
 normative: false
-note: "Voce informativa: delimita il perimetro e non genera requisiti."
+note: 'Voce informativa: delimita il perimetro e non genera requisiti.'
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: nXl3NqSoaJmK6hceWEQwXyUjabAL0sngGSUNdLF2ITY=
+stato: confermato
 text: |
-  Non rientrano nel progetto la classificazione dei dati in Gold, Silver e Bronze e le organizzazioni e i progetti come dimensioni di attribuzione.
+  Non rientrano nel progetto la classificazione dei dati in Gold, Silver e Bronze, le organizzazioni e i progetti come dimensioni di attribuzione, e il progetto come ambito di condivisione.

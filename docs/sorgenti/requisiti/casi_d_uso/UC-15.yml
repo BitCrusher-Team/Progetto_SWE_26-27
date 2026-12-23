@@ -1,30 +1,33 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Giudicare le coppie registrate dal lettore in ombra"
-importanza: "desiderabile"
-include: ""
-level: '3.9'
+header: |
+  Giudicare le coppie registrate dal lettore in ombra
+importanza: desiderabile
+include: ''
+level: 3.9
 links:
-- BIS-020: null
+- BIS-020: R_FNsuPyf-0tiqulW24OHDMoPJP4O5yxi-1GgbFcmxk=
+- BIS-035: WbgTvVIfiSWKguYB_po7_G2bll-7DRiJ7RFn7iU2Iw8=
 normative: true
-note: "Da chiedere a Var Group chi giudica le coppie: l'amministratore, gli utenti, un altro modello?"
+note: |
+  Confermato che giudica l'amministratore (V5D6); l'attività può essere limitata a un team piccolo (VE5 §2). I giudizi possono anche ampliare i dati con cui si addestra il riconoscimento (VE4 §2).
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: r4wrj4p_4TS1sGgjSJfpdwC0Wi0O6PnBxU4DagqFbWs=
+stato: confermato
 text: |
-  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) indica, per le coppie registrate dal [lettore in ombra](gls:lettore-in-ombra), se l'[elemento conservato](gls:elemento-conservato) individuato sarebbe stato una risposta corretta, così che il sistema possa stimarne la correttezza.
+  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) indica, per le coppie registrate dal [lettore in ombra](gls:lettore-in-ombra), se l'[elemento conservato](gls:elemento-conservato) individuato era adatto alla richiesta, così che il sistema possa stimare la correttezza di ciascuna forma di [riuso](gls:riuso).
 
-  **Precondizioni.** Il lettore in ombra ha registrato almeno una coppia.
+  **Precondizioni.** L'amministratore è autenticato come amministratore di LiteLLM.
 
   **Trigger.** L'amministratore chiede le coppie da giudicare.
 
   **Postcondizioni.** Le coppie giudicate hanno un giudizio registrato.
 
   **Scenario principale.**
-  1. Il sistema mostra una coppia non giudicata: la richiesta, la risposta dell'elemento individuato e la risposta generata dal [provider](gls:provider).
-  2. L'amministratore la giudica corretta o non corretta.
+  1. Il sistema mostra una coppia non ancora giudicata: la [richiesta d'apertura](gls:richiesta-d-apertura), la risposta o il piano dell'elemento individuato e la [risposta finale](gls:risposta-finale) generata dal [provider](gls:provider).
+  2. L'amministratore la giudica adatta o non adatta.
   3. Il sistema registra il giudizio. Si torna al passo 1 finché l'amministratore non smette.
 
   **Scenari alternativi.**

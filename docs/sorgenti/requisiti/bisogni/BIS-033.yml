@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-G §Parti opzionali; DT-A"
-header: "Ottimizzare parti dell'agente"
-level: '1.33'
+fonte: V3D9; VE4 §5; V4D9; V4D3
+header: |
+  Ottimizzare parti dell'agente
+level: 1.33
 links: []
 normative: true
-note: "Nessun requisito per ora: serve prima uno studio di fattibilità. Doorstop segnala che il bisogno non ha figli: è voluto."
+note: |
+  È il bisogno del riuso di piano (DP-3). I requisiti che ne discendono sono desiderabili perché la richiesta è opzionale. Il guadagno va misurato nel PoC.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: ZF5IvlmmoQlf1VtUxG3G11w_CTFsBNjwKx_94ojW9IQ=
+stato: confermato
 text: |
-  Opzionale: ottimizzare singole parti dell'attività dell'agente, ad esempio ridurre le [skill](gls:skill) e gli [strumenti](gls:strumento) considerati in base alla domanda, così da usare meno contesto e meno ragionamento. Var Group suggerisce una RAG.
+  Opzionale: ottimizzare singole parti dell'attività dell'agente, così da usare meno contesto e meno ragionamento. Var Group aveva suggerito una RAG per ridurre le [skill](gls:skill) e gli [strumenti](gls:strumento) considerati; ha poi accettato, come punto di partenza da valutare nel PoC, il riuso dei passi con cui l'agente ha già risolto una richiesta simile quando la risposta non è in cache.

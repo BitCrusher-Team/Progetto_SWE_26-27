@@ -1,19 +1,22 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Consultare gli elementi conservati"
-importanza: "obbligatorio"
-include: ""
-level: '3.5'
+header: |
+  Consultare gli elementi conservati
+importanza: obbligatorio
+include: ''
+level: 3.5
 links:
-- BIS-012: null
-- BIS-013: null
+- BIS-012: YVjcWH2ZIGhzmCAm7_jzkNoAgsWIQrfxWKYtjkEfUtA=
+- BIS-013: d8UUUAqGh083Pt-WKJzZ8XUw1zWZ0NXCvumRBey1YS8=
+- BIS-035: WbgTvVIfiSWKguYB_po7_G2bll-7DRiJ7RFn7iU2Iw8=
+- BIS-039: d7aareKeB8CPbgpRZsGnkiMN2hGv-VdrN3sBjGBPNIg=
 normative: true
-note: ""
+note: Lo scenario 2b è stato aggiunto con Var Group (V5D3).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: hs1F_BVf1_bQPyJvT35wFykGo4Y1Q6n4R4rfyYGNuSI=
+stato: confermato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) individua gli [elementi conservati](gls:elemento-conservato) da esaminare, ad esempio quelli con la maggiore [confidenza di sensibilità](gls:confidenza-di-sensibilita).
 
@@ -25,8 +28,9 @@ text: |
 
   **Scenario principale.**
   1. L'amministratore chiede l'elenco.
-  2. Il sistema mostra gli [elementi validi](gls:elemento-valido) con, per ciascuno, la [richiesta d'origine](gls:richiesta-d-origine), la risposta, il team d'origine, l'[ambito di condivisione](gls:ambito-di-condivisione), l'istante di conservazione, la [scadenza](gls:scadenza), la [confidenza di sensibilità](gls:confidenza-di-sensibilita) e il numero di riusi.
-  3. L'amministratore restringe o ordina l'elenco.
+  2. Il sistema mostra gli [elementi validi](gls:elemento-valido) con, per ciascuno, il tipo (risposta o piano), la [richiesta d'origine](gls:richiesta-d-origine), il contenuto, il team d'origine, l'[ambito di condivisione](gls:ambito-di-condivisione), l'istante di conservazione, la [scadenza](gls:scadenza), la confidenza di sensibilità e il numero di riusi.
+  3. L'amministratore restringe l'elenco per tipo, team d'origine, ambito di condivisione, intervallo di scadenza o confidenza di sensibilità minima, oppure lo ordina per confidenza di sensibilità.
 
   **Scenari alternativi.**
   - **2a.** Non ci sono elementi validi: il sistema lo indica. Fine.
+  - **2b.** L'amministratore chiede i dati dell'utente d'origine di un elemento: il sistema li mostra, compresa la mail. Si prosegue dal passo 3.

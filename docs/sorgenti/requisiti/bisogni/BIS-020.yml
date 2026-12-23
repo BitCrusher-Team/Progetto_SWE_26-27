@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DT-A"
-header: "Lettore in ombra"
+fonte: V3D14; V4D5; V5D6
+header: |
+  Lettore in ombra
 level: '1.20'
 links: []
 normative: true
-note: ""
+note: Il giudizio delle coppie può essere limitato a un team piccolo (VE5 §2).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: R_FNsuPyf-0tiqulW24OHDMoPJP4O5yxi-1GgbFcmxk=
+stato: confermato
 text: |
-  Var Group suggerisce un «lettore in ombra» per stimare la confidenza e calibrare le soglie sul ragionamento.
+  Var Group approva un «lettore in ombra» come fase precedente al rilascio: stima la confidenza e calibra le soglie prima di attivare il riuso. Finché è attivo per un team, per quel team non si riusa nulla. All'amministratore vanno mostrate le coppie non ancora giudicate.

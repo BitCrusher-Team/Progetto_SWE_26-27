@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-G §Prestazioni; DT-A"
-header: "Latenza"
-level: '1.17'
+fonte: V3D4; V4D11; VE4 §8
+header: |
+  Latenza
+level: 1.17
 links: []
 normative: true
-note: "Da concordare il percentile e il punto di misura."
+note: |
+  Percentile e punto di misura restano da concordare (VE4 §8): RPO-1 propone il 95° percentile e il primo frammento della risposta.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: gG7-yvtEZrxWkig-rV9lrvL7MqeIkt0Q07uYzBcjOlQ=
+stato: confermato
 text: |
-  Il sistema non deve aggiungere più di 500 ms al tempo di risposta normale.
+  Il sistema non deve aggiungere più di 500 ms al tempo di risposta normale. Di questi, al più 10 ms per cercare una richiesta identica, 200 ms per il riconoscimento di equivalenza e 250 ms per la scelta del piano. Le misure si fanno su 100 richieste in sequenza.

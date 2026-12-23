@@ -1,0 +1,15 @@
+active: true
+derived: false
+fonte: V5D2; V5D3
+header: |
+  Chi vede e gestisce gli elementi conservati
+level: 1.39
+links: []
+normative: true
+note: |
+  Chiude V4D8, che aveva lasciato aperto l'accesso dell'amministratore ai singoli elementi.
+ref: ''
+reviewed: d7aareKeB8CPbgpRZsGnkiMN2hGv-VdrN3sBjGBPNIg=
+stato: confermato
+text: |
+  L'amministratore vede e gestisce tutti gli elementi conservati, compresi i dati dell'utente che li ha generati, come la mail. L'utente vede e gestisce soltanto i propri.

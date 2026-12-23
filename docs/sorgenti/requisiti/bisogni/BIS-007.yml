@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-G §Caching semantico"
-header: "Riuso selettivo"
-level: '1.7'
+fonte: V3D1; V4D2; V4D3; V5D2
+header: |
+  Riuso selettivo
+level: 1.7
 links: []
 normative: true
-note: "Gli appunti non dicono chi attiva e disattiva: per team è l'amministratore; per il singolo utente può essere l'amministratore, l'utente stesso o entrambi."
+note: |
+  Il comando dell'utente sul riuso vale sia per le risposte sia per i piani, che VE4 chiama «rielaborazione» (V4D3). Il canale concordato è una skill riconosciuta dal back-end (V4D2).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: 7gXBU6MWY4Jqe5zDpCOhfP2--Jwyof4hMoCqrg7Z2Rk=
+stato: confermato
 text: |
-  Il caching deve poter essere attivato o disattivato per un singolo team o per un singolo utente.
+  Il caching deve poter essere attivato o disattivato per un singolo team o per un singolo utente: per il team decide l'amministratore, per l'utente sia l'amministratore sia l'utente stesso. Riuso e conservazione sono attivi per chi non ha mai cambiato le proprie impostazioni. Le impostazioni cambiano solo se l'utente lo chiede esplicitamente: non è l'agente a decidere.

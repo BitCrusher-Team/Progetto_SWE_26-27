@@ -1,21 +1,24 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Impostare la retention predefinita"
-importanza: "obbligatorio"
-include: ""
-level: '3.4'
+header: |
+  Impostare la retention predefinita
+importanza: obbligatorio
+include: ''
+level: 3.4
 links:
-- BIS-012: null
-- BIS-015: null
+- BIS-012: YVjcWH2ZIGhzmCAm7_jzkNoAgsWIQrfxWKYtjkEfUtA=
+- BIS-015: u-tqZqbeEBrG22Sqy69RxJRmx0c5PwQ9uuQ2moi243o=
+- BIS-035: WbgTvVIfiSWKguYB_po7_G2bll-7DRiJ7RFn7iU2Iw8=
 normative: true
-note: "Che ogni elemento abbia una retention è dichiarato; che la imposti l'amministratore, per tutti o per team, è un'ipotesi interna."
+note: |
+  Var Group accetta una retention uniforme (V5D5): lo scenario 1a è opzionale (RFZ-2).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: kdhH-ku98RjRWz65qOeCEKmqVn5L_jXrN5O_Em5ZilY=
+stato: confermato
 text: |
-  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) stabilisce per quanto tempo restano riusabili i nuovi [elementi conservati](gls:elemento-conservato), per tutti i team o per un singolo [team](gls:team).
+  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) stabilisce per quanto tempo restano riusabili i nuovi [elementi conservati](gls:elemento-conservato).
 
   **Precondizioni.** L'amministratore è autenticato come amministratore di LiteLLM.
 
@@ -24,9 +27,10 @@ text: |
   **Postcondizioni.** La nuova retention predefinita vale per gli elementi conservati da quel momento.
 
   **Scenario principale.**
-  1. L'amministratore sceglie se impostare la retention per tutti i team o per un team.
+  1. L'amministratore sceglie se impostare la retention delle risposte o quella dei piani, per tutti i [team](gls:team).
   2. L'amministratore inserisce la durata.
   3. Il sistema registra la durata.
 
   **Scenari alternativi.**
+  - **1a.** L'amministratore sceglie un singolo team: la durata inserita vale solo per quel team e prevale su quella valida per tutti. Si prosegue dal passo 2.
   - **2a.** La durata non è positiva: il sistema la rifiuta e lo indica. Si torna al passo 2.
