@@ -1,0 +1,354 @@
+% Titolo: Prima sessione di Q&A con Var Group % 
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI E CONFIGURAZIONE ---
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{longtable}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Esterno N. 5}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+
+\providecommand{\revinterno}{\dacompletare{Nome Cognome}}
+\providecommand{\revesterno}{\dacompletare{Nome Cognome}}
+\renewcommand{\revinterno}{Pietro L. Acampora}
+\renewcommand{\revesterno}{Alessio Borgheresi}
+
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\begin{titlepage}
+    \centering
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Esterna \#5 (Var Group)}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v1.0.0 \\
+        \textbf{Data della riunione:} 2026-12-15 \\
+        \textbf{Data ultima modifica:} 2026-12-19
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{3.5cm}|X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+1.0.0 & 2026-12-19 & Pietro Leonardo Acampora & - & Approvazione per il rilascio. \\ \hline
+0.1.1 & 2026-12-19 & Marco Bollettin & Antonio Tufano & Correzioni dell'OdG. Aggiunta assegnatario e date di scadenza delle decisioni. \\ \hline
+0.1.0 & 2026-12-15 & Marco Bollettin & Antonio Tufano & Prima stesura del verbale. \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+\tableofcontents
+\newpage
+
+% ==================================================================
+% 1 Informazioni generali
+% ==================================================================
+\section{Informazioni Generali}
+
+\begin{itemize}
+  \item \textbf{Luogo/Piattaforma:} Riunione Microsoft Teams
+  \item \textbf{Data:} 2026-12-15
+  \item \textbf{Orario di inizio:} 15:00
+  \item \textbf{Orario di fine:} 15:45
+  \item \textbf{Responsabile:} Pietro L. Acampora
+  \item \textbf{Scriba:} Marco Bollettin
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Alex Singh & 2148621 \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+Marco Bollettin & 2147955 \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|>{\centering\arraybackslash}p{2cm}|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Pietro L. Acampora & 2146762 \\ \hline
+Alexandru Mitu & 2101083 \\ \hline
+Erik Giuliano & 2138012 \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{0.5cm}
+\textbf{Partecipanti per l'azienda:}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{0.8\textwidth}{|>{\arraybackslash}X|}
+\hline
+\textbf{Nome e Cognome} \\ \hline
+Alessio Borgheresi \\ \hline
+Michele Massaro \\ \hline
+\end{tabularx}
+\end{center}
+
+% ==================================================================
+% 2 Ordine del giorno
+% ==================================================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+
+I punti da coprire durante la riunione sono:
+\begin{enumerate}
+  \item Aggiornamento sulla formazione (embedding, LLM e frontend).
+  \item Revisione dei requisiti: funzionali obbligatori, di qualità, prestazionali e di vincolo.
+  \item Ambiente per il POC, modelli e chiavi API.
+  \item Pianificazione delle attività e prossime riunioni.
+\end{enumerate}
+
+% ==================================================================
+% 3 Resoconto
+% ==================================================================
+\vspace{0.5cm}
+\section{Resoconto della Riunione}
+
+L'incontro è stato dedicato all'aggiornamento sulla formazione, alla revisione dei requisiti del sistema e alla definizione delle condizioni operative per il POC. Sono state confermate le decisioni già dichiarate e sono state discusse le ipotesi ancora da validare.
+
+\subsection{Punto 1: Aggiornamento sulla formazione}
+È stato comunicato che i video delle sessioni di formazione su embedding e LLM sono disponibili sul Google Drive indicato da un referente del gruppo Memory Leakers. Per la formazione frontend la data di mercoledì 2026-12-16 non risulta praticabile, mentre resta da confermare la disponibilità per venerdì 2026-12-18.\newline L'azienda ha comunicato l'impegno a fornire una risposta entro la fine della giornata, così da poter comunicare la conferma anche all'altro gruppo.
+
+\subsection{Punto 2: Revisione dei requisiti}
+Sono stati confermati tutti gli use case. I requisiti dichiarati non oggetto di ipotesi sono stati confermati; le ipotesi restano da misurare e validare nel POC. 
+\newline \newline 
+Per quanto riguarda conservazione e riuso, è stato confermato che l'impostazione predefinita è attiva per gli utenti che non l'hanno mai modificata e che l'utente può attivare o disattivare la propria impostazione. L'amministratore deve poter visualizzare e gestire tutti i dati; l'utente vede e gestisce solo i propri. È stato aggiunto come scenario alternativo che l'amministratore possa vedere anche i metadati associati all'utente, inclusa la mail.
+\newline \newline
+La soglia di confidenza di sensibilità pari a 0,2 per l'ambito globale è stata confermata come ipotesi. È stata discussa l'opportunità di rendere la soglia configurabile dall'amministratore e di mostrarne il valore, così da consentire valutazioni successive. La retention per singolo tema non è ritenuta necessaria: è accettabile una retention uniforme.
+\newline \newline
+Per il lettore in ombra, è stato confermato che, finché è attivo per un team, il sistema non deve usare alcuna forma di riuso per le richieste degli utenti di quel team. Il sistema deve mostrare all'amministratore le coppie non giudicate registrate, così da ottenere feedback; l'attività può essere limitata a un team piccolo. È stata inoltre discussa l'ipotesi di un gruppo di controllo pari al 10\% delle richieste di apertura prive di piano conservato riusabile, con inoltro della richiesta senza piano e registrazione nel gruppo di controllo.
+\newline \newline
+È stato confermato che il sistema non deve modificare le richieste di generazione, salvo l'aggiunta del piano prevista dal riuso. Per il planner e per l'agente si è scelto di utilizzare lo stesso modello frontier selezionato dall'utente, evitando per ora l'uso di un modello più economico; un eventuale ottimizzatore potrà essere introdotto successivamente.
+\newline \newline
+È stato ribadito che ogni nuovo elemento conservato eredita l'ambito del team di origine, salvo quanto stabilito da RTD17. Non devono essere conservati risposta o piano in caso di errore o timeout del provider; la stessa regola si applica al riuso integrale. Gli elementi scaduti non devono essere più usati né mostrati in alcun elenco. Non è stato ritenuto necessario prevedere un archivio storico: la cache viene sovrascritta e l'amministratore può eliminare gli elementi. È stato confermato che il contenuto derivato da un elemento conservato eliminato o scaduto deve essere cancellato entro una settimana.
+\newline \newline
+Per i requisiti qualitativi è stata concordata la modifica del limite per le richieste non permanenti da un giorno a una settimana. Per il campione di piani conservati è stato indicato come obiettivo almeno 200 piani consecutivi, rispetto ai 100 inizialmente previsti.
+
+\subsection{Punto 3: Ambiente per il POC, modelli e chiavi API}
+È stato chiarito che il gruppo non necessita di un ambiente AWS con GPU: i modelli possono essere testati localmente, ad esempio con modelli disponibili su Hugging Face. L'ambiente dovrà comunque essere riproducibile tramite immagine Docker. Per l'accesso ai modelli Anthropic è stata indicata la necessità di una chiave API condivisa, da richiedere tramite il referente Laura Ferretti. È stato inoltre concordato di usare Opus per i test critici e modelli più economici per i test minori, con attività di cross-testing.
+
+\subsection{Punto 4: Pianificazione e prossimi incontri}
+È stato comunicato che i requisiti sono sufficientemente stabilizzati per procedere con il piano di qualifica e con la progettazione del POC. La codifica del POC dovrebbe iniziare già nella settimana di Natale. La prossima riunione è prevista per venerdì; successivamente, in ragione della chiusura aziendale, il gruppo si aggiornerà dopo l'8 gennaio. È stato inoltre confermato che la riunione di design thinking non è più necessaria.
+
+% ==================================================================
+% 4 Conclusioni
+% ==================================================================
+\section{Conclusioni}
+
+La riunione ha permesso di confermare i requisiti dichiarati, individuare le ipotesi da validare nel POC e definire le condizioni operative per l'ambiente di sperimentazione. Restano da confermare la data della formazione frontend e alcuni dettagli operativi relativi all'ambiente e ai test.
+\newline
+La riunione si è conclusa alle ore 15:45.
+
+\subsection*{Tabella di tracciamento}
+\renewcommand{\arraystretch}{1.4}
+
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{3.6cm}|
+>{\raggedright\arraybackslash}p{3.5cm}|
+>{\raggedright\arraybackslash}p{2.6cm}|
+>{\raggedright\arraybackslash}p{2.6cm}|
+}
+\hline
+\textbf{Codice} &
+\textbf{Decisione} &
+\textbf{Azione associata} &
+\textbf{Assegnatario in OpenProject} &
+\textbf{Scadenza} \\ \hline
+\endfirsthead
+
+\hline
+\textbf{Codice} &
+\textbf{Decisione} &
+\textbf{Azione associata} &
+\textbf{Assegnatario in OpenProject} &
+\textbf{Scadenza} \\ \hline
+\endhead
+
+\hypertarget{V5D1}{V5D1}
+& Confermati tutti gli use case e i requisiti dichiarati; le ipotesi restano da validare nel POC.
+& Allineare i requisiti funzionali obbligatori alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D2}{V5D2}
+& L'impostazione di conservazione/riuso è attiva di default; l'utente può attivarla o disattivarla; l'amministratore gestisce tutti i dati, l'utente solo i propri.
+& Allineare i requisiti di conservazione e riuso alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D3}{V5D3}
+& Aggiunto come scenario alternativo che l'amministratore visualizzi i metadati dell'utente, inclusa la mail.
+& Allineare i requisiti funzionali obbligatori alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D4}{V5D4}
+& La soglia di ambito globale pari a 0,2 resta un'ipotesi; la soglia deve essere configurabile dall'amministratore e il valore deve essere visibile.
+& Allineare i requisiti prestazionali alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D5}{V5D5}
+& La retention per singolo tema non è necessaria; è accettabile una retention uniforme.
+& Allineare i requisiti prestazionali alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D6}{V5D6}
+& Finché il lettore in ombra è attivo per un team, non deve essere usato alcun riuso per quel team; devono essere mostrate le coppie non giudicate.
+& Allineare i requisiti funzionali obbligatori alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D7}{V5D7}
+& Il gruppo di controllo al 10\% per le richieste senza piano riusabile resta un'ipotesi da validare.
+& Allineare i requisiti funzionali obbligatori alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D8}{V5D8}
+& Il planner e l'agente usano lo stesso modello frontier scelto dall'utente; non si introduce ora un modello più economico.
+& Allineare i requisiti funzionali obbligatori alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D9}{V5D9}
+& Ogni nuovo elemento conservato eredita l'ambito del team di origine, salvo RTD17.
+& Allineare i requisiti funzionali obbligatori alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D10}{V5D10}
+& Non devono essere conservati risposta o piano in caso di errore o timeout del provider; la regola vale anche per il riuso integrale.
+& Allineare i requisiti funzionali obbligatori alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D11}{V5D11}
+& Gli elementi scaduti non devono essere usati né mostrati; non è previsto un archivio storico; l'amministratore può eliminare gli elementi.
+& Allineare i requisiti funzionali obbligatori alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D12}{V5D12}
+& Il contenuto derivato da un elemento eliminato o scaduto deve essere cancellato entro una settimana.
+& Allineare i requisiti di vincolo alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\hypertarget{V5D13}{V5D13}
+& Per le richieste non permanenti il limite è di una settimana; il campione obiettivo è di almeno 200 piani conservati consecutivi.
+& Allineare i requisiti qualitativi alle decisioni prese.
+& Riccardo Pozzato
+& 2026-12-21 \\ \hline
+
+\end{longtable}
+
+% ==================================================================
+% 5 Firme
+% ==================================================================
+\section{Firme dei Rappresentanti della Riunione}
+
+\vspace{2.5cm}
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
+  \textbf{Revisore interno}\\
+  \revinterno
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.45\textwidth}
+  \centering
+  \rule{0.9\textwidth}{0.4pt}\\[0.3em]
+  \textbf{Revisore esterno}\\
+  \revesterno
+\end{minipage}
+
+\end{document}
