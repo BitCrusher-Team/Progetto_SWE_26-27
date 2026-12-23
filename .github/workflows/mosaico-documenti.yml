@@ -8,10 +8,7 @@
 # - Sul main (push che tocca docs/tex, docs/compiled o i loghi, o a mano): compila i documenti senza PDF o con gli
 #   ingressi cambiati, toglie i PDF compilati da lui il cui sorgente non c'e' piu' (l'elenco docs/compiled/.compilati.json;
 #   un PDF messo a mano, come il firmato di un verbale esterno, non si tocca mai), aggiorna la riga del README e la voce
-#   di assets/js/content.js di ogni verbale, e fa il commit col token del segreto MOSAICO_TOKEN, che nelle regole del main
-#   deve poter scrivere. Il suo commit non fa ripartire questo lavoro.
-# - «Run workflow» (a mano) fa lo stesso sul RAMO che si sceglie, e il commit va su quel ramo: serve a provare un ramo
-#   prima del merge. Se il ramo ha una PR aperta, il commit del runner fa ripartire il controllo della PR, che trova i PDF gia' al loro posto.
+#   di assets/js/content.js di ogni verbale, e fa il commit col token.
 name: Mosaico, documenti
 
 on:
@@ -36,13 +33,28 @@ jobs:
     name: Mosaico, documenti
     if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
     runs-on: ubuntu-latest
+    # Su ubuntu-latest (TeX Live 2023) make4ht falliva per VI08, VE02 e VE03.
+    container: debian:trixie
+    # la shell di prima: «shell: bash» accenderebbe anche pipefail, e `pdflatex -version | head -1` cadrebbe per SIGPIPE
+    defaults:
+      run:
+        shell: bash -e {0}
     timeout-minutes: 30
     concurrency:
       group: mosaico-documenti-${{ github.event.pull_request.number || github.ref }}
       cancel-in-progress: true
     env:
+      LANG: C.UTF-8
       BASE: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha }}
     steps:
+      - name: Gli attrezzi del contenitore
+        run: |
+          apt-get update -qq
+          DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
+            git ca-certificates openssh-client python3 python3-venv > /dev/null
+          git --version
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
@@ -52,11 +64,16 @@ jobs:
         id: tocca
         run: |
           if git diff --quiet "$BASE" HEAD -- docs/tex docs/compiled docs/sorgenti docs/compilati assets/images/LogoVerbali; then
-            echo "si=no" >> "$GITHUB_OUTPUT"
-            echo "niente documenti in questa modifica: niente da controllare"
+            esito=0
           else
-            echo "si=si" >> "$GITHUB_OUTPUT"
+            esito=$?
           fi
+          case $esito in
+            0) echo "si=no" >> "$GITHUB_OUTPUT"
+               echo "niente documenti in questa modifica: niente da controllare" ;;
+            1) echo "si=si" >> "$GITHUB_OUTPUT" ;;
+            *) echo "::error::git diff non riesce (uscita $esito): non si sa se ci sono documenti"; exit 1 ;;
+          esac
 
       - uses: actions/checkout@v4
         if: steps.tocca.outputs.si == 'si'
@@ -66,23 +83,20 @@ jobs:
           path: strumenti
           persist-credentials: false
 
-      - uses: actions/setup-python@v5
-        if: steps.tocca.outputs.si == 'si'
-        with:
-          python-version: "3.12"
-
       - name: Mosaico
         if: steps.tocca.outputs.si == 'si'
         run: |
-          python -m pip install --quiet ./strumenti "doorstop==3.2"
+          python3 -m venv /opt/mosaico
+          echo /opt/mosaico/bin >> "$GITHUB_PATH"
+          /opt/mosaico/bin/python -m pip install --quiet ./strumenti "doorstop==3.2"
           rm -rf strumenti
 
-      # Lo stesso TeX di Mosaico sul server: latex base, recommended, extra, l'italiano e cm-super (la codifica T1)
+      # Lo stesso TeX di Mosaico sul server: latex base, recommended, extra, l'italiano e cm-super (la codifica T1),
+      # nella stessa versione, perche' il contenitore e' Debian trixie come quello di Mosaico
       - name: Il TeX
         if: steps.tocca.outputs.si == 'si'
         run: |
-          sudo apt-get update -qq
-          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
+          DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
             texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-lang-italian cm-super > /dev/null
           pdflatex -version | head -1
 
@@ -98,14 +112,19 @@ jobs:
     # il commit del runner tocca docs/compiled: non riparte per lui (il messaggio e' il suo)
     if: >-
       (github.event_name == 'workflow_dispatch' && github.ref_type == 'branch') || (github.event_name == 'push'
-      && !startsWith(github.event.head_commit.message, 'docs(compiled): i PDF dei documenti, il README e il sito.'))
+      && !startsWith(github.event.head_commit.message, 'docs(compiled): i PDF/HTML dei documenti, il README e il sito aggiornati.'))
     runs-on: ubuntu-latest
+    container: debian:trixie
+    defaults:
+      run:
+        shell: bash -e {0}
     timeout-minutes: 45
     # uno alla volta PER RAMO: i lavori di uno stesso ramo si mettono in fila, e ognuno prende la cima del ramo
     concurrency:
       group: mosaico-documenti-sul-ramo-${{ github.ref_name }}
       cancel-in-progress: false
     env:
+      LANG: C.UTF-8
       # il nome del ramo arriva agli script dall'ambiente, mai scritto dentro il comando
       RAMO: ${{ github.ref_name }}
     steps:
@@ -114,6 +133,14 @@ jobs:
           MOSAICO_TOKEN: ${{ secrets.MOSAICO_TOKEN }}
         run: |
           [ -n "$MOSAICO_TOKEN" ] || { echo "::error::manca il segreto MOSAICO_TOKEN (Settings, Secrets and variables, Actions)"; exit 1; }
+
+      - name: Gli attrezzi del contenitore
+        run: |
+          apt-get update -qq
+          DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
+            git ca-certificates openssh-client python3 python3-venv > /dev/null
+          git --version
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
       # la cima del ramo quando il lavoro parte (non il commit che l'ha fatto partire): cosi' il push e' un avanzamento
       - uses: actions/checkout@v4
@@ -129,19 +156,16 @@ jobs:
           path: strumenti
           persist-credentials: false
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
       - name: Mosaico
         run: |
-          python -m pip install --quiet ./strumenti "doorstop==3.2"
+          python3 -m venv /opt/mosaico
+          echo /opt/mosaico/bin >> "$GITHUB_PATH"
+          /opt/mosaico/bin/python -m pip install --quiet ./strumenti "doorstop==3.2"
           rm -rf strumenti
 
       - name: Il TeX
         run: |
-          sudo apt-get update -qq
-          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
+          DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
             texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-lang-italian cm-super \
             texlive-plain-generic texlive-extra-utils texlive-luatex > /dev/null
           pdflatex -version | head -1
@@ -164,5 +188,5 @@ jobs:
           fi
           git diff --cached --stat
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "docs(compiled): i PDF dei documenti, il README e il sito."
+            commit -q -m "docs(compiled): i PDF/HTML dei documenti, il README e il sito aggiornati."
           git push origin "HEAD:refs/heads/$RAMO"
