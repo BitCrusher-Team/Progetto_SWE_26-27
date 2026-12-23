@@ -168,6 +168,11 @@ doorstop publish all docs/compilati/requisiti   # la pagina web
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_13.pdf">Verbale I13</a></td>
     </tr>
     <tr>
+      <td>2026-12-03</td>
+      <td>Revisione dei casi d'uso e dei requisiti con Var Group</td>
+      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_04.pdf">Verbale E04</a></td>
+    </tr>
+    <tr>
       <td>2026-12-01</td>
       <td>Organizzazione della documentazione, casi d'uso e formazione su LiteLLM e FinOps</td>
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_12.pdf">Verbale I12</a></td>

@@ -1,0 +1,1126 @@
+<!DOCTYPE html> 
+<html lang='it' xml:lang='it'> 
+<head><title>Verbale esterno 04 · Revisione dei casi d&#x27;uso e dei requisiti con Var Group</title> 
+<meta charset='utf-8' /> 
+<meta content='TeX4ht (https://tug.org/tex4ht/)' name='generator' /> 
+<meta content='width=device-width,initial-scale=1' name='viewport' /> 
+<link href='index.css' rel='stylesheet' type='text/css' /> 
+<meta content='index.tex' name='src' /> 
+<link rel="stylesheet" href="../../../../../assets/css/documento.css" />
+</head><body>
+<!-- l. 71 --><p class='noindent'>
+                                                                                       
+                                                                                       
+</p>
+<div class='minipage'><!-- l. 76 --><p class='noindent'><img alt='PIC' height='143' src='../../../../../assets/images/LogoVerbali/UnipdLogoRosso.png' width='143' />                                   </p></div>         <div class='minipage'><img alt='PIC' height='143' src='../../../../../assets/images/LogoVerbali/BitCrusherTeamNero.png' width='143' />                                                   </div>
+<!-- l. 85 --><p class='noindent'><span class='cmbx-12x-x-120'>UNIVERSITÀ DEGLI STUDI DI PADOVA</span><br />
+<span class='cmr-12'>Corso di Laurea in Informatica</span><br />
+<span class='cmr-12'>Insegnamento di Ingegneria del Software</span><br />
+<span class='cmr-12'>Anno Accademico 2026/2027</span><br />
+<span class='cmbx-12x-x-207'>Verbale di Riunione</span><br />
+<span class='cmr-12x-x-120'>Riunione Esterna #4
+</span><span class='cmr-12'>con Var Group</span>
+</p>
+<div class='flushleft'>
+<!-- l. 102 --><p class='noindent'>
+ <span class='cmbx-12'>Gruppo: </span><span class='cmr-12'>Bit Crusher</span><br />
+<span class='cmbx-12'>Email: </span><span class='cmr-12'>bitcrusherteam@gmail.com</span><br />
+<span class='cmbx-12'>Versione: </span><span class='cmr-12'>v1.0.0</span><br />
+<span class='cmbx-12'>Data della riunione: </span><span class='cmr-12'>2026-12-03 e 2026-12-11</span><br />
+<span class='cmbx-12'>Data ultima modifica: </span><span class='cmr-12'>14 Dicembre 2026</span></p></div>
+                                                                                       
+                                                                                       
+<!-- l. 113 --><p class='noindent'>
+                                                                                       
+                                                                                       
+   
+</p>
+   <h3 class='likesectionHead' id='registro-delle-modifiche'><a id='x1-1000'></a>Registro delle Modifiche</h3>
+<div class='center'>
+<!-- l. 121 --><p class='noindent'>
+</p>
+                                                                                       
+                                                                                       
+ <table class='tabular' id='TBL-3'><colgroup id='TBL-3-1g'><col id='TBL-3-1' /></colgroup><colgroup id='TBL-3-2g'><col id='TBL-3-2' /></colgroup><colgroup id='TBL-3-3g'><col id='TBL-3-3' /></colgroup><colgroup id='TBL-3-4g'><col id='TBL-3-4' /></colgroup><colgroup id='TBL-3-5g'><col id='TBL-3-5' /></colgroup><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-1-1' style='white-space:nowrap; text-align:left;'> <span class='cmbx-10x-x-109'>Versione </span></td><td class='td11' id='TBL-3-1-2' style='white-space:nowrap; text-align:left;'> <span class='cmbx-10x-x-109'>Data       </span></td><td class='td11' id='TBL-3-1-3' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'><span class='cmbx-10x-x-109'>Autore</span>                </p></td><td class='td11' id='TBL-3-1-4' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'><span class='cmbx-10x-x-109'>Verificatore</span>          </p></td><td class='td11' id='TBL-3-1-5' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'><span class='cmbx-10x-x-109'>Descrizione</span> </p></td></tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-2-1' style='white-space:nowrap; text-align:left;'>
+ 1.0.0         </td><td class='td11' id='TBL-3-2-2' style='white-space:nowrap; text-align:left;'> 2026-12-16  </td><td class='td11' id='TBL-3-2-3' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'>Marco
+  Bollettin                 </p></td><td class='td11' id='TBL-3-2-4' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'>-                            </p></td><td class='td11' id='TBL-3-2-5' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'>Approvazione
+  per    il
+  rilascio. </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-3-1' style='white-space:nowrap; text-align:left;'>
+ 0.1.1         </td><td class='td11' id='TBL-3-3-2' style='white-space:nowrap; text-align:left;'> 2026-12-14  </td><td class='td11' id='TBL-3-3-3' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'>Antonio
+  Tufano                    </p></td><td class='td11' id='TBL-3-3-4' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'>Alex
+  Singh                      </p></td><td class='td11' id='TBL-3-3-5' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'>Modifica
+  delle
+  sezioni
+  sulla
+  settimana
+  di
+  retention;
+  la
+  inclusione
+  dell’intero
+  ciclo
+  per    il
+  primo
+  turno;
+  la
+  confidenzialità
+  invece
+  della
+  percentuale
+  di
+  campioni
+  in    R.
+  400;
+  risoluzione
+  della
+  contraddizione
+  nel
+  punto
+  5 ed 8;
+  specifica
+  dell’interpretazione
+  in   Rr.
+  333–334. </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-4-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-4-1' style='white-space:nowrap; text-align:left;'>
+ 0.1.0         </td><td class='td11' id='TBL-3-4-2' style='white-space:nowrap; text-align:left;'> 2026-12-12  </td><td class='td11' id='TBL-3-4-3' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'>Antonio
+  Tufano                    </p></td><td class='td11' id='TBL-3-4-4' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'>Alex
+  Singh                      </p></td><td class='td11' id='TBL-3-4-5' style='white-space:normal; text-align:left;'> <!-- l. 129 --><p class='noindent'>Prima
+  stesura
+  del
+  verbale,
+  unico
+  per  gli
+  incontri
+  del
+  2026-12-03
+  e    del
+  2026-12-11. </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr></table>                                                                        </div>
+<!-- l. 132 --><p class='noindent'>
+                                                                                       
+                                                                                       
+   
+</p>
+   <h3 class='likesectionHead' id='indice'><a id='x1-2000'></a>Indice</h3>
+   <div class='tableofcontents'>
+   <span class='sectionToc'>1 <a href='#informazioni-generali' id='QQ2-1-3'>Informazioni Generali</a></span>
+<br />   <span class='subsectionToc'>1.1 <a href='#incontro-del-' id='QQ2-1-4'>Incontro del 2026-12-03</a></span>
+<br />   <span class='subsectionToc'>1.2 <a href='#incontro-del-1' id='QQ2-1-5'>Incontro del 2026-12-11</a></span>
+<br />   <span class='sectionToc'>2 <a href='#ordine-del-giorno' id='QQ2-1-6'>Ordine del Giorno</a></span>
+<br />   <span class='sectionToc'>3 <a href='#resoconto-della-riunione' id='QQ2-1-7'>Resoconto della Riunione</a></span>
+<br />   <span class='subsectionToc'>3.1 <a href='#punto-casi-duso-lato-client-e-utente' id='QQ2-1-8'>Punto 1: Casi d’uso lato client e utente</a></span>
+<br />   <span class='subsectionToc'>3.2 <a href='#punto-casi-duso-lato-amministratore-di-litellm' id='QQ2-1-9'>Punto 2: Casi d’uso lato amministratore di LiteLLM</a></span>
+<br />   <span class='subsectionToc'>3.3 <a href='#punto-funzionamento-del-caching-semantico' id='QQ2-1-10'>Punto 3: Funzionamento del caching semantico</a></span>
+<br />   <span class='subsectionToc'>3.4 <a href='#punto-skill-tool-e-server-mcp' id='QQ2-1-11'>Punto 4: Skill, tool e server MCP</a></span>
+<br />   <span class='subsectionToc'>3.5 <a href='#punto-ricerca-sul-riuso-del-reasoning' id='QQ2-1-12'>Punto 5: Ricerca sul riuso del reasoning</a></span>
+<br />   <span class='subsectionToc'>3.6 <a href='#punto-formazione-e-organizzazione' id='QQ2-1-13'>Punto 6: Formazione e organizzazione</a></span>
+<br />   <span class='subsectionToc'>3.7 <a href='#punto-controllo-e-visibilita-delle-ottimizzazioni-per-lutente' id='QQ2-1-14'>Punto 7: Controllo e visibilità delle ottimizzazioni per l’utente</a></span>
+<br />   <span class='subsectionToc'>3.8 <a href='#punto-requisiti-prestazionali' id='QQ2-1-15'>Punto 8: Requisiti prestazionali</a></span>
+<br />   <span class='subsectionToc'>3.9 <a href='#punto-requisiti-di-qualita' id='QQ2-1-16'>Punto 9: Requisiti di qualità</a></span>
+<br />   <span class='subsectionToc'>3.10 <a href='#punto-ciclo-agentico-del-primo-turno-e-rischio-sul-budget' id='QQ2-1-17'>Punto 10: Ciclo agentico del primo turno e rischio sul budget</a></span>
+<br />   <span class='subsectionToc'>3.11 <a href='#punto-approvazione-dei-requisiti-e-prossimi-passi' id='QQ2-1-18'>Punto 11: Approvazione dei requisiti e prossimi passi</a></span>
+<br />   <span class='sectionToc'>4 <a href='#conclusioni' id='QQ2-1-19'>Conclusioni</a></span>
+<br />   <span class='sectionToc'>5 <a href='#firme-dei-rappresentanti-della-riunione' id='QQ2-1-21'>Firme dei Rappresentanti della Riunione</a></span>
+   </div>
+                                                                                       
+                                                                                       
+   
+   <h3 class='sectionHead' id='informazioni-generali'><span class='titlemark'>1   </span> <a id='x1-30001'></a>Informazioni Generali</h3>
+<!-- l. 141 --><p class='noindent'>Il  <a href='../../../../../glossario.html#gls-verbale' data-termine="Verbale" data-definizione="Documento che riporta in forma ufficiale lo svolgimento di una riunione: partecipanti, argomenti trattati, decisioni prese e azioni da svolgere. È interno se la riunione coinvolge solo i componenti del gruppo, esterno se coinvolge soggetti esterni come la proponente o il committente; il verbale esterno viene firmato dalla controparte.">verbale</a> raccoglie due incontri con l’azienda: la revisione dei casi d’uso del 2026-12-03 e lo  <a href='../../../../../glossario.html#gls-stand-up' data-termine="Stand-up" data-definizione="Riunione breve e periodica in cui i partecipanti si aggiornano a vicenda sullo stato del lavoro, sui passi successivi e sugli eventuali ostacoli. Il capitolato C6 prevede stand-up di allineamento di 30 minuti con il referente di Var Group.">stand-up</a>
+del 2026-12-11, che ha ripreso alcune decisioni del primo incontro e ha discusso i requisiti prestazionali
+e di qualità.
+   
+</p>
+   <h4 class='subsectionHead' id='incontro-del-'><span class='titlemark'>1.1   </span> <a id='x1-40001.1'></a>Incontro del 2026-12-03</h4>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Luogo/Piattaforma: </span>Riunione  <a href='../../../../../glossario.html#gls-microsoft-teams' data-termine="Microsoft Teams" data-definizione="Piattaforma di comunicazione e collaborazione di Microsoft, utilizzata dalla proponente Var Group per le riunioni esterne e le sessioni di formazione.">Microsoft Teams</a>
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Data: </span>2026-12-03
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Orario di inizio: </span>16:30
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Orario di fine: </span>17:45
+     </li>
+     <li class='itemize'> <a href='../../../../../glossario.html#gls-responsabile' data-termine="Responsabile" data-definizione="Ruolo che pianifica e coordina le attività del gruppo, gestisce risorse e rischi, mantiene i rapporti con l&#x27;esterno (committente e proponente) e approva i prodotti per il rilascio. Il costo orario previsto è di 30 €/h."><span class='cmbx-10x-x-109'>Responsabile</span></a><span class='cmbx-10x-x-109'>: </span>Marco Bollettin
+     </li>
+     <li class='itemize'> <a href='../../../../../glossario.html#gls-scriba' data-termine="Scriba" data-definizione="Componente del gruppo incaricato di prendere nota di quanto discusso durante una riunione e di redigerne il verbale."><span class='cmbx-10x-x-109'>Scriba</span></a><span class='cmbx-10x-x-109'>: </span>Pietro Leonardo Acampora</li></ul>
+<!-- l. 155 --><p class='noindent'><span class='cmbx-10x-x-109'>Partecipanti presenti:</span> </p>
+<div class='center'>
+<!-- l. 156 --><p class='noindent'>
+</p>
+ <table class='tabular' id='TBL-7'><colgroup id='TBL-7-1g'><col id='TBL-7-1' /></colgroup><colgroup id='TBL-7-2g'><col id='TBL-7-2' /></colgroup><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-1-1' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'><span class='cmbx-10x-x-109'>Nome e Cognome</span>                                       </p></td><td class='td11' id='TBL-7-1-2' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'><span class='cmbx-10x-x-109'>Matricola</span>  </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-2-1' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>Alex Singh                                                          </p></td><td class='td11' id='TBL-7-2-2' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>2148621       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-3-1' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>Antonio Tufano                                                    </p></td><td class='td11' id='TBL-7-3-2' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>2137972       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-4-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-4-1' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>Marco Bollettin                                                    </p></td><td class='td11' id='TBL-7-4-2' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>2147955       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-5-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-5-1' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>Pietro Leonardo Acampora                                     </p></td><td class='td11' id='TBL-7-5-2' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>2146762       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-6-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-6-1' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>Riccardo Pozzato                                                  </p></td><td class='td11' id='TBL-7-6-2' style='white-space:normal; text-align:left;'> <!-- l. 166 --><p class='noindent'>2147988       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr></table>                                 </div>
+<!-- l. 170 --><p class='indent'>   <span class='cmbx-10x-x-109'>Partecipanti assenti:</span> </p>
+                                                                                       
+                                                                                       
+<div class='center'>
+<!-- l. 171 --><p class='noindent'>
+</p>
+ <table class='tabular' id='TBL-11'><colgroup id='TBL-11-1g'><col id='TBL-11-1' /></colgroup><colgroup id='TBL-11-2g'><col id='TBL-11-2' /></colgroup><tr class='hline'><td></td><td></td></tr><tr id='TBL-11-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-11-1-1' style='white-space:normal; text-align:left;'> <!-- l. 178 --><p class='noindent'><span class='cmbx-10x-x-109'>Nome e Cognome</span>                                       </p></td><td class='td11' id='TBL-11-1-2' style='white-space:normal; text-align:left;'> <!-- l. 178 --><p class='noindent'><span class='cmbx-10x-x-109'>Matricola</span>  </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-11-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-11-2-1' style='white-space:normal; text-align:left;'> <!-- l. 178 --><p class='noindent'>Alexandru Mitu                                                    </p></td><td class='td11' id='TBL-11-2-2' style='white-space:normal; text-align:left;'> <!-- l. 178 --><p class='noindent'>2101083       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-11-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-11-3-1' style='white-space:normal; text-align:left;'> <!-- l. 178 --><p class='noindent'>Erik Giuliano                                                       </p></td><td class='td11' id='TBL-11-3-2' style='white-space:normal; text-align:left;'> <!-- l. 178 --><p class='noindent'>2138012       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr></table>                                 </div>
+<!-- l. 182 --><p class='indent'>   <span class='cmbx-10x-x-109'>Partecipanti per l’azienda:</span> </p>
+<div class='center'>
+<!-- l. 183 --><p class='noindent'>
+</p>
+ <table class='tabular' id='TBL-14'><colgroup id='TBL-14-1g'><col id='TBL-14-1' /></colgroup><tr class='hline'><td></td></tr><tr id='TBL-14-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-14-1-1' style='white-space:normal; text-align:left;'> <!-- l. 191 --><p class='noindent'><span class='cmbx-10x-x-109'>Nome e Cognome</span>                                                                 </p></td>
+</tr><tr class='hline'><td></td></tr><tr id='TBL-14-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-14-2-1' style='white-space:normal; text-align:left;'> <!-- l. 191 --><p class='noindent'>Alessio Borgheresi                                                                              </p></td>
+</tr><tr class='hline'><td></td></tr><tr id='TBL-14-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-14-3-1' style='white-space:normal; text-align:left;'> <!-- l. 191 --><p class='noindent'>Laura Ferretti                                                                                    </p></td>
+</tr><tr class='hline'><td></td></tr><tr id='TBL-14-4-' style='vertical-align:baseline;'><td class='td11' id='TBL-14-4-1' style='white-space:normal; text-align:left;'> <!-- l. 191 --><p class='noindent'>Federico Pivetta                                                                                 </p></td>
+</tr><tr class='hline'><td></td></tr></table>            </div>
+   
+   <h4 class='subsectionHead' id='incontro-del-1'><span class='titlemark'>1.2   </span> <a id='x1-50001.2'></a>Incontro del 2026-12-11</h4>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Luogo/Piattaforma: </span>Riunione Microsoft Teams
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Data: </span>2026-12-11
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Orario di inizio: </span>17:10
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Orario di fine: </span>17:30
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Responsabile: </span>Marco Bollettin
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Scriba: </span>Antonio Tufano</li></ul>
+<!-- l. 206 --><p class='noindent'><span class='cmbx-10x-x-109'>Partecipanti presenti:</span> </p>
+<div class='center'>
+<!-- l. 207 --><p class='noindent'>
+                                                                                       
+                                                                                       
+</p>
+ <table class='tabular' id='TBL-18'><colgroup id='TBL-18-1g'><col id='TBL-18-1' /></colgroup><colgroup id='TBL-18-2g'><col id='TBL-18-2' /></colgroup><tr class='hline'><td></td><td></td></tr><tr id='TBL-18-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-18-1-1' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'><span class='cmbx-10x-x-109'>Nome e Cognome</span>                                       </p></td><td class='td11' id='TBL-18-1-2' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'><span class='cmbx-10x-x-109'>Matricola</span>  </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-18-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-18-2-1' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>Alex Singh                                                          </p></td><td class='td11' id='TBL-18-2-2' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>2148621       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-18-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-18-3-1' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>Antonio Tufano                                                    </p></td><td class='td11' id='TBL-18-3-2' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>2137972       </p></td></tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-18-4-' style='vertical-align:baseline;'><td class='td11' id='TBL-18-4-1' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>Marco Bollettin </p></td><td class='td11' id='TBL-18-4-2' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>2147955 </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-18-5-' style='vertical-align:baseline;'><td class='td11' id='TBL-18-5-1' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>Pietro Leonardo Acampora                                     </p></td><td class='td11' id='TBL-18-5-2' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>2146762       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-18-6-' style='vertical-align:baseline;'><td class='td11' id='TBL-18-6-1' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>Riccardo Pozzato                                                  </p></td><td class='td11' id='TBL-18-6-2' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>2147988       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-18-7-' style='vertical-align:baseline;'><td class='td11' id='TBL-18-7-1' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>Erik Giuliano                                                       </p></td><td class='td11' id='TBL-18-7-2' style='white-space:normal; text-align:left;'> <!-- l. 218 --><p class='noindent'>2138012       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr></table>                                 </div>
+<!-- l. 222 --><p class='indent'>   <span class='cmbx-10x-x-109'>Partecipanti assenti:</span> </p>
+<div class='center'>
+<!-- l. 223 --><p class='noindent'>
+</p>
+ <table class='tabular' id='TBL-22'><colgroup id='TBL-22-1g'><col id='TBL-22-1' /></colgroup><colgroup id='TBL-22-2g'><col id='TBL-22-2' /></colgroup><tr class='hline'><td></td><td></td></tr><tr id='TBL-22-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-22-1-1' style='white-space:normal; text-align:left;'> <!-- l. 228 --><p class='noindent'>Alexandru Mitu                                                   </p></td><td class='td11' id='TBL-22-1-2' style='white-space:normal; text-align:left;'> <!-- l. 228 --><p class='noindent'>2101083       </p></td>
+</tr><tr class='hline'><td></td><td></td></tr></table>                                 </div>
+<!-- l. 232 --><p class='indent'>   <span class='cmbx-10x-x-109'>Partecipanti per l’azienda:</span> </p>
+<div class='center'>
+<!-- l. 233 --><p class='noindent'>
+</p>
+ <table class='tabular' id='TBL-25'><colgroup id='TBL-25-1g'><col id='TBL-25-1' /></colgroup><tr class='hline'><td></td></tr><tr id='TBL-25-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-25-1-1' style='white-space:normal; text-align:left;'> <!-- l. 243 --><p class='noindent'><span class='cmbx-10x-x-109'>Nome e Cognome</span>                                                                 </p></td>
+</tr><tr class='hline'><td></td></tr><tr id='TBL-25-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-25-2-1' style='white-space:normal; text-align:left;'> <!-- l. 243 --><p class='noindent'>Alessio Borgheresi                                                                              </p></td>
+</tr><tr class='hline'><td></td></tr><tr id='TBL-25-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-25-3-1' style='white-space:normal; text-align:left;'> <!-- l. 243 --><p class='noindent'>Michele Massaro                                                                                 </p></td>
+</tr><tr class='hline'><td></td></tr><tr id='TBL-25-4-' style='vertical-align:baseline;'><td class='td11' id='TBL-25-4-1' style='white-space:normal; text-align:left;'> <!-- l. 243 --><p class='noindent'>Laura Ferretti                                                                                    </p></td>
+</tr><tr class='hline'><td></td></tr><tr id='TBL-25-5-' style='vertical-align:baseline;'><td class='td11' id='TBL-25-5-1' style='white-space:normal; text-align:left;'> <!-- l. 243 --><p class='noindent'>Federico Pivetta                                                                                 </p></td>
+</tr><tr class='hline'><td></td></tr></table>            </div>
+   
+   <h3 class='sectionHead' id='ordine-del-giorno'><span class='titlemark'>2   </span> <a id='x1-60002'></a>Ordine del Giorno</h3>
+<!-- l. 252 --><p class='noindent'>Incontro del 2026-12-03:
+     </p><ol class='enumerate1'>
+<li class='enumerate' id='x1-6002x1'>Casi d’uso lato client e utente (UC-01 – UC-06)
+     </li>
+<li class='enumerate' id='x1-6004x2'>Casi d’uso lato  <a href='../../../../../glossario.html#gls-amministratore' data-termine="Amministratore" data-definizione="Ruolo di progetto responsabile dell&#x27;ambiente di lavoro: sceglie, configura e mantiene gli strumenti a supporto dei processi (repository, sistemi di tracciamento delle attività, pipeline di CI, ambienti containerizzati) e gestisce la configurazione e il versionamento dei prodotti. Il costo orario previsto è di 20 €/h.">amministratore</a> di  <a href='../../../../../glossario.html#gls-litellm' data-termine="LiteLLM" data-definizione="Proxy open source che offre un&#x27;interfaccia unica, compatibile con le API di OpenAI, per accedere ai modelli di numerosi provider, occupandosi dell&#x27;instradamento delle richieste, della gestione delle API key e del tracciamento dei consumi. È già in produzione presso Var Group e il capitolato C6 ne richiede l&#x27;estensione.">LiteLLM</a> (UC-07 – UC-20)
+     </li>
+<li class='enumerate' id='x1-6006x3'>Funzionamento del   <a href='../../../../../glossario.html#gls-caching-semantico' data-termine="Caching semantico" data-definizione="Tecnica di caching che riconosce come equivalenti richieste formulate in modo diverso ma con lo stesso significato, confrontandone gli embedding tramite una misura di similarità anziché richiedere l&#x27;uguaglianza esatta del testo. È uno dei due componenti originali richiesti dal capitolato C6.">caching semantico</a>: percorso della richiesta, ambiti di condivisione,
+     riconoscimento di equivalenza
+     </li>
+<li class='enumerate' id='x1-6008x4'>Skill, tool e server MCP
+                                                                                       
+                                                                                       
+     </li>
+<li class='enumerate' id='x1-6010x5'>Ricerca sul riuso del reasoning dell’agente
+     </li>
+<li class='enumerate' id='x1-6012x6'>Formazione e organizzazione</li></ol>
+<!-- l. 262 --><p class='indent'>   Incontro del 2026-12-11:
+     </p><ol class='enumerate1'>
+<li class='enumerate' id='x1-6014x7'>Controllo e visibilità delle ottimizzazioni per l’utente
+     </li>
+<li class='enumerate' id='x1-6016x8'>Requisiti prestazionali
+     </li>
+<li class='enumerate' id='x1-6018x9'>Requisiti di qualità
+     </li>
+<li class='enumerate' id='x1-6020x10'>Ciclo agentico del primo turno e rischio sul  <a href='../../../../../glossario.html#gls-budget' data-termine="Budget" data-definizione="Somma di denaro stanziata per un determinato scopo in un arco di tempo. Nel capitolato C6 il servizio FinOps deve consentire di definire budget di spesa per team, progetto e utente e di monitorarne il rispetto.">budget</a>
+     </li>
+<li class='enumerate' id='x1-6022x11'> <a href='../../../../../glossario.html#gls-approvazione' data-termine="Approvazione" data-definizione="Atto formale con cui il Responsabile dichiara un prodotto, già verificato, idoneo al rilascio. Secondo il way of working del gruppo non costituisce una forma di corroborazione e non richiede a sua volta verifica.">Approvazione</a> dei requisiti e prossimi passi</li></ol>
+   
+   <h3 class='sectionHead' id='resoconto-della-riunione'><span class='titlemark'>3   </span> <a id='x1-70003'></a>Resoconto della Riunione</h3>
+<!-- l. 278 --><p class='noindent'>Nel primo incontro il gruppo ha presentato sul proprio sito i casi d’uso del sistema di caching
+semantico integrato in LiteLLM, ciascuno con la propria scheda e con i diagrammi. Gli attori
+individuati sono il client Claude, che agisce per conto dell’utente, l’amministratore di LiteLLM e
+il  <a href='../../../../../glossario.html#gls-provider' data-termine="Provider" data-definizione="Fornitore di un servizio. Nel contesto del capitolato C6 indica le aziende che offrono l&#x27;accesso a modelli di IA tramite API. Un provider gestito offre tali modelli tramite infrastrutture enterprise che garantiscono conformità normativa e riservatezza dei dati.">provider</a> Anthropic, attore esterno. L’azienda ha accettato la maggior parte dei casi
+d’uso e ne ha indicati alcuni da modificare. Ha ribadito la priorità: una  <a href='../../../../../glossario.html#gls-cache' data-termine="Cache" data-definizione="Memoria di appoggio che conserva i risultati di operazioni già eseguite per restituirli rapidamente quando vengono richiesti di nuovo, evitando di ripetere l&#x27;operazione. Una cache tradizionale restituisce un risultato solo se la richiesta è identica a una già memorizzata.">cache</a> che si attivi
+quando deve e che faccia risparmiare; le funzionalità accessorie possono partire in una forma
+semplice.
+</p><!-- l. 280 --><p class='indent'>   Il secondo incontro, più breve, è stato un allineamento sullo stato dell’analisi dei requisiti, ormai
+quasi conclusa. Ha rivisto la decisione sul controllo dell’utente presa nel primo incontro e ha fissato i
+valori dei requisiti prestazionali e di qualità.
+   
+                                                                                       
+                                                                                       
+</p>
+   <h4 class='subsectionHead' id='punto-casi-duso-lato-client-e-utente'><span class='titlemark'>3.1   </span> <a id='x1-80003.1'></a>Punto 1: Casi d’uso lato client e utente</h4>
+<!-- l. 284 --><p class='noindent'><span class='cmbx-10x-x-109'>UC-01, ottenere la risposta a una richiesta di primo turno. </span>Il gruppo ha illustrato il caso nel
+dettaglio: </p>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='cmbx-10x-x-109'>precondizioni: </span>il client invia le richieste al sistema; l’utente è registrato in LiteLLM con
+     una chiave e appartiene a un team;
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>trigger: </span>il client invia una richiesta di primo turno;
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>postcondizioni: </span>il client riceve la risposta, oppure un errore con la causa; il costo sostenuto
+     o evitato è attribuito a utente e team; se la richiesta era ammessa e il provider ha risposto,
+     la risposta diventa riusabile fino alla scadenza;
+     </li>
+     <li class='itemize'>se la cache non riesce a decidere, il sistema prosegue come se non esistesse un elemento
+     riusabile.</li></ul>
+<!-- l. 292 --><p class='indent'>   <span class='cmbx-10x-x-109'>UC-02 e UC-03, impostare il riuso e la conservazione per le proprie richieste. </span>Il gruppo
+ha proposto di intercettare in LiteLLM una stringa riconoscibile, invocata tramite una skill, per
+mostrare all’utente l’impostazione scelta e quella effettiva e permettergli di cambiarla per le richieste
+successive. Se l’amministratore ha disattivato la conservazione per l’utente o per il suo team,
+il sistema lo indica. Nella parte finale dell’incontro l’azienda si è però detta contraria a
+lasciare all’utente il controllo delle ottimizzazioni: l’utente le “subisce” e ne beneficia, perché
+</p>
+     <ul class='itemize1'>
+     <li class='itemize'>se funzionano male, sono i data analyst a spegnerle o a modificarle;
+     </li>
+     <li class='itemize'>se gli utenti le disattivano, non si raccolgono i dati per migliorarle.</li></ul>
+<!-- l. 297 --><p class='noindent'>La decisione è stata rivista nell’incontro del 2026-12-11 (Punto 7).
+</p><!-- l. 299 --><p class='indent'>   <span class='cmbx-10x-x-109'>UC-04 e UC-05, consultare ed eliminare i propri elementi conservati. </span>L’utente vede
+l’elenco, apre la risposta e può cancellare una voce. Per l’azienda sono casi minori, da considerare
+opzionali, perché il controllo spetta soprattutto all’amministratore.
+</p><!-- l. 301 --><p class='indent'>   <span class='cmbx-10x-x-109'>UC-06, ottenere una nuova generazione al posto di una risposta riusata. </span>Il caso è stato
+presentato senza un esito esplicito. Nel verbale precedente la rigenerazione era stata indicata come
+sviluppo futuro ( <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf#nameddest=V3D10'>V3D10</a>).
+   
+                                                                                       
+                                                                                       
+</p>
+   <h4 class='subsectionHead' id='punto-casi-duso-lato-amministratore-di-litellm'><span class='titlemark'>3.2   </span> <a id='x1-90003.2'></a>Punto 2: Casi d’uso lato amministratore di LiteLLM</h4>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Riuso e conservazione per team o utente (UC-07, UC-08) </span>e <span class='cmbx-10x-x-109'>ambito globale per
+     gli elementi di un team (UC-09)</span>: presentati senza osservazioni. Riuso e conservazione
+     restano due impostazioni distinte; conta l’impostazione effettiva, che tiene conto delle scelte
+     dell’amministratore.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Retention predefinita (UC-10)</span>: approvata la granularità per team, oltre al valore
+     valido per tutti i team.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Consultare gli elementi conservati e farli scadere (UC-11, UC-12)</span>: presentati.
+     Sull’accesso  dell’amministratore  ai  dati  le  posizioni  non  coincidono.  Per  l’azienda
+     l’amministratore deve poter accedere a tutto, anche per gestire incidenti di sicurezza,
+     e  possibilmente  agire  sulle  singole  voci.  Il  gruppo  ritiene  che  non  debba  consultare
+     liberamente le richieste sensibili e che, nei casi estremi, possa cancellare l’intera cache di
+     un utente. Il punto resta aperto.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Prolungare  la  retention  (UC-13)</span>:  approvato,  per  tenere  riusabili  più  a  lungo  gli
+     elementi ancora corretti.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Lettore  in  ombra  (UC-14,  UC-15)</span>:  approvato  come  fase  precedente  al   <a href='../../../../../glossario.html#gls-deploy' data-termine="Deploy" data-definizione="Insieme delle operazioni con cui un software viene installato, configurato e reso operativo in un ambiente di esecuzione, ad esempio un server o un servizio cloud.">deploy</a>.
+     Le  richieste  attivano  la  cache  entro  il  limite  di    <a href='../../../../../glossario.html#gls-latenza' data-termine="Latenza" data-definizione="Tempo che intercorre tra l&#x27;invio di una richiesta e la ricezione della relativa risposta. Una risposta servita dalla cache ha una latenza molto inferiore rispetto a una generata dal modello.">latenza</a>,  ma  nulla  viene  riusato;
+     quando  <a href='../../../../../glossario.html#gls-precision-e-recall' data-termine="Precision e recall" data-definizione="Metriche di valutazione di un sistema di classificazione o di ricerca. La precision è la frazione dei risultati restituiti che sono corretti; la recall è la frazione dei risultati corretti esistenti che il sistema riesce effettivamente a restituire. Nel caching semantico una precision bassa corrisponde a un elevato numero di falsi hit.">precision e recall</a> sono buoni si attiva il riuso. I giudizi dell’amministratore sulle
+     coppie registrate stimano la correttezza e possono ampliare il  <a href='../../../../../glossario.html#gls-dataset' data-termine="Dataset" data-definizione="Insieme strutturato di dati raccolti per uno scopo specifico, ad esempio per addestrare, calibrare o valutare un modello. Nel contesto del capitolato C6 è costituito da coppie di domande etichettate come equivalenti o non equivalenti.">dataset</a> per addestrare il
+     classificatore.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Compromesso  tra  costo  evitato  e  correttezza  (UC-16)</span>:  presentato;  il  valore
+     predefinito sta sul punto della curva che massimizza entrambi ed è modificabile.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Costi e risparmio (UC-17)</span>: presentato; speso ed evitato per utente, per team e in
+     totale.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Efficacia del riuso (UC-18)</span>: accettato come statistiche. L’azienda chiede  <a href='../../../../../glossario.html#gls-dashboard' data-termine="Dashboard" data-definizione="Interfaccia grafica, detta anche cruscotto, che presenta in un&#x27;unica vista, tramite grafici e indicatori, le informazioni principali su un sistema o un fenomeno. Nel capitolato C6 la dashboard FinOps mostra consumi, costi, risparmi e previsioni di spesa.">dashboard</a>
+     pronte solo per le informazioni che portano a un’azione; il resto può essere una  <a href='../../../../../glossario.html#gls-query' data-termine="Query" data-definizione="Richiesta di informazioni rivolta a un sistema; nel contesto del capitolato C6 indica la domanda o la richiesta inviata a un LLM.">query</a> ad
+     hoc del data analyst, purché i dati registrati permettano di rispondere. Il gruppo osserva
+     che le statistiche del lettore in ombra aiutano a trovare i team che generano molto ma
+     riusano poco.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Budget (UC-19)</span>: da rivedere. Il blocco avviene solo a budget esaurito. Il portale aziendale
+     gestisce già i budget, impostati dai circle lead per team e per utente; gli utenti non accedono
+     a LiteLLM e vedono speso e residuo dal portale, che usa le   <a href='../../../../../glossario.html#gls-api' data-termine="API" data-definizione="Insieme di regole, operazioni e formati di dati attraverso cui un componente software espone le proprie funzionalità ad altri programmi. Nel contesto del capitolato C6 i modelli di IA vengono utilizzati come servizio tramite API, pagando in base ai token elaborati.">API</a>. Manca l’alerting: va
+     verificato se LiteLLM invia già delle mail e, in quel caso, va usato quel meccanismo.
+     Il gruppo ha ipotizzato una soglia globale, ad esempio l’80%, con una mail all’utente,
+     disattivabile. Le richieste di aumento del budget non passano dal sistema: si fanno con una
+     mail diretta.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Previsione di spesa (UC-20)</span>: approvata, con la stima del mese in corso per team e in
+     totale.</li></ul>
+   
+   <h4 class='subsectionHead' id='punto-funzionamento-del-caching-semantico'><span class='titlemark'>3.3   </span> <a id='x1-100003.3'></a>Punto 3: Funzionamento del caching semantico</h4>
+<!-- l. 320 --><p class='noindent'>La cache è un processo di supporto interno e deve integrarsi nel sistema esistente senza intralciarlo. Il
+percorso di una richiesta è:
+     </p><ol class='enumerate1'>
+<li class='enumerate' id='x1-10002x1'>l’utente invia la richiesta al client Claude;
+     </li>
+<li class='enumerate' id='x1-10004x2'>la richiesta passa per LiteLLM, che interroga il modulo di caching tramite gli  <a href='../../../../../glossario.html#gls-endpoint' data-termine="Endpoint" data-definizione="Indirizzo, tipicamente un URL, attraverso cui un servizio espone una specifica operazione delle proprie API.">endpoint</a>
+     che espone;
+     </li>
+<li class='enumerate' id='x1-10006x3'>se non c’è una risposta riusabile, LiteLLM chiama Anthropic;
+     </li>
+<li class='enumerate' id='x1-10008x4'>il modulo di caching registra nella parte  <a href='../../../../../glossario.html#gls-finops' data-termine="FinOps" data-definizione="Disciplina che unisce finanza, tecnologia e gestione aziendale con l&#x27;obiettivo di rendere visibili, attribuibili e controllabili i costi dei servizi cloud e, nel contesto del capitolato C6, dei servizi di Intelligenza Artificiale. Il servizio FinOps richiesto aggrega i consumi per team, progetto e utente, calcola il risparmio prodotto dalla cache, gestisce budget e alert e prevede la spesa mensile.">FinOps</a> i costi sostenuti o evitati.</li></ol>
+<!-- l. 327 --><p class='noindent'>Altri punti chiariti: </p>
+                                                                                       
+                                                                                       
+     <ul class='itemize1'>
+     <li class='itemize'><span class='cmbx-10x-x-109'>ambiti di condivisione: </span>un utente può riusare i propri elementi, quelli del suo team
+     e quelli della rete globale, mai quelli di un altro utente. Il livello progetto previsto dal
+     <a href='../../../../../glossario.html#gls-capitolato' data-termine="Capitolato" data-definizione="Documento con cui un&#x27;azienda proponente descrive il prodotto che desidera far realizzare, specificandone obiettivi, requisiti, vincoli e tecnologie consigliate. Nel progetto didattico i gruppi si candidano per l&#x27;aggiudicazione di uno dei capitolati presentati (C0–C9).">capitolato</a> per ora non si gestisce: eventualmente un progetto si tratta come un team;
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>riconoscimento di equivalenza: </span>una prima fase di  <a href='../../../../../glossario.html#gls-recall' data-termine="Recall" data-definizione="Vedi precision-e-recallPrecision e recall.">recall</a> cerca per similarità tra gli
+     elementi conservati (top K, con 100 come valore predefinito); una seconda fase raffina tra i
+     candidati (top 3); la decisione combina i punteggi di un  <a href='../../../../../glossario.html#gls-bi-encoder' data-termine="Bi-encoder" data-definizione="Architettura di modello neurale che trasforma separatamente due testi in due embedding, la cui somiglianza viene poi calcolata con una misura di similarità (ad esempio la similarità del coseno). È veloce e adatto alla ricerca su grandi quantità di dati, poiché gli embedding possono essere calcolati in anticipo, ma è meno preciso di un cross-encoderCross-encoder.">bi-encoder</a> e di un  <a href='../../../../../glossario.html#gls-cross-encoder' data-termine="Cross-encoder" data-definizione="Architettura di modello neurale che riceve in ingresso contemporaneamente una coppia di testi e ne stima direttamente il grado di equivalenza. È più accurato di un bi-encoderBi-encoder ma anche più costoso, per cui viene tipicamente utilizzato per verificare un numero ridotto di candidati già selezionati.">cross-encoder</a>
+     e la  <a href='../../../../../glossario.html#gls-similarita-del-coseno' data-termine="Similarità del coseno" data-definizione="Misura della somiglianza tra due vettori, pari al coseno dell&#x27;angolo che formano: si calcola come prodotto scalare dei due vettori diviso il prodotto delle loro norme e assume valori compresi tra $-1$ e $1$, dove valori prossimi a $1$ indicano vettori orientati nella stessa direzione. Applicata agli embedding, stima la vicinanza semantica di due testi.">similarità del coseno</a> con una regressione logistica, con una soglia legata a precision
+     e recall.
+     </li>
+     <li class='itemize'>una risposta riusata è segnalata come proveniente dalla cache e non interpella il provider;
+     un gating valuta se una risposta si può conservare;
+     </li>
+     <li class='itemize'>per l’archiviazione si ipotizzano database in memoria,  <a href='../../../../../glossario.html#gls-redis' data-termine="Redis" data-definizione="Database open source che conserva i dati in memoria principale sotto forma di coppie chiave-valore; è molto usato come cache per la sua velocità e supporta la scadenza automatica dei dati (vedi ttlTTL).">Redis</a> o  <a href='../../../../../glossario.html#gls-qdrant' data-termine="Qdrant" data-definizione="Database vettoriale open source, ottimizzato per la memorizzazione di embedding e la ricerca per similarità (vedi vector-storeVector store).">Qdrant</a>;
+     </li>
+     <li class='itemize'>le  richieste  non  permanenti  scadono  entro  una  settimana,  l’affermazione  dichiarata
+     sovrascrive la V3D3;
+     </li>
+     <li class='itemize'>se la cache si guasta o supera la latenza consentita, la richiesta prosegue verso il provider.</li></ul>
+   
+   <h4 class='subsectionHead' id='punto-skill-tool-e-server-mcp'><span class='titlemark'>3.4   </span> <a id='x1-110003.4'></a>Punto 4: Skill, tool e server MCP</h4>
+     <ul class='itemize1'>
+     <li class='itemize'>L’azienda non ha un server MCP interno per LiteLLM, che non si raggiunge via MCP; usa
+     server MCP per servizi esterni, come Outlook, Teams e Canva.
+     </li>
+     <li class='itemize'>Le skill vengono distribuite a tutti gli utenti tramite un registro di skill; un server MCP
+     espone funzioni richiamabili dall’agente, non skill. Interpretazione: l’agente non decide la
+     cache per la singola richiesta, lo fa il back-end, le impostazioni cambiano solo se l’utente
+     lo chiede esplicitamente.
+                                                                                       
+                                                                                       
+     </li>
+     <li class='itemize'>Per le impostazioni della cache <span class='cmbx-10x-x-109'>basta una skill</span>: l’operazione è deterministica e la esegue
+     il back-end, che riconosce l’invocazione. Un server MCP non serve.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Non deve essere l’agente a decidere </span>se attivare la cache.</li></ul>
+   
+   <h4 class='subsectionHead' id='punto-ricerca-sul-riuso-del-reasoning'><span class='titlemark'>3.5   </span> <a id='x1-120003.5'></a>Punto 5: Ricerca sul riuso del reasoning</h4>
+<!-- l. 348 --><p class='noindent'>Il gruppo ha presentato un sistema per riusare i passi di ragionamento dell’agente quando la risposta
+non è in cache, individuato nella letteratura <span class='cmti-10x-x-109'>Agentic Plan Caching (APC), Stanford</span>. Il funzionamento
+è il seguente:
+     </p><ol class='enumerate1'>
+<li class='enumerate' id='x1-12002x1'>il registro parte quasi vuoto e richiede un periodo di warm-up con molti miss;
+     </li>
+<li class='enumerate' id='x1-12004x2'>a ogni  <a href='../../../../../glossario.html#gls-embedding' data-termine="Embedding" data-definizione="Rappresentazione di un testo (o di un altro dato) come vettore di numeri reali, prodotta da un modello di Machine Learning in modo che testi di significato simile corrispondano a vettori vicini nello spazio. È alla base del caching semantico.">embedding</a> si associa un dato strutturato, ad esempio in  <a href='../../../../../glossario.html#gls-json' data-termine="JSON" data-definizione="Formato testuale leggero e leggibile per la rappresentazione e lo scambio di dati strutturati, basato su coppie chiave-valore e liste; è il formato più diffuso nelle API REST.">JSON</a>, con i passi svolti;
+     i passi formano i nodi di un grafo decisionale;
+     </li>
+<li class='enumerate' id='x1-12006x3'>bi-encoder,  cross-encoder,  similarità  del  coseno  e  regressione  logistica  scelgono  i  nodi
+     pertinenti;
+     </li>
+<li class='enumerate' id='x1-12008x4'>la lista dei passi con i loro output viene accodata alla domanda dell’utente e l’agente riparte
+     dal passo successivo.</li></ol>
+<!-- l. 355 --><p class='noindent'>Secondo le verifiche riferite dal gruppo il risparmio di  <a href='../../../../../glossario.html#gls-token' data-termine="Token" data-definizione="Unità minima di testo (una parola, una parte di parola o un segno di punteggiatura) in cui un LLM scompone il testo in ingresso e in uscita; in media un token corrisponde a circa tre quarti di parola. Il costo di utilizzo dei modelli tramite API è calcolato in base al numero di token elaborati.">token</a> è elevato (”Cost-Efficient Serving of  <a href='../../../../../glossario.html#gls-llm' data-termine="LLM" data-definizione="Modello di Machine Learning di grandi dimensioni, addestrato su enormi quantità di testo, in grado di comprendere e generare linguaggio naturale. Elabora il testo sotto forma di token.">LLM</a>
+Agents via Test-Time Plan Caching”, paper: arXiv:2506.14852, da misurare nel  <a href='../../../../../glossario.html#gls-poc' data-termine="PoC" data-definizione="Prototipo o esperimento di portata limitata, realizzato per dimostrare la fattibilità tecnica di un&#x27;idea o di una tecnologia prima di investire nell&#x27;implementazione completa. Il capitolato C6 richiede un PoC di fattibilità prima dell&#x27;implementazione, che il gruppo prevede di realizzare prima della RTB.">PoC</a>).
+_________________________________________La costruzione del percorso non usa un LLM, i modelli di  <a href='../../../../../glossario.html#gls-machine-learning' data-termine="Machine Learning" data-definizione="Apprendimento automatico: branca dell&#x27;Intelligenza Artificiale che studia algoritmi in grado di apprendere dai dati, migliorando le proprie prestazioni in un compito senza essere stati programmati esplicitamente per esso.">machine learning</a> sono piccoli e si ipotizza
+che girino anche su CPU (da verificare nel PoC), e il reasoning dell’agente non viene modificato: si
+agisce solo sul  <a href='../../../../../glossario.html#gls-prompt' data-termine="Prompt" data-definizione="Testo o istruzione fornita in ingresso a un modello di IA generativa per ottenerne una risposta. Il system prompt è l&#x27;insieme di istruzioni preliminari, generalmente non visibili all&#x27;utente, che definisce il comportamento del modello per un&#x27;intera conversazione.">prompt</a>. Per il riuso delle chiamate ai tool potrebbe servire un approccio
+diverso.
+</p><!-- l. 357 --><p class='indent'>   L’azienda lo ritiene un buon punto di partenza, da testare, e invita a continuare la ricerca. Alcune
+implementazioni di riferimento sono in  <a href='../../../../../glossario.html#gls-repository' data-termine="Repository" data-definizione="Archivio, gestito da un sistema di controllo di versione, che contiene i file di un progetto e la cronologia completa delle loro modifiche.">repository</a> private, ma esiste documentazione sufficiente a
+ricostruirle. Il gruppo propone di portarlo già nel PoC; si lavorerà in un ambiente  <a href='../../../../../glossario.html#gls-docker' data-termine="Docker" data-definizione="Piattaforma open source per creare, distribuire ed eseguire applicazioni all&#x27;interno di container.">Docker</a> che il
+gruppo può definire.
+   
+                                                                                       
+                                                                                       
+</p>
+   <h4 class='subsectionHead' id='punto-formazione-e-organizzazione'><span class='titlemark'>3.6   </span> <a id='x1-130003.6'></a>Punto 6: Formazione e organizzazione</h4>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='cmbx-10x-x-109'>LiteLLM: </span>la formazione è già stata svolta con l’altro gruppo; l’azienda condivide la
+     registrazione.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Embedding dei prompt: </span>formazione in programma giovedì 2026-12-10, con invito da
+     parte dell’azienda e registrazione per chi non partecipa.
+     </li>
+     <li class='itemize'> <a href='../../../../../glossario.html#gls-react' data-termine="React" data-definizione="Libreria JavaScript open source per la realizzazione di interfacce utente basate su componenti."><span class='cmbx-10x-x-109'>React</span></a> <span class='cmbx-10x-x-109'>per il  </span><a href='../../../../../glossario.html#gls-frontend' data-termine="Frontend" data-definizione="Parte di un sistema software con cui l&#x27;utente interagisce direttamente, ovvero l&#x27;interfaccia grafica. Si contrappone al backendBackend."><span class='cmbx-10x-x-109'>frontend</span></a><span class='cmbx-10x-x-109'>: </span>non la tengono i referenti presenti; Michele Massaro doveva
+     individuare chi la eroga.
+     </li>
+     <li class='itemize'>Fissare nuove date è difficile per gli impegni dell’azienda con i clienti e per la chiusura
+     dell’anno; non è stato fissato un altro incontro: il gruppo scrive via mail quando ha nuove
+     domande.
+     </li>
+     <li class='itemize'>Il gruppo carica sul sito il  <a href='../../../../../glossario.html#gls-glossario' data-termine="Glossario" data-definizione="Documento che raccoglie e definisce i termini tecnici, le sigle e i termini potenzialmente ambigui utilizzati nella documentazione di progetto, al fine di garantirne un&#x27;interpretazione univoca.">glossario</a> con le ancore ai termini. Un  <a href='../../../../../glossario.html#gls-referente' data-termine="Referente" data-definizione="Persona incaricata dalla proponente di fare da punto di contatto con il gruppo, partecipando agli incontri e rispondendo alle richieste di chiarimento.">referente</a> ha comunicato
+     di aver firmato i due documenti del gruppo inviati in precedenza.</li></ul>
+   
+   <h4 class='subsectionHead' id='punto-controllo-e-visibilita-delle-ottimizzazioni-per-lutente'><span class='titlemark'>3.7   </span> <a id='x1-140003.7'></a>Punto 7: Controllo e visibilità delle ottimizzazioni per l’utente</h4>
+<!-- l. 371 --><p class='noindent'>Nell’incontro del 2026-12-11 l’azienda ha rivisto la posizione espressa il 2026-12-03 (Punto 1):
+</p>
+     <ul class='itemize1'>
+     <li class='itemize'>l’utente  deve  poter  scegliere  se  usare  la  cache  semantica,  sia  per  il  <span class='cmbx-10x-x-109'>riuso </span>sia  per  la
+     <span class='cmbx-10x-x-109'>rielaborazione </span>(riuso del piano dell’agente);
+     </li>
+     <li class='itemize'>entrambe sono <span class='cmbx-10x-x-109'>attive per impostazione predefinita</span>: l’utente compie un’azione per
+     disattivarle;
+     </li>
+     <li class='itemize'>è stata accettata la soluzione con un pulsante (toggle); i casi d’uso sono stati giudicati
+     coerenti.</li></ul>
+                                                                                       
+                                                                                       
+<!-- l. 378 --><p class='indent'>   Sulla visibilità: </p>
+     <ul class='itemize1'>
+     <li class='itemize'>l’utente deve vedere quando c’è stato riconoscimento di equivalenza e riuso per equivalenza
+     semantica;
+     </li>
+     <li class='itemize'>anche il riuso del piano dell’agente va segnalato, con un indicatore distinto, perché l’agente
+     riceve contesto iniettato;
+     </li>
+     <li class='itemize'>il sistema registra nel database quante volte vengono usati i meccanismi di ottimizzazione,
+     anche per decidere se disattivare quelli mai usati dopo alcuni mesi;
+     </li>
+     <li class='itemize'>per l’indicatore si riusa il codice già previsto per la segnalazione nella chat.</li></ul>
+   
+   <h4 class='subsectionHead' id='punto-requisiti-prestazionali'><span class='titlemark'>3.8   </span> <a id='x1-150003.8'></a>Punto 8: Requisiti prestazionali</h4>
+<!-- l. 388 --><p class='noindent'>Il gruppo ha mostrato la tabella dei requisiti, divisi in prestazionali e di qualità e in obbligatori e
+desiderabili, con le ipotesi ancora da discutere. </p>
+<div class='center'>
+<!-- l. 389 --><p class='noindent'>
+</p>
+                                                                                       
+                                                                                       
+ <table class='tabular' id='TBL-28'><colgroup id='TBL-28-1g'><col id='TBL-28-1' /></colgroup><colgroup id='TBL-28-2g'><col id='TBL-28-2' /></colgroup><colgroup id='TBL-28-3g'><col id='TBL-28-3' /></colgroup><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-28-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-28-1-1' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>
+ <a href='../../../../../glossario.html#gls-requisito' data-termine="Requisito" data-definizione="Capacità o condizione che il prodotto deve possedere per soddisfare un bisogno della proponente o degli utenti, oppure per rispettare un vincolo imposto."><span class='cmbx-10x-x-109'>Requisito</span></a>                </p></td><td class='td11' id='TBL-28-1-2' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'><span class='cmbx-10x-x-109'>Valore</span>                 </p></td><td class='td11' id='TBL-28-1-3' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'><span class='cmbx-10x-x-109'>Note</span>                                   </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-28-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-28-2-1' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Latenza
+  aggiunta
+                                   </p></td><td class='td11' id='TBL-28-2-2' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'><span class='cmsy-10x-x-109'>≤</span>
+ 500 ms                    </p></td><td class='td11' id='TBL-28-2-3' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Conferma
+  <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf#nameddest=V3D4'>V3D4</a>; percentile, punto di misura
+  e campione da concordare             </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-28-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-28-3-1' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Campione
+  per
+  le
+  misure                         </p></td><td class='td11' id='TBL-28-3-2' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>100
+  richieste
+  sequenziali               </p></td><td class='td11' id='TBL-28-3-3' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Il          gruppo          proponeva
+  1000; l’azienda suggerisce 100 come
+  <a href='../../../../../glossario.html#gls-baseline' data-termine="Baseline" data-definizione="Insieme di prodotti (documenti, codice, configurazioni) verificati e approvati in un dato momento, che costituisce un punto di riferimento stabile per l&#x27;avanzamento successivo e può essere modificato solo tramite procedure controllate. Il preventivo è detto baseline economica in quanto riferimento rispetto al quale confrontare i costi effettivamente sostenuti.">baseline</a>, migliorabile in seguito      </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-28-4-' style='vertical-align:baseline;'><td class='td11' id='TBL-28-4-1' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Risparmio
+  sui
+  costi                            </p></td><td class='td11' id='TBL-28-4-2' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>circa
+  50%                       </p></td><td class='td11' id='TBL-28-4-3' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Ipotesi; la baseline è da definire     </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-28-5-' style='vertical-align:baseline;'><td class='td11' id='TBL-28-5-1' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Aggiornamento
+  dei
+  dati
+  di
+  costo                           </p></td><td class='td11' id='TBL-28-5-2' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>entro
+  1
+  giorno                     </p></td><td class='td11' id='TBL-28-5-3' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Già dichiarato ( <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf#nameddest=V3D13'>V3D13</a>)               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-28-6-' style='vertical-align:baseline;'><td class='td11' id='TBL-28-6-1' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Ricerca
+  per
+  corrispondenza
+  esatta                          </p></td><td class='td11' id='TBL-28-6-2' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'><span class='cmsy-10x-x-109'>≤</span>
+ 10 ms                      </p></td><td class='td11' id='TBL-28-6-3' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>L’esito    hit/miss    deve    essere
+  immediato                                 </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-28-7-' style='vertical-align:baseline;'><td class='td11' id='TBL-28-7-1' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Riconoscimento
+  di
+  equivalenza
+  semantica                     </p></td><td class='td11' id='TBL-28-7-2' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'><span class='cmsy-10x-x-109'>≤</span>
+ 200 ms                    </p></td><td class='td11' id='TBL-28-7-3' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Due
+  fasi:  bi-encoder  e  cross-encoder,
+  similarità  del  coseno,  regressione
+  logistica                                    </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-28-8-' style='vertical-align:baseline;'><td class='td11' id='TBL-28-8-1' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Riuso
+  del
+  piano
+  dell’agente
+  (APC)
+                                   </p></td><td class='td11' id='TBL-28-8-2' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'><span class='cmsy-10x-x-109'>≤</span>
+ 250 ms                    </p></td><td class='td11' id='TBL-28-8-3' style='white-space:normal; text-align:left;'> <!-- l. 401 --><p class='noindent'>Richiede   un   LLM   piccolo,   ad
+  esempio Gemma 2B (circa 136 ms,
+  non   su   CPU   però),   oltre   al
+  riconoscimento   di   equivalenza   -
+  rispetto  a  quanto  presentato  il
+  2026-12-03 (Punto 5), la scelta del
+  piano  usa  un  LLM  piccolo  per
+  generare le etichette                     </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr></table>                                                            </div>
+<!-- l. 403 --><p class='noindent'>Sui modelli, un reranker generico già provato non ha dato prestazioni soddisfacenti: il gruppo punta su
+due modelli specializzati, uno per il recall e uno per la precisione. Nel riuso del piano il
+modello piccolo genera delle etichette, che sono le chiavi di una mappa verso un insieme di
+passi per il ragionamento dell’LLM; resta da verificare quanto l’LLM segua i passi senza
+divagare.
+   
+</p>
+   <h4 class='subsectionHead' id='punto-requisiti-di-qualita'><span class='titlemark'>3.9   </span> <a id='x1-160003.9'></a>Punto 9: Requisiti di qualità</h4>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Accuratezza del riuso: </span>almeno il <span class='cmbx-10x-x-109'>90% </span>con confidenza del <span class='cmbx-10x-x-109'>95% </span>dei campioni (accuratezza
+     vera maggiore o uguale di 96 corrette). Il valore chiude la questione aperta in  <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf#nameddest=V3D15'>V3D15</a>, ma
+     la misura adeguata è ancora da trovare. Se il sistema si ferma all’80% non va scartato: la
+     soglia può essere abbassata se il massimo raggiungibile è inferiore.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Continuità del servizio: </span>se il riuso si guasta, il sistema continua a funzionare come se
+     nulla fosse. Si  <a href='../../../../../glossario.html#gls-verifica' data-termine="Verifica" data-definizione="Attività che accerta, tramite analisi e test, che un prodotto sia stato realizzato correttamente e nel rispetto delle norme e dei requisiti fissati. Nel way of working del gruppo è svolta da un componente diverso dall&#x27;autore del prodotto.">verifica</a> con test A/B, test di mutazione e le metodologie da dettagliare nel
+     Piano di Qualifica.
+     </li>
+     <li class='itemize'><span class='cmbx-10x-x-109'>Copertura del codice: </span>almeno il <span class='cmbx-10x-x-109'>70%</span>, con test di ogni tipo; come strumento si ipotizza
+     SonarQube.</li></ul>
+   
+   <h4 class='subsectionHead' id='punto-ciclo-agentico-del-primo-turno-e-rischio-sul-budget'><span class='titlemark'>3.10   </span> <a id='x1-170003.10'></a>Punto 10: Ciclo agentico del primo turno e rischio sul budget</h4>
+<!-- l. 415 --><p class='noindent'>Il primo turno (one-shot) comprende l’intero ciclo dell’agente fino alla risposta finale: l’utente vede solo
+quella. Nel ciclo l’agente può fare 100, 200 o 300 chiamate interne; l’azienda ha citato un utente che ha
+esaurito il budget quasi subito con circa 300 passaggi. Il gruppo lo registra come rischio di costo e di
+controllo del ciclo agentico.
+   
+</p>
+   <h4 class='subsectionHead' id='punto-approvazione-dei-requisiti-e-prossimi-passi'><span class='titlemark'>3.11   </span> <a id='x1-180003.11'></a>Punto 11: Approvazione dei requisiti e prossimi passi</h4>
+     <ul class='itemize1'>
+     <li class='itemize'>I requisiti prestazionali e di qualità sono quasi conclusi; manca una piccola parte sulla
+     rielaborazione e sono emersi nuovi casi da approfondire. I requisiti funzionali sono numerosi
+     e serve una sessione di domande e risposte dedicata.
+     </li>
+     <li class='itemize'>L’azienda propone di gestire parte delle domande in modo asincrono: il gruppo carica
+     domande e requisiti nella cartella condivisa entro la fine della giornata del 2026-12-11;
+     l’azienda li legge e li approva, e i requisiti minori si possono considerare concordati senza
+     una presentazione dedicata.
+     </li>
+     <li class='itemize'>È  proposto  un  incontro  dedicato  martedì  2026-12-15,  dalle  15:00  alle  16:00,  oltre
+     all’incontro finale di 30 minuti. Per i requisiti prestazionali serve la presenza di Alessio
+     Borgheresi o di Laura Ferretti.</li></ul>
+   
+   <h3 class='sectionHead' id='conclusioni'><span class='titlemark'>4   </span> <a id='x1-190004'></a>Conclusioni</h3>
+<!-- l. 430 --><p class='noindent'>I due incontri hanno permesso di validare la maggior parte dei casi d’uso, di chiarire l’uso di una skill
+al posto di un server MCP, di fissare i valori dei requisiti prestazionali e di qualità e di avviare la
+valutazione del riuso del reasoning per il PoC. Il controllo dell’utente sulle ottimizzazioni, escluso nel
+primo incontro, è stato riammesso nel secondo, con riuso e rielaborazione attivi per impostazione
+predefinita. <br class='newline' />Restano da chiarire: l’estensione della decisione alla conservazione (UC-03); l’esito di UC-06; quanto
+l’amministratore possa vedere e cancellare le voci dei singoli utenti; se LiteLLM offra già gli avvisi di
+budget via mail e se l’alerting rientri nel perimetro; i valori esatti delle latenze e la baseline del
+risparmio; la misura dell’accuratezza; i ruoli dei due modelli nel riconoscimento di equivalenza.
+<br class='newline' />L’incontro del 2026-12-03 si è concluso alle ore 17:45, quello del 2026-12-11 alle ore 17:30.
+   
+</p>
+   <h4 class='likesubsectionHead' id='tabella-di-tracciamento'><a id='x1-20000'></a>Tabella di tracciamento</h4>
+<!-- l. 439 --><p class='noindent'>
+<a id='x1-20001r1'></a></p>   <!-- l. 447 --><div class='longtable'> <table class='longtable' id='TBL-29'><colgroup id='TBL-29-1g'><col id='TBL-29-1' /></colgroup><colgroup id='TBL-29-2g'><col id='TBL-29-2' /></colgroup><colgroup id='TBL-29-3g'><col id='TBL-29-3' /></colgroup><colgroup id='TBL-29-4g'><col id='TBL-29-4' /></colgroup><colgroup id='TBL-29-5g'><col id='TBL-29-5' /></colgroup>
+<tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-1-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 447 --><p class='noindent'><span class='cmbx-10x-x-109'>Codice</span>   </p></td><td class='td11' id='TBL-29-1-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 448 --><p class='noindent'><span class='cmbx-10x-x-109'>Decisione</span>             </p></td><td class='td11' id='TBL-29-1-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 449 --><p class='noindent'><span class='cmbx-10x-x-109'>Azione
+ associata</span>             </p></td><td class='td11' id='TBL-29-1-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 450 --><p class='noindent'><span class='cmbx-10x-x-109'>Assegnatario
+ in</span>
+ <a href='../../../../../glossario.html#gls-openproject' data-termine="OpenProject" data-definizione="Piattaforma open source per la gestione di progetti, che offre pianificazione, tracciamento delle attività, gestione degli sprint e registrazione delle ore. È adottata dal gruppo per la gestione delle proprie attività."><span class='cmbx-10x-x-109'>OpenProject</span></a>  </p></td><td class='td11' id='TBL-29-1-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 451 --><p class='noindent'><span class='cmbx-10x-x-109'>Scadenza</span>       </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-3-1' style='white-space:normal; text-align:left;'>          </td><td class='td11' id='TBL-29-3-2' style='white-space:normal; text-align:left;'>                      </td><td class='td11' id='TBL-29-3-3' style='white-space:normal; text-align:left;'>                     </td><td class='td11' id='TBL-29-3-4' style='white-space:normal; text-align:left;'>                </td><td class='td11' id='TBL-29-3-5' style='white-space:normal; text-align:left;'></td></tr>
+<tr id='TBL-29-7-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-7-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 462 --><p class='noindent'><a id='V4D1'></a>V4D1      </p></td><td class='td11' id='TBL-29-7-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 463 --><p class='noindent'>Ambiti
+  di
+  condivisione
+  solo
+  utente,
+  team
+  e
+  globale;
+  il
+  livello
+  progetto
+  per
+  ora
+  non
+  si
+  gestisce                    </p></td><td class='td11' id='TBL-29-7-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 464 --><p class='noindent'>Aggiornare
+  casi
+  d’uso
+  e
+  glossario;
+  segnalare
+  la
+  differenza
+  rispetto
+  al
+  capitolato                </p></td><td class='td11' id='TBL-29-7-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 465 --><p class='noindent'>
+ <a href='../../../../../glossario.html#gls-analista' data-termine="Analista" data-definizione="Ruolo che studia il dominio del problema e i bisogni della proponente e degli utenti, individuando, classificando e documentando i requisiti del prodotto. È il ruolo predominante nella fase che precede la RTB. Il costo orario previsto è di 25 €/h.">Analista</a>/i         </p></td><td class='td11' id='TBL-29-7-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 466 --><p class='noindent'>2026-12-18        </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-8-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-8-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 468 --><p class='noindent'><a id='V4D2'></a>V4D2      </p></td><td class='td11' id='TBL-29-8-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 469 --><p class='noindent'>Impostazioni
+  della
+  cache
+  tramite
+  una
+  skill
+  riconosciuta
+  dal
+  back-end,
+  senza
+  server
+  MCP;
+  l’agente
+  non
+  decide
+  l’attivazione
+  della
+  cache                       </p></td><td class='td11' id='TBL-29-8-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 470 --><p class='noindent'>Riflettere
+  la
+  scelta
+  nei
+  casi
+  d’uso
+  dell’utente               </p></td><td class='td11' id='TBL-29-8-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 471 --><p class='noindent'>Analista/i         </p></td><td class='td11' id='TBL-29-8-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 472 --><p class='noindent'>2026-12-18        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-9-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-9-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 474 --><p class='noindent'><a id='V4D3'></a>V4D3      </p></td><td class='td11' id='TBL-29-9-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 475 --><p class='noindent'>L’utente
+  può
+  disattivare
+  riuso
+  e
+  rielaborazione
+  con
+  un
+  toggle;
+  entrambi
+  attivi
+  per
+  impostazione
+  predefinita
+  (rivede
+  la
+  posizione
+  del
+  2026-12-03)               </p></td><td class='td11' id='TBL-29-9-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 476 --><p class='noindent'>Aggiornare
+  UC-02,
+  aggiungere
+  la
+  rielaborazione;
+  chiedere
+  all’azienda
+  se
+  vale
+  anche
+  per
+  la
+  conservazione
+  (UC-03)                  </p></td><td class='td11' id='TBL-29-9-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 477 --><p class='noindent'>Analista/i,
+  Responsabile     </p></td><td class='td11' id='TBL-29-9-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 478 --><p class='noindent'>2026-12-18        </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-10-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-10-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 480 --><p class='noindent'><a id='V4D4'></a>V4D4      </p></td><td class='td11' id='TBL-29-10-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 481 --><p class='noindent'>Consultare
+  ed
+  eliminare
+  i
+  propri
+  elementi
+  conservati
+  (UC-04,
+  UC-05)
+  sono
+  casi
+  minori
+  e
+  opzionali                  </p></td><td class='td11' id='TBL-29-10-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 482 --><p class='noindent'>Classificare
+  i
+  requisiti
+  corrispondenti
+  come
+  opzionali                 </p></td><td class='td11' id='TBL-29-10-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 483 --><p class='noindent'>Analista/i         </p></td><td class='td11' id='TBL-29-10-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 484 --><p class='noindent'>2026-12-15        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-11-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-11-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 486 --><p class='noindent'><a id='V4D5'></a>V4D5      </p></td><td class='td11' id='TBL-29-11-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 487 --><p class='noindent'>Approvati
+  retention
+  per
+  team
+  (UC-10),
+  prolungamento
+  della
+  retention
+  (UC-13),
+  lettore
+  in
+  ombra
+  prima
+  del
+  deploy
+  (UC-14)
+  e
+  previsione
+  di
+  spesa
+  (UC-20)                   </p></td><td class='td11' id='TBL-29-11-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 488 --><p class='noindent'>Consolidare
+  i
+  casi
+  d’uso
+  approvati                 </p></td><td class='td11' id='TBL-29-11-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 489 --><p class='noindent'>Analista/i         </p></td><td class='td11' id='TBL-29-11-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 490 --><p class='noindent'>2026-12-15        </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-12-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-12-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 492 --><p class='noindent'><a id='V4D6'></a>V4D6      </p></td><td class='td11' id='TBL-29-12-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 493 --><p class='noindent'>Efficacia
+  del
+  riuso
+  (UC-18)
+  come
+  statistiche:
+  dashboard
+  solo
+  per
+  le
+  informazioni
+  che
+  portano
+  a
+  un’azione                 </p></td><td class='td11' id='TBL-29-12-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 494 --><p class='noindent'>Ridefinire
+  UC-18
+  e
+  verificare
+  che
+  i
+  dati
+  registrati
+  permettano
+  le
+  query
+  ad
+  hoc                        </p></td><td class='td11' id='TBL-29-12-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 495 --><p class='noindent'>Analista/i         </p></td><td class='td11' id='TBL-29-12-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 496 --><p class='noindent'>2026-12-18        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-13-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-13-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 498 --><p class='noindent'><a id='V4D7'></a>V4D7      </p></td><td class='td11' id='TBL-29-13-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 499 --><p class='noindent'>Budget
+  (UC-19)
+  da
+  rivedere:
+  blocco
+  solo
+  a
+  budget
+  esaurito,
+  aumenti
+  richiesti
+  via
+  mail                        </p></td><td class='td11' id='TBL-29-13-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 500 --><p class='noindent'>Rivedere
+  UC-19;
+  verificare
+  se
+  LiteLLM
+  invia
+  già
+  avvisi
+  via
+  mail
+  e
+  chiedere
+  se
+  l’alerting
+  è
+  nel
+  perimetro                </p></td><td class='td11' id='TBL-29-13-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 501 --><p class='noindent'>Analista/i         </p></td><td class='td11' id='TBL-29-13-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 502 --><p class='noindent'>2026-12-18        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-14-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-14-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 504 --><p class='noindent'><a id='V4D8'></a>V4D8      </p></td><td class='td11' id='TBL-29-14-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 505 --><p class='noindent'>Accesso
+  dell’amministratore
+  ai
+  singoli
+  elementi
+  conservati
+  non
+  ancora
+  concordato               </p></td><td class='td11' id='TBL-29-14-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 506 --><p class='noindent'>Definire
+  con
+  l’azienda
+  fin
+  dove
+  l’amministratore
+  vede
+  e
+  cancella
+  le
+  voci
+  dei
+  singoli
+  utenti                     </p></td><td class='td11' id='TBL-29-14-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 507 --><p class='noindent'>Responsabile     </p></td><td class='td11' id='TBL-29-14-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 508 --><p class='noindent'>2026-12-18        </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-15-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-15-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 510 --><p class='noindent'><a id='V4D9'></a>V4D9      </p></td><td class='td11' id='TBL-29-15-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 511 --><p class='noindent'>Riuso
+  del
+  reasoning:
+  buon
+  punto
+  di
+  partenza,
+  da
+  testare
+  e
+  valutare
+  per
+  il
+  PoC,
+  in
+  un
+  ambiente
+  Docker
+  definito
+  dal
+  gruppo                    </p></td><td class='td11' id='TBL-29-15-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 512 --><p class='noindent'>Continuare
+  la
+  ricerca,
+  ricostruire
+  l’implementazione
+  e
+  testarla                   </p></td><td class='td11' id='TBL-29-15-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 513 --><p class='noindent'>Analista/i,
+  <a href='../../../../../glossario.html#gls-progettista' data-termine="Progettista" data-definizione="Ruolo responsabile della progettazione: a partire dai requisiti definisce l&#x27;architettura del prodotto e ne motiva le scelte tecniche. Il costo orario previsto è di 25 €/h.">Progettista</a>/i     </p></td><td class='td11' id='TBL-29-15-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 514 --><p class='noindent'>2026-12-18        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-16-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-16-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 516 --><p class='noindent'><a id='V4D10'></a>V4D10    </p></td><td class='td11' id='TBL-29-16-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 517 --><p class='noindent'>Indicatori
+  distinti
+  per
+  riuso
+  per
+  equivalenza
+  e
+  riuso
+  del
+  piano;
+  registrazione
+  nel
+  database
+  dell’uso
+  di
+  ogni
+  ottimizzazione           </p></td><td class='td11' id='TBL-29-16-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 518 --><p class='noindent'>Formalizzare
+  i
+  requisiti
+  di
+  visibilità
+  e
+  di
+  registrazione            </p></td><td class='td11' id='TBL-29-16-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 519 --><p class='noindent'>Analista/i         </p></td><td class='td11' id='TBL-29-16-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 520 --><p class='noindent'>2026-12-15        </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-17-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-17-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 522 --><p class='noindent'><a id='V4D11'></a>V4D11    </p></td><td class='td11' id='TBL-29-17-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 523 --><p class='noindent'>Requisiti
+  prestazionali:
+  latenza
+  aggiunta
+  <span class='cmsy-10x-x-109'>≤</span>
+ 500 ms,
+  campione
+  di
+  100
+  richieste
+  sequenziali,
+  risparmio
+  di
+  circa
+  il
+  50%,
+  soglie
+  per
+  corrispondenza
+  esatta,
+  equivalenza
+  semantica
+  e
+  riuso
+  del
+  piano                       </p></td><td class='td11' id='TBL-29-17-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 524 --><p class='noindent'>Verificare
+  sulla
+  registrazione
+  i
+  valori
+  delle
+  soglie;
+  definire
+  percentile,
+  punto
+  di
+  misura
+  e
+  baseline
+  del
+  risparmio                 </p></td><td class='td11' id='TBL-29-17-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 525 --><p class='noindent'>Analista/i         </p></td><td class='td11' id='TBL-29-17-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 526 --><p class='noindent'>2026-12-15        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-18-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-18-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 528 --><p class='noindent'><a id='V4D12'></a>V4D12    </p></td><td class='td11' id='TBL-29-18-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 529 --><p class='noindent'>Requisiti
+  di
+  qualità:
+  accuratezza
+  <span class='cmsy-10x-x-109'>≥</span>
+ 90%
+  sul
+  95%
+  dei
+  campioni
+  (chiude
+  <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf#nameddest=V3D15'>V3D15</a>),
+  continuità
+  del
+  servizio,
+  copertura
+  <span class='cmsy-10x-x-109'>≥</span>
+ 70%                        </p></td><td class='td11' id='TBL-29-18-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 530 --><p class='noindent'>Inserire
+  i
+  valori
+  nell’Analisi
+  dei
+  Requisiti
+  e
+  le
+  metodologie
+  di
+  verifica
+  nel
+  Piano
+  di
+  Qualifica                 </p></td><td class='td11' id='TBL-29-18-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 531 --><p class='noindent'>Analista/i,
+  <a href='../../../../../glossario.html#gls-verificatore' data-termine="Verificatore" data-definizione="Ruolo responsabile della verifica dei prodotti e dei processi, che ne controlla la conformità alle norme e ai requisiti; è presente in tutte le fasi del progetto. Il costo orario previsto è di 15 €/h.">Verificatore</a>/i     </p></td><td class='td11' id='TBL-29-18-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 532 --><p class='noindent'>2026-12-18        </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-19-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-19-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 534 --><p class='noindent'><a id='V4D13'></a>V4D13    </p></td><td class='td11' id='TBL-29-19-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 535 --><p class='noindent'>Costo
+  del
+  ciclo
+  agentico
+  del
+  primo
+  turno
+  (fino
+  a
+  circa
+  300
+  chiamate)
+  come
+  rischio                     </p></td><td class='td11' id='TBL-29-19-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 536 --><p class='noindent'>Registrare
+  il
+  rischio
+  nell’
+  <a href='../../../../../glossario.html#gls-analisi-dei-rischi' data-termine="Analisi dei rischi" data-definizione="Attività di pianificazione che individua gli eventi incerti in grado di compromettere il progetto, ne stima probabilità e impatto e definisce per ciascuno una contromisura. Il gruppo classifica i rischi in tecnologici (RT), legati ai requisiti (RR), economici (RE) e organizzativi (RO).">analisi
+  dei
+  rischi</a>
+  del
+  <a href='../../../../../glossario.html#gls-piano-di-progetto' data-termine="Piano di Progetto" data-definizione="Documento che contiene la pianificazione delle attività, l&#x27;analisi dei rischi, il preventivo e il consuntivo di ciascun periodo; viene aggiornato nel corso dell&#x27;intero progetto.">Piano
+  di
+  Progetto</a>                  </p></td><td class='td11' id='TBL-29-19-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 537 --><p class='noindent'>Responsabile     </p></td><td class='td11' id='TBL-29-19-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 538 --><p class='noindent'>2026-12-18        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-20-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-20-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 540 --><p class='noindent'><a id='V4D14'></a>V4D14    </p></td><td class='td11' id='TBL-29-20-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 541 --><p class='noindent'>Domande
+  e
+  requisiti
+  approvati
+  in
+  modo
+  asincrono;
+  incontro
+  dedicato
+  il
+  2026-12-15,
+  15:00–16:00               </p></td><td class='td11' id='TBL-29-20-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 542 --><p class='noindent'>Caricare
+  domande
+  e
+  requisiti
+  nella
+  chat
+  condivisa;
+  organizzare
+  l’incontro
+  con
+  Alessio
+  Borgheresi
+  o
+  Laura
+  Ferretti                   </p></td><td class='td11' id='TBL-29-20-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 543 --><p class='noindent'>Responsabile     </p></td><td class='td11' id='TBL-29-20-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 544 --><p class='noindent'>2026-12-13        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-21-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-21-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 546 --><p class='noindent'><a id='V4D15'></a>V4D15    </p></td><td class='td11' id='TBL-29-21-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 547 --><p class='noindent'>Formazione
+  Front-End/React
+  da
+  organizzare               </p></td><td class='td11' id='TBL-29-21-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 548 --><p class='noindent'>Sentire
+  Michele
+  Massaro
+  sulla
+  formazione
+  Front-End/React      </p></td><td class='td11' id='TBL-29-21-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 549 --><p class='noindent'>Responsabile     </p></td><td class='td11' id='TBL-29-21-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 550 --><p class='noindent'>2026-12-18        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-29-22-' style='vertical-align:baseline;'><td class='td11' id='TBL-29-22-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 552 --><p class='noindent'><a id='V4D16'></a>V4D16    </p></td><td class='td11' id='TBL-29-22-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 553 --><p class='noindent'>Il
+  primo
+  turno
+  (one-shot)
+  comprende
+  l’intero
+  ciclo
+  dell’agente
+  fino
+  alla
+  risposta
+  finale                       </p></td><td class='td11' id='TBL-29-22-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 554 --><p class='noindent'>Aggiornare
+  BIS-009,
+  UC1
+  e
+  la
+  voce
+  del
+  glossario                  </p></td><td class='td11' id='TBL-29-22-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 555 --><p class='noindent'>Analista/i         </p></td><td class='td11' id='TBL-29-22-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 556 --><p class='noindent'>2026-12-15        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr>
+   </table></div>
+   
+   <h3 class='sectionHead' id='firme-dei-rappresentanti-della-riunione'><span class='titlemark'>5   </span> <a id='x1-210005'></a>Firme dei Rappresentanti della Riunione</h3>
+<!-- l. 567 --><p class='noindent'></p><div class='minipage'>___________________________________<br />
+<span class='cmbx-10x-x-109'>Revisore interno</span><br />
+Marco Bollettin                         </div>            <div class='minipage'>___________________________________________________<br />
+<span class='cmbx-10x-x-109'>Revisore esterno</span><br />
+Alessio Borgheresi                                </div>
+    
+<script src="../../../../../assets/js/lib.js" defer></script>
+<script src="../../../../../assets/js/documento.js" defer></script>
+</body> 
+</html>
