@@ -36,8 +36,16 @@
    "impronta": "122a17adec04fd51cee3aee7b768a3d40c6fc36a4be404dafaeb55f5ca81e006",
    "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_02.tex"
   },
+  "docs/compilati/verbali/verbali_esterni/Verbale_esterno_02/index.html": {
+   "impronta": "e025cf5bb70a503347bb654280bc929f5756884bd27dc74bd3a960c802fdf3b2",
+   "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_02.tex"
+  },
   "docs/compilati/verbali/verbali_esterni/Verbale_esterno_03.pdf": {
    "impronta": "ac300cd6f4e89a6d48256532a2e8cd2c85d93e2b7b26c65fa65f36cff767eeed",
+   "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_03.tex"
+  },
+  "docs/compilati/verbali/verbali_esterni/Verbale_esterno_03/index.html": {
+   "impronta": "58b81a109234ac41cbc7997217304a05032bc6d41b9f987931d8ffc85fdf551d",
    "sorgente": "docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_03.tex"
   },
   "docs/compilati/verbali/verbali_interni/Verbale_interno_01.pdf": {
@@ -98,6 +106,10 @@
   },
   "docs/compilati/verbali/verbali_interni/Verbale_interno_08.pdf": {
    "impronta": "7fbe60687abede6e80a2462d0943f978041c3d30900a249133060c662e8b4315",
+   "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_08.tex"
+  },
+  "docs/compilati/verbali/verbali_interni/Verbale_interno_08/index.html": {
+   "impronta": "c290afc5d011a14d0e639753f7071b60c037d5ea9fdea2175e36a9d67e0e384c",
    "sorgente": "docs/sorgenti/verbali/verbali_interni/Verbale_interno_08.tex"
   },
   "docs/compilati/verbali/verbali_interni/Verbale_interno_09.pdf": {
