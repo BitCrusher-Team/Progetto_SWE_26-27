@@ -175,7 +175,11 @@ window.BC_CONTENT = {
     { id: "E04", tipo: "esterno", data: "2026-12-03", titolo: "Revisione dei casi d'uso e dei requisiti con Var Group",
       versione: "v1.0.0", redattore: "Pietro Leonardo Acampora",
       verificatore: "-",
-      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_04.pdf" }
+      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_04.pdf" },
+    { id: "E05", tipo: "esterno", data: "2026-12-15", titolo: "Prima sessione di Q&A con Var Group %",
+      versione: "v1.0.0", redattore: "Marco Bollettin",
+      verificatore: "-",
+      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_05.pdf" }
   ],
 
   // Diari di bordo: il numero si legge dal nome del file. La data è quella

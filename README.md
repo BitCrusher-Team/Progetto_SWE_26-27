@@ -158,6 +158,11 @@ doorstop publish all docs/compilati/requisiti   # la pagina web
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-15</td>
+      <td>Prima sessione di Q&amp;A con Var Group %</td>
+      <td><a href="./docs/compilati/verbali/verbali_esterni/Verbale_esterno_05.pdf">Verbale E05</a></td>
+    </tr>
+    <tr>
       <td>2026-12-14</td>
       <td>Mosaico</td>
       <td><a href="./docs/compilati/verbali/verbali_interni/Verbale_interno_14.pdf">Verbale I14</a></td>
