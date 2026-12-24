@@ -179,7 +179,11 @@ window.BC_CONTENT = {
     { id: "E05", tipo: "esterno", data: "2026-12-15", titolo: "Prima sessione di Q&A con Var Group %",
       versione: "v1.0.0", redattore: "Marco Bollettin",
       verificatore: "-",
-      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_05.pdf" }
+      file: "docs/compilati/verbali/verbali_esterni/Verbale_esterno_05.pdf" },
+    { id: "I15", tipo: "interno", data: "2026-12-21", titolo: "Riferimenti e README nel nuovo layout, avvio del PoC e configurazione di LiteLLM",
+      versione: "v0.1.1", redattore: "Alexandru Mitu",
+      verificatore: "Erik Giuliano",
+      file: "docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf" }
   ],
 
   // Diari di bordo: il numero si legge dal nome del file. La data è quella

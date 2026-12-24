@@ -1,0 +1,485 @@
+<!DOCTYPE html> 
+<html lang='it' xml:lang='it'> 
+<head><title>Verbale interno 15 · Riferimenti e README nel nuovo layout, avvio del PoC e configurazione di LiteLLM</title> 
+<meta charset='utf-8' /> 
+<meta content='TeX4ht (https://tug.org/tex4ht/)' name='generator' /> 
+<meta content='width=device-width,initial-scale=1' name='viewport' /> 
+<link href='index.css' rel='stylesheet' type='text/css' /> 
+<meta content='index.tex' name='src' /> 
+<link rel="stylesheet" href="../../../../../assets/css/documento.css" />
+</head><body>
+<!-- l. 84 --><p class='noindent'>
+                                                                                       
+                                                                                       
+</p>
+<div class='minipage'><!-- l. 89 --><p class='noindent'><img alt='PIC' height='143' src='../../../../../assets/images/LogoVerbali/UnipdLogoRosso.png' width='143' />                                   </p></div>         <div class='minipage'><img alt='PIC' height='143' src='../../../../../assets/images/LogoVerbali/BitCrusherTeamNero.png' width='143' />                                                   </div>
+<!-- l. 98 --><p class='noindent'><span class='ecbx-1440'>UNIVERSITÀ DEGLI STUDI DI PADOVA</span><br />
+<span class='ecrm-1200'>Corso di Laurea in Informatica</span><br />
+<span class='ecrm-1200'>Insegnamento di Ingegneria del Software</span><br />
+<span class='ecrm-1200'>Anno Accademico 2026/2027</span><br />
+<span class='ecbx-2488'>Verbale di Riunione</span><br />
+<span class='ecrm-1440'>Riunione Interna #15</span>
+</p>
+<div class='flushleft'>
+<!-- l. 112 --><p class='noindent'>
+ <span class='ecbx-1200'>Gruppo: </span><span class='ecrm-1200'>Bit Crusher</span><br />
+<span class='ecbx-1200'>Email: </span><span class='ecrm-1200'>bitcrusherteam@gmail.com</span><br />
+<span class='ecbx-1200'>Versione: </span><span class='ecrm-1200'>v0.1.1</span><br />
+<span class='ecbx-1200'>Data della riunione: </span><span class='ecrm-1200'>2026-12-21</span><br />
+<span class='ecbx-1200'>Data ultima modifica: </span><span class='ecrm-1200'>24 dicembre 2026</span></p></div>
+                                                                                       
+                                                                                       
+<!-- l. 124 --><p class='noindent'>
+                                                                                       
+                                                                                       
+
+</p>
+<h3 class='likesectionHead' id='registro-delle-modifiche'><a id='x1-1000'></a>Registro delle Modifiche</h3>
+<div class='center'>
+<!-- l. 132 --><p class='noindent'>
+</p>
+ <table class='tabular' id='TBL-3'><colgroup id='TBL-3-1g'><col id='TBL-3-1' /></colgroup><colgroup id='TBL-3-2g'><col id='TBL-3-2' /></colgroup><colgroup id='TBL-3-3g'><col id='TBL-3-3' /></colgroup><colgroup id='TBL-3-4g'><col id='TBL-3-4' /></colgroup><colgroup id='TBL-3-5g'><col id='TBL-3-5' /></colgroup><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-1-1' style='white-space:nowrap; text-align:left;'> <span class='ecbx-1095'>Versione </span></td><td class='td11' id='TBL-3-1-2' style='white-space:nowrap; text-align:left;'> <span class='ecbx-1095'>Data       </span></td><td class='td11' id='TBL-3-1-3' style='white-space:normal; text-align:left;'> <!-- l. 139 --><p class='noindent'><span class='ecbx-1095'>Autore</span>               </p></td><td class='td11' id='TBL-3-1-4' style='white-space:normal; text-align:left;'> <!-- l. 139 --><p class='noindent'><span class='ecbx-1095'>Verificatore</span>  </p></td><td class='td11' id='TBL-3-1-5' style='white-space:normal; text-align:left;'> <!-- l. 139 --><p class='noindent'><span class='ecbx-1095'>Descrizione</span>     </p></td></tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-2-1' style='white-space:nowrap; text-align:left;'>
+ 0.1.1         </td><td class='td11' id='TBL-3-2-2' style='white-space:nowrap; text-align:left;'> 2026-12-24  </td><td class='td11' id='TBL-3-2-3' style='white-space:normal; text-align:left;'> <!-- l. 139 --><p class='noindent'>Alexandru
+  Mitu                     </p></td><td class='td11' id='TBL-3-2-4' style='white-space:normal; text-align:left;'> <!-- l. 139 --><p class='noindent'>Erik
+  Giuliano        </p></td><td class='td11' id='TBL-3-2-5' style='white-space:normal; text-align:left;'> <!-- l. 139 --><p class='noindent'>Modificate
+  scadenze           </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-3-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-3-3-1' style='white-space:nowrap; text-align:left;'>
+ 0.1.0         </td><td class='td11' id='TBL-3-3-2' style='white-space:nowrap; text-align:left;'> 2026-12-22  </td><td class='td11' id='TBL-3-3-3' style='white-space:normal; text-align:left;'> <!-- l. 139 --><p class='noindent'>Alexandru
+  Mitu                     </p></td><td class='td11' id='TBL-3-3-4' style='white-space:normal; text-align:left;'> <!-- l. 139 --><p class='noindent'>Erik
+  Giuliano        </p></td><td class='td11' id='TBL-3-3-5' style='white-space:normal; text-align:left;'> <!-- l. 139 --><p class='noindent'>Prima
+  stesura
+  del
+  verbale
+  di
+  riunione.           </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr></table>                                                                         </div>
+<!-- l. 142 --><p class='noindent'>
+                                                                                       
+                                                                                       
+
+</p>
+<h3 class='likesectionHead' id='indice'><a id='x1-2000'></a>Indice</h3>
+<div class='tableofcontents'>
+<span class='sectionToc'>1 <a href='#informazioni-generali' id='QQ2-1-3'>Informazioni Generali</a></span>
+<br /><span class='sectionToc'>2 <a href='#ordine-del-giorno' id='QQ2-1-4'>Ordine del Giorno</a></span>
+<br /><span class='sectionToc'>3 <a href='#resoconto-della-riunione' id='QQ2-1-5'>Resoconto della Riunione</a></span>
+<br /><span class='subsectionToc'>3.1 <a href='#capitolati-e-paper-di-riferimento-nel-nuovo-layout' id='QQ2-1-6'>Capitolati e paper di riferimento nel nuovo layout</a></span>
+<br /><span class='subsectionToc'>3.2 <a href='#aggiornamento-del-readme-al-nuovo-layout' id='QQ2-1-7'>Aggiornamento del README al nuovo layout</a></span>
+<br /><span class='subsectionToc'>3.3 <a href='#repository-del-poc-dal-fork-di-litellm' id='QQ2-1-8'>Repository del PoC dal fork di LiteLLM</a></span>
+<br /><span class='subsectionToc'>3.4 <a href='#passo-del-poc' id='QQ2-1-9'>Passo 0 del PoC</a></span>
+<br /><span class='subsectionToc'>3.5 <a href='#configurazione-di-litellm' id='QQ2-1-10'>Configurazione di LiteLLM</a></span>
+<br /><span class='sectionToc'>4 <a href='#decisioni' id='QQ2-1-11'>Decisioni</a></span>
+<br /><span class='sectionToc'>5 <a href='#azioni-da-svolgere-todo' id='QQ2-1-12'>Azioni da Svolgere (To-Do)</a></span>
+<br /><span class='sectionToc'>6 <a href='#prossima-riunione' id='QQ2-1-13'>Prossima Riunione</a></span>
+</div>
+                                                                                       
+                                                                                       
+
+<h3 class='sectionHead' id='informazioni-generali'><span class='titlemark'>1   </span> <a id='x1-30001'></a>Informazioni Generali</h3>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='ecbx-1095'>Luogo/Piattaforma: </span>Riunione  <a href='../../../../../glossario.html#gls-discord' data-termine="Discord" data-definizione="Piattaforma di comunicazione che offre canali testuali e vocali, videochiamate e condivisione dello schermo; è adottata dal gruppo come piattaforma principale per le riunioni interne.">Discord</a>
+     </li>
+     <li class='itemize'><span class='ecbx-1095'>Data: </span>2026-12-21
+     </li>
+     <li class='itemize'><span class='ecbx-1095'>Orario di inizio: </span>17:30
+     </li>
+     <li class='itemize'><span class='ecbx-1095'>Orario di fine: </span>18:50
+     </li>
+     <li class='itemize'> <a href='../../../../../glossario.html#gls-responsabile' data-termine="Responsabile" data-definizione="Ruolo che pianifica e coordina le attività del gruppo, gestisce risorse e rischi, mantiene i rapporti con l&#x27;esterno (committente e proponente) e approva i prodotti per il rilascio. Il costo orario previsto è di 30 €/h."><span class='ecbx-1095'>Responsabile</span></a><span class='ecbx-1095'>: </span>Pietro Leonardo Acampora
+     </li>
+     <li class='itemize'> <a href='../../../../../glossario.html#gls-scriba' data-termine="Scriba" data-definizione="Componente del gruppo incaricato di prendere nota di quanto discusso durante una riunione e di redigerne il verbale."><span class='ecbx-1095'>Scriba</span></a><span class='ecbx-1095'>: </span>Alexandru Mitu</li></ul>
+<!-- l. 164 --><p class='noindent'><span class='ecbx-1095'>Partecipanti presenti: </span><br class='newline' /> </p> <table class='tabular' id='TBL-7'><colgroup id='TBL-7-1g'><col id='TBL-7-1' /></colgroup><colgroup id='TBL-7-2g'><col id='TBL-7-2' /></colgroup><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-1-1' style='white-space:normal; text-align:left;'> <!-- l. 175 --><p class='noindent'><span class='ecbx-1095'>Nome e Cognome</span>                                        </p></td><td class='td11' id='TBL-7-1-2' style='white-space:nowrap; text-align:center;'> <span class='ecbx-1095'>Matricola </span></td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-2-1' style='white-space:normal; text-align:left;'> <!-- l. 175 --><p class='noindent'>Pietro Leonardo Acampora                                       </p></td><td class='td11' id='TBL-7-2-2' style='white-space:nowrap; text-align:center;'>  2146762    </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-3-1' style='white-space:normal; text-align:left;'> <!-- l. 175 --><p class='noindent'>Marco Bollettin                                                      </p></td><td class='td11' id='TBL-7-3-2' style='white-space:nowrap; text-align:center;'>  2147955    </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-4-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-4-1' style='white-space:normal; text-align:left;'> <!-- l. 175 --><p class='noindent'>Erik Giuliano                                                        </p></td><td class='td11' id='TBL-7-4-2' style='white-space:nowrap; text-align:center;'>  2138012    </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-5-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-5-1' style='white-space:normal; text-align:left;'> <!-- l. 175 --><p class='noindent'>Alexandru Mitu                                                     </p></td><td class='td11' id='TBL-7-5-2' style='white-space:nowrap; text-align:center;'>  2101083    </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-7-6-' style='vertical-align:baseline;'><td class='td11' id='TBL-7-6-1' style='white-space:normal; text-align:left;'> <!-- l. 175 --><p class='noindent'>Alex Singh                                                            </p></td><td class='td11' id='TBL-7-6-2' style='white-space:nowrap; text-align:center;'>  2148621    </td>
+ </tr><tr class='hline'><td></td><td></td></tr></table>
+<!-- l. 178 --><p class='noindent'><span class='ecbx-1095'>Partecipanti assenti: </span><br class='newline' /> </p> <table class='tabular' id='TBL-11'><colgroup id='TBL-11-1g'><col id='TBL-11-1' /></colgroup><colgroup id='TBL-11-2g'><col id='TBL-11-2' /></colgroup><tr class='hline'><td></td><td></td></tr><tr id='TBL-11-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-11-1-1' style='white-space:normal; text-align:left;'> <!-- l. 186 --><p class='noindent'><span class='ecbx-1095'>Nome e Cognome</span>                                        </p></td><td class='td11' id='TBL-11-1-2' style='white-space:nowrap; text-align:center;'> <span class='ecbx-1095'>Matricola </span></td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-11-2-' style='vertical-align:baseline;'><td class='td11' id='TBL-11-2-1' style='white-space:normal; text-align:left;'> <!-- l. 186 --><p class='noindent'>Riccardo Pozzato                                                   </p></td><td class='td11' id='TBL-11-2-2' style='white-space:nowrap; text-align:center;'>  2147988    </td>
+ </tr><tr class='hline'><td></td><td></td></tr><tr id='TBL-11-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-11-3-1' style='white-space:normal; text-align:left;'> <!-- l. 186 --><p class='noindent'>Antonio Tufano                                                      </p></td><td class='td11' id='TBL-11-3-2' style='white-space:nowrap; text-align:center;'>  2137972    </td>
+ </tr><tr class='hline'><td></td><td></td></tr></table>
+
+<h3 class='sectionHead' id='ordine-del-giorno'><span class='titlemark'>2   </span> <a id='x1-40002'></a>Ordine del Giorno</h3>
+<!-- l. 193 --><p class='noindent'>Gli argomenti previsti per la riunione odierna sono:
+     </p><ol class='enumerate1'>
+<li class='enumerate' id='x1-4002x1'>Riporto  dei  capitolati  e  caricamento  dei  paper  di  riferimento  nel  nuovo  layout  del
+     <a href='../../../../../glossario.html#gls-repository' data-termine="Repository" data-definizione="Archivio, gestito da un sistema di controllo di versione, che contiene i file di un progetto e la cronologia completa delle loro modifiche.">repository</a>.
+                                                                                       
+                                                                                       
+     </li>
+<li class='enumerate' id='x1-4004x2'>Aggiornamento del  <a href='../../../../../glossario.html#gls-readme' data-termine="README" data-definizione="File di testo, solitamente posto nella cartella principale di un repository, che presenta il progetto e ne descrive la struttura, l&#x27;utilizzo e le informazioni principali.">README</a> al nuovo layout.
+     </li>
+<li class='enumerate' id='x1-4006x3'>Inizializzazione del repository del  <a href='../../../../../glossario.html#gls-poc' data-termine="PoC" data-definizione="Prototipo o esperimento di portata limitata, realizzato per dimostrare la fattibilità tecnica di un&#x27;idea o di una tecnologia prima di investire nell&#x27;implementazione completa. Il capitolato C6 richiede un PoC di fattibilità prima dell&#x27;implementazione, che il gruppo prevede di realizzare prima della RTB.">PoC</a> dal  <a href='../../../../../glossario.html#gls-fork' data-termine="Fork" data-definizione="Copia indipendente di un repository o di un progetto software, sulla quale si sviluppano modifiche separate rispetto al progetto originale.">fork</a> di  <a href='../../../../../glossario.html#gls-litellm' data-termine="LiteLLM" data-definizione="Proxy open source che offre un&#x27;interfaccia unica, compatibile con le API di OpenAI, per accedere ai modelli di numerosi provider, occupandosi dell&#x27;instradamento delle richieste, della gestione delle API key e del tracciamento dei consumi. È già in produzione presso Var Group e il capitolato C6 ne richiede l&#x27;estensione.">LiteLLM</a>.
+     </li>
+<li class='enumerate' id='x1-4008x4'>Passo 0 del PoC: misura della quota di spesa dei primi turni con uso di strumenti.
+     </li>
+<li class='enumerate' id='x1-4010x5'>Configurazione di LiteLLM.</li></ol>
+<!-- l. 207 --><p class='noindent'>
+                                                                                       
+                                                                                       
+
+</p>
+<h3 class='sectionHead' id='resoconto-della-riunione'><span class='titlemark'>3   </span> <a id='x1-50003'></a>Resoconto della Riunione</h3>
+
+<h4 class='subsectionHead' id='capitolati-e-paper-di-riferimento-nel-nuovo-layout'><span class='titlemark'>3.1   </span> <a id='x1-60003.1'></a>Capitolati e paper di riferimento nel nuovo layout</h4>
+<!-- l. 211 --><p class='noindent'>Il gruppo ha rilevato che, con il nuovo layout del repository, i capitolati non si trovano più nella
+posizione prevista. Anche il materiale di studio raccolto dai componenti, cioè paper e appunti personali,
+non ha ancora una collocazione condivisa: chi cerca una fonte deve sapere a chi chiederla, anziché
+trovarla nel repository.
+</p><!-- l. 213 --><p class='noindent'>È stato quindi concordato di riportare i capitolati nel nuovo layout e di raccogliere nella cartella
+<span class='ectt-1095'>docs/riferimenti/ </span>i documenti dei capitolati, gli appunti personali e i paper di riferimento (
+<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D1'>VI15D1</a>).
+
+</p>
+<h4 class='subsectionHead' id='aggiornamento-del-readme-al-nuovo-layout'><span class='titlemark'>3.2   </span> <a id='x1-70003.2'></a>Aggiornamento del README al nuovo layout</h4>
+<!-- l. 216 --><p class='noindent'>Il gruppo ha discusso la necessità di allineare il README alla riorganizzazione del repository. I
+percorsi che riporta descrivono la struttura precedente della documentazione, e chi lo consulta come
+punto di accesso ai documenti viene indirizzato in modo errato.
+</p><!-- l. 218 --><p class='noindent'>Si è deciso di modificare il README perché rifletta la documentazione attuale, comprese le cartelle
+<span class='ectt-1095'>docs/riferimenti/paper</span>, <span class='ectt-1095'>docs/riferimenti/appunti </span>e <span class='ectt-1095'>docs/riferimenti/capitolati </span>(
+<a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D2'>VI15D2</a>).
+
+</p>
+<h4 class='subsectionHead' id='repository-del-poc-dal-fork-di-litellm'><span class='titlemark'>3.3   </span> <a id='x1-80003.3'></a>Repository del PoC dal fork di LiteLLM</h4>
+<!-- l. 221 --><p class='noindent'>Per avviare il PoC il gruppo ha bisogno di una base di codice su cui lavorare, e ha scelto di partire da
+un fork di LiteLLM. Il codice del PoC va tenuto distinto dalla documentazione, pur restando
+raggiungibile dal repository di progetto.
+</p><!-- l. 223 --><p class='noindent'>Il gruppo ha pertanto concordato di inizializzare il repository del PoC dal fork di LiteLLM e di
+inserirne il riferimento nel repository di progetto come <span class='ecti-1095'>submodule </span>di  <a href='../../../../../glossario.html#gls-git' data-termine="Git" data-definizione="Sistema di controllo di versione distribuito e open source, che traccia le modifiche ai file di un progetto e permette a più persone di collaborare in parallelo.">git</a>, nella cartella <span class='ectt-1095'>poc/</span>. L’attività
+precede sia la configurazione di LiteLLM sia il passo 0 del PoC ( <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D3'>VI15D3</a>).
+
+</p>
+<h4 class='subsectionHead' id='passo-del-poc'><span class='titlemark'>3.4   </span> <a id='x1-90003.4'></a>Passo 0 del PoC</h4>
+<!-- l. 226 --><p class='noindent'>Prima di progettare il meccanismo di caching, il gruppo deve sapere quanto pesano sulla
+spesa complessiva i primi turni in cui il modello fa uso di strumenti. Senza questo dato
+non è possibile stimare il risparmio ottenibile, né decidere su quali richieste concentrare il
+lavoro.
+</p><!-- l. 228 --><p class='noindent'>Si è deciso di misurare, come passo 0 del PoC, il costo netto dei primi turni con uso di strumenti e la
+distribuzione delle iterazioni, ricavandoli dai  <a href='../../../../../glossario.html#gls-log' data-termine="Log" data-definizione="Registro cronologico degli eventi e delle operazioni eseguite da un sistema; loggare significa registrare un&#x27;informazione nel log.">log</a> di spesa di LiteLLM. La misura richiede che il
+repository del PoC sia inizializzato ( <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D3'>VI15D3</a>) e che LiteLLM sia configurato ( <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D5'>VI15D5</a>). L’attività è
+                                                                                       
+                                                                                       
+affidata ad Antonio Tufano ( <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D4'>VI15D4</a>).
+
+</p>
+<h4 class='subsectionHead' id='configurazione-di-litellm'><span class='titlemark'>3.5   </span> <a id='x1-100003.5'></a>Configurazione di LiteLLM</h4>
+<!-- l. 231 --><p class='noindent'>Il gruppo ha discusso la necessità di disporre di un’istanza di LiteLLM funzionante, in grado di
+instradare le richieste verso i modelli forniti. La configurazione è necessaria per ottenere i log di spesa
+su cui si basa il passo 0 del PoC.
+</p><!-- l. 233 --><p class='noindent'>È stato concordato di configurare LiteLLM inserendo la chiave  <a href='../../../../../glossario.html#gls-api' data-termine="API" data-definizione="Insieme di regole, operazioni e formati di dati attraverso cui un componente software espone le proprie funzionalità ad altri programmi. Nel contesto del capitolato C6 i modelli di IA vengono utilizzati come servizio tramite API, pagando in base ai token elaborati.">API</a> per i modelli forniti,
+<span class='ectt-1095'>eu.anthropic.claude-haiku-4-5-20251001-v1 </span>ed <span class='ectt-1095'>eu.anthropic.claude-sonnet-4-6</span>. L’attività è
+affidata a Marco Bollettin ( <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D5'>VI15D5</a>).
+</p><!-- l. 239 --><p class='noindent'>
+                                                                                       
+                                                                                       
+
+</p>
+<h3 class='sectionHead' id='decisioni'><span class='titlemark'>4   </span> <a id='x1-110004'></a>Decisioni</h3>
+<!-- l. 242 --><p class='noindent'>
+<a id='x1-11001r1'></a></p><!-- l. 248 --><div class='longtable'> <table class='longtable' id='TBL-12'><colgroup id='TBL-12-1g'><col id='TBL-12-1' /></colgroup><colgroup id='TBL-12-2g'><col id='TBL-12-2' /></colgroup><colgroup id='TBL-12-3g'><col id='TBL-12-3' /></colgroup>
+<tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-1-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 248 --><p class='noindent'><span class='ecbx-1095'>Codice</span>   </p></td><td class='td11' id='TBL-12-1-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 248 --><p class='noindent'><span class='ecbx-1095'>Decisione</span>                                 </p></td><td class='td11' id='TBL-12-1-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 248 --><p class='noindent'><span class='ecbx-1095'>Motivazione</span>                             </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-3-1' style='white-space:normal; text-align:left;'>           </td><td class='td11' id='TBL-12-3-2' style='white-space:normal; text-align:left;'>                                     </td><td class='td11' id='TBL-12-3-3' style='white-space:normal; text-align:left;'></td></tr>
+<tr id='TBL-12-7-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-7-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 254 --><p class='noindent'><a id='VI15D1'></a>VI15D1    </p></td><td class='td11' id='TBL-12-7-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 255 --><p class='noindent'>Riportare
+  i
+  capitolati
+  nel
+  nuovo
+  layout
+  del
+  repository
+  e
+  caricare
+  i
+  paper
+  di
+  riferimento
+  in
+  <span class='ectt-1095'>docs/riferimenti/</span>.                        </p></td><td class='td11' id='TBL-12-7-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 256 --><p class='noindent'>Rendere
+  capitolati,
+  appunti
+  e
+  paper
+  reperibili
+  da
+  tutti
+  i
+  componenti
+  in
+  un’unica
+  posizione.                                       </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-8-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-8-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 257 --><p class='noindent'><a id='VI15D2'></a>VI15D2    </p></td><td class='td11' id='TBL-12-8-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 258 --><p class='noindent'>Modificare
+  il
+  README
+  per
+  il
+  nuovo
+  layout
+  del
+  repository.                                      </p></td><td class='td11' id='TBL-12-8-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 259 --><p class='noindent'>Indirizzare
+  correttamente
+  chi
+  lo
+  consulta
+  ai
+  documenti
+  attuali
+  e
+  alle
+  nuove
+  cartelle
+  dei
+  riferimenti.                                     </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-9-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-9-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 260 --><p class='noindent'><a id='VI15D3'></a>VI15D3    </p></td><td class='td11' id='TBL-12-9-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 261 --><p class='noindent'>Inizializzare
+  il
+  repository
+  del
+  PoC
+  dal
+  fork
+  di
+  LiteLLM
+  e
+  collegarlo
+  al
+  repository
+  di
+  progetto
+  come
+  <span class='ecti-1095'>submodule</span>.                                      </p></td><td class='td11' id='TBL-12-9-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 262 --><p class='noindent'>Disporre
+  di
+  una
+  base
+  di
+  codice
+  per
+  il
+  PoC,
+  separata
+  dalla
+  documentazione
+  ma
+  raggiungibile
+  dal
+  repository
+  di
+  progetto.                                        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-10-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-10-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 263 --><p class='noindent'><a id='VI15D4'></a>VI15D4    </p></td><td class='td11' id='TBL-12-10-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 264 --><p class='noindent'>Svolgere
+  il
+  passo
+  0
+  del
+  PoC,
+  misurando
+  la
+  quota
+  di
+  spesa
+  dei
+  primi
+  turni
+  con
+  uso
+  di
+  strumenti
+  dai
+  log
+  di
+  spesa
+  di
+  LiteLLM.                                       </p></td><td class='td11' id='TBL-12-10-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 265 --><p class='noindent'>Stimare
+  il
+  risparmio
+  ottenibile
+  e
+  orientare
+  la
+  progettazione
+  del
+  caching.                                         </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td></tr><tr id='TBL-12-11-' style='vertical-align:baseline;'><td class='td11' id='TBL-12-11-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 266 --><p class='noindent'><a id='VI15D5'></a>VI15D5    </p></td><td class='td11' id='TBL-12-11-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 267 --><p class='noindent'>Configurare
+  LiteLLM
+  con
+  la
+  chiave
+  API
+  per
+  i
+  modelli
+  forniti.                                           </p></td><td class='td11' id='TBL-12-11-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 268 --><p class='noindent'>Disporre
+  di
+  un’istanza
+  funzionante,
+  necessaria
+  al
+  PoC
+  e
+  alle
+  misure
+  di
+  spesa.                                            </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td></tr>
+</table></div>
+
+<h3 class='sectionHead' id='azioni-da-svolgere-todo'><span class='titlemark'>5   </span> <a id='x1-120005'></a>Azioni da Svolgere (To-Do)</h3>
+<!-- l. 278 --><p class='noindent'>
+<a id='x1-12001r2'></a></p><!-- l. 286 --><div class='longtable'> <table class='longtable' id='TBL-13'><colgroup id='TBL-13-1g'><col id='TBL-13-1' /></colgroup><colgroup id='TBL-13-2g'><col id='TBL-13-2' /></colgroup><colgroup id='TBL-13-3g'><col id='TBL-13-3' /></colgroup><colgroup id='TBL-13-4g'><col id='TBL-13-4' /></colgroup><colgroup id='TBL-13-5g'><col id='TBL-13-5' /></colgroup>
+<tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-1-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-1-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 286 --><p class='noindent'><span class='ecbx-1095'>Codice
+ Rif.</span>       </p></td><td class='td11' id='TBL-13-1-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 286 --><p class='noindent'><span class='ecbx-1095'>Descrizione</span>
+ <a href='../../../../../glossario.html#gls-task' data-termine="Task" data-definizione="Singola unità di lavoro assegnata a uno o più componenti, con una scadenza."><span class='ecbx-1095'>Task</span></a>                         </p></td><td class='td11' id='TBL-13-1-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 286 --><p class='noindent'><span class='ecbx-1095'>Assegnatario</span>   </p></td><td class='td11' id='TBL-13-1-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 286 --><p class='noindent'><span class='ecbx-1095'>Scadenza</span>   </p></td><td class='td11' id='TBL-13-1-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 286 --><p class='noindent'>
+ <a href='../../../../../glossario.html#gls-corroborazione' data-termine="Corroborazione" data-definizione="Principio cardine del way of working del gruppo, secondo cui nessun prodotto, decisione o norma è considerato valido finché non è corroborato. La corroborazione può essere interna (un componente diverso dall&#x27;autore ne verifica il contenuto), documentale (ne esiste un&#x27;evidenza tracciabile, come una issue, una pull request, un commit o un verbale) o esterna (la controparte, committente o proponente, lo conferma in modo esplicito). Ne derivano tre corollari: ciò che non è tracciato non è avvenuto; il silenzio non corrobora; nessuno corrobora il proprio lavoro."><span class='ecbx-1095'>Corroborazione</span></a>
+ <span class='ecbx-1095'>decisionale</span>        </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-3-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-3-1' style='white-space:normal; text-align:left;'>          </td><td class='td11' id='TBL-13-3-2' style='white-space:normal; text-align:left;'>                          </td><td class='td11' id='TBL-13-3-3' style='white-space:normal; text-align:left;'>                 </td><td class='td11' id='TBL-13-3-4' style='white-space:normal; text-align:left;'>             </td><td class='td11' id='TBL-13-3-5' style='white-space:normal; text-align:left;'></td></tr>
+<tr id='TBL-13-7-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-7-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 292 --><p class='noindent'>OP#112  </p></td><td class='td11' id='TBL-13-7-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 292 --><p class='noindent'>Riportare
+  i
+  capitolati
+  nel
+  nuovo
+  layout
+  del
+  repository
+  e
+  caricare
+  i
+  paper.                           </p></td><td class='td11' id='TBL-13-7-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 292 --><p class='noindent'>Erik
+  Giuliano            </p></td><td class='td11' id='TBL-13-7-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 292 --><p class='noindent'>2026-12-27   </p></td><td class='td11' id='TBL-13-7-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 292 --><p class='noindent'>
+ <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D1'>VI15D1</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-8-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-8-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 293 --><p class='noindent'>OP#113  </p></td><td class='td11' id='TBL-13-8-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 293 --><p class='noindent'>Modificare
+  il
+  README
+  per
+  il
+  nuovo
+  layout.                          </p></td><td class='td11' id='TBL-13-8-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 293 --><p class='noindent'>Erik
+  Giuliano            </p></td><td class='td11' id='TBL-13-8-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 293 --><p class='noindent'>2026-12-27   </p></td><td class='td11' id='TBL-13-8-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 293 --><p class='noindent'>
+ <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D2'>VI15D2</a>               </p></td>
+                                                                                       
+                                                                                       
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-9-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-9-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 294 --><p class='noindent'>OP#114  </p></td><td class='td11' id='TBL-13-9-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 294 --><p class='noindent'>Inizializzare
+  il
+  repository
+  per
+  il
+  PoC
+  dal
+  fork
+  di
+  LiteLLM.                       </p></td><td class='td11' id='TBL-13-9-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 294 --><p class='noindent'>Erik
+  Giuliano            </p></td><td class='td11' id='TBL-13-9-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 294 --><p class='noindent'>2026-12-27   </p></td><td class='td11' id='TBL-13-9-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 294 --><p class='noindent'>
+ <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D3'>VI15D3</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-10-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-10-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 295 --><p class='noindent'>OP#115  </p></td><td class='td11' id='TBL-13-10-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 295 --><p class='noindent'>Svolgere
+  il
+  passo
+  0
+  del
+  PoC:
+  misurare
+  la
+  quota
+  di
+  spesa
+  dei
+  primi
+  turni
+  con
+  uso
+  di
+  strumenti.                      </p></td><td class='td11' id='TBL-13-10-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 295 --><p class='noindent'>Antonio
+  Tufano              </p></td><td class='td11' id='TBL-13-10-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 295 --><p class='noindent'>2026-12-27   </p></td><td class='td11' id='TBL-13-10-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 295 --><p class='noindent'>
+ <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D4'>VI15D4</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-11-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-11-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 296 --><p class='noindent'>OP#116  </p></td><td class='td11' id='TBL-13-11-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 296 --><p class='noindent'>Configurare
+  LiteLLM.                       </p></td><td class='td11' id='TBL-13-11-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 296 --><p class='noindent'>Marco
+  Bollettin           </p></td><td class='td11' id='TBL-13-11-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 296 --><p class='noindent'>2026-12-27   </p></td><td class='td11' id='TBL-13-11-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 296 --><p class='noindent'>
+ <a href='https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali/verbali_interni/Verbale_interno_15.pdf#nameddest=VI15D5'>VI15D5</a>               </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-12-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-12-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 297 --><p class='noindent'>OP#118  </p></td><td class='td11' id='TBL-13-12-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 297 --><p class='noindent'>Redazione
+  del
+  <a href='../../../../../glossario.html#gls-verbale' data-termine="Verbale" data-definizione="Documento che riporta in forma ufficiale lo svolgimento di una riunione: partecipanti, argomenti trattati, decisioni prese e azioni da svolgere. È interno se la riunione coinvolge solo i componenti del gruppo, esterno se coinvolge soggetti esterni come la proponente o il committente; il verbale esterno viene firmato dalla controparte.">Verbale</a>
+  Interno
+  #15.                             </p></td><td class='td11' id='TBL-13-12-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 297 --><p class='noindent'>Alexandru
+  Mitu                </p></td><td class='td11' id='TBL-13-12-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 297 --><p class='noindent'>2026-12-25   </p></td><td class='td11' id='TBL-13-12-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 297 --><p class='noindent'><span class='ectt-1095'>bur:verbale</span>     </p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr><tr id='TBL-13-13-' style='vertical-align:baseline;'><td class='td11' id='TBL-13-13-1' style='white-space:normal; text-align:left;'>
+ <!-- l. 298 --><p class='noindent'>OP#119  </p></td><td class='td11' id='TBL-13-13-2' style='white-space:normal; text-align:left;'>
+ <!-- l. 298 --><p class='noindent'>
+ <a href='../../../../../glossario.html#gls-verifica' data-termine="Verifica" data-definizione="Attività che accerta, tramite analisi e test, che un prodotto sia stato realizzato correttamente e nel rispetto delle norme e dei requisiti fissati. Nel way of working del gruppo è svolta da un componente diverso dall&#x27;autore del prodotto.">Verifica</a>
+  del
+  Verbale
+  Interno
+  #15.                             </p></td><td class='td11' id='TBL-13-13-3' style='white-space:normal; text-align:left;'>
+ <!-- l. 298 --><p class='noindent'>Erik
+  Giuliano            </p></td><td class='td11' id='TBL-13-13-4' style='white-space:normal; text-align:left;'>
+ <!-- l. 298 --><p class='noindent'>2026-12-25   </p></td><td class='td11' id='TBL-13-13-5' style='white-space:normal; text-align:left;'>
+ <!-- l. 298 --><p class='noindent'><span class='ectt-1095'>org:indipendenza</span></p></td>
+</tr><tr class='hline'><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+
+                                                                                       
+                                                                                       
+<h3 class='sectionHead' id='prossima-riunione'><span class='titlemark'>6   </span> <a id='x1-130006'></a>Prossima Riunione</h3>
+     <ul class='itemize1'>
+     <li class='itemize'><span class='ecbx-1095'>Data: </span>2026-12-28
+     </li>
+     <li class='itemize'><span class='ecbx-1095'>Ora: </span>17:30
+     </li>
+     <li class='itemize'> <a href='../../../../../glossario.html#gls-odg' data-termine="OdG" data-definizione="Elenco degli argomenti da trattare durante una riunione, riportato nei verbali."><span class='ecbx-1095'>OdG</span></a> <span class='ecbx-1095'>preliminare: </span>Mosaico</li></ul>
+ 
+<script src="../../../../../assets/js/lib.js" defer></script>
+<script src="../../../../../assets/js/documento.js" defer></script>
+</body> 
+</html>
