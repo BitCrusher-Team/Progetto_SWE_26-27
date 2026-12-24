@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.19
+links:
+- BIS-015: u-tqZqbeEBrG22Sqy69RxJRmx0c5PwQ9uuQ2moi243o=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Prima applicazione del «versioning» del capitolato; le altre restano da definire (BIS-016).
+ref: ''
+reviewed: alLQnfC84Jdh8E2ugzDZ_a1EZHDpXzDj7h18qRVsYig=
+stato: dichiarato
+text: |
+  Il sistema non deve restituire con [riuso integrale](gls:riuso-integrale) una [risposta conservata](gls:risposta-conservata) generata da un modello diverso da quello indicato nella richiesta.
+verifica: test

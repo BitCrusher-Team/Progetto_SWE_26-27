@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DT-A"
-header: "FinOps in LiteLLM"
-level: '1.36'
+fonte: DT-A
+header: |
+  FinOps in LiteLLM
+level: 1.36
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: yGQIfkS0x2ASinWqjmLjgoPnE16GsVJjjSqAiIbZw8U=
+stato: dichiarato
 text: |
   Opzionale: integrare la dashboard FinOps in LiteLLM.

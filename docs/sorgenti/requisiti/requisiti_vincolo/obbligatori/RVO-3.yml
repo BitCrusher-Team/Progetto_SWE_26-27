@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.3
+links:
+- BIS-028: 2Eu6o_14UFBFkM_hNCo8E9P7Dd4xlnvPehT8GBOeyGU=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Derivato dalla documentazione Anthropic: violarlo fa rifiutare la richiesta o scartare il ragionamento. Con il riuso di piano diventa il vincolo che decide dove e come si aggiunge il piano.
+ref: ''
+reviewed: 9Ta6s1oIRq5k0Td-rUtKXd3l3ACVGj0moKYMYLTJK4k=
+stato: confermato
+text: |
+  Il sistema non deve modificare, tra una [richiesta di generazione](gls:richiesta-di-generazione) e la successiva dello stesso [turno](gls:turno), le istruzioni di sistema, gli strumenti o i messaggi che precedono un blocco di [ragionamento](gls:ragionamento) già restituito dal provider.
+verifica: revisione

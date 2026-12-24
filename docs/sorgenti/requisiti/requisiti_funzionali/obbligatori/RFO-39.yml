@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 18.1
+links:
+- BIS-021: vscA7Z34fcU6d1E9fIDoFDr918_Gc9TFn4SbMxO30Q0=
+- UC-18: agTZ0H1DMmDMbr8MuqbxIb8sDX5--OUMxXawJFVgG40=
+normative: true
+note: 'Ipotesi: le «categorie di utenti» del verbale sono i team.'
+ref: ''
+reviewed: wGNcVhZybv3-JW2Zt8sXV9x_poAeQ_kJpM4R8mpbBbk=
+stato: dichiarato
+text: |
+  Il sistema deve mostrare all'[amministratore LiteLLM](gls:amministratore-litellm), per ciascuna forma di [riuso](gls:riuso), per ciascun [team](gls:team) e in totale, in un intervallo di date scelto: l'[hit rate](gls:hit-rate), il numero di richieste servite, il [costo evitato](gls:costo-evitato), la mediana e il 95° [percentile](gls:percentile) della [latenza aggiunta](gls:latenza-aggiunta) e, se esistono coppie giudicate del [lettore in ombra](gls:lettore-in-ombra), la quota di riusi giudicati adatti, segnalando l'eventuale assenza di richieste nell'intervallo.
+verifica: test

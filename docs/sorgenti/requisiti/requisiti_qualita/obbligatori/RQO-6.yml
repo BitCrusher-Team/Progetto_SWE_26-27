@@ -1,18 +1,21 @@
 active: true
-decisione: "V3D2; V3D3; V3D9"
+decisione: V3D2; V3D3; V3D9
 derived: false
-header: "Piani privi di dati sensibili"
-level: '1.6'
+header: |
+  Piani privi di dati sensibili
+level: 1.6
 links:
-- BIS-010: null
-- BIS-012: null
-- BIS-027: null
-- BIS-033: null
+- BIS-010: -KNmzdtTs_Ngnu_BNMqJms1HVdjyiWDu0uXLSbexhb8=
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- BIS-027: tdySwRaNaWQ-9OlwhXD6tCT2xhrFCX5-lcdAsVZ1LDg=
+- BIS-033: s8QbEVUoLU0zSora-YJvSmHRK3oSdugbMejjR-LP8Vc=
 normative: true
-note: "Da discutere. Nessun errore su 200 piani dà un limite superiore di circa 1,5% al 95% (regola del 3). La pulizia del piano la fa un modello: non è garantita per costruzione. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: il collegamento più vicino è BIS-033 (V3D9); da coordinare con i requisiti funzionali (#102). La voce «piano» va aggiunta al glossario."
+note: |
+  Obiettivo di almeno 200 piani consecutivi concordato rispetto ai 100 inizialmente previsti. Nessun errore su 200 piani dà un limite superiore di circa 1,5% al 95% (regola del 3). La pulizia del piano la fa un modello: non è garantita per costruzione. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: il collegamento più vicino è BIS-033 (V3D9); da coordinare con i requisiti funzionali (#102). La voce «piano» va aggiunta al glossario.
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: U9ChXZMYzXv__lOe86XHeulh0YNiJlLGNtytmEPBq9E=
+stato: dichiarato
 text: |
   Su un campione di almeno 200 piani conservati consecutivi, nessun piano contiene [dati sensibili](gls:dato-sensibile) della [richiesta di primo turno](gls:richiesta-di-primo-turno) da cui è nato.
-verifica: "Valutazione probabilistica: valutatori umani esaminano almeno 200 piani conservati consecutivi e le relative richieste d'origine; il requisito è soddisfatto se non trovano dati sensibili."
+verifica: |
+  Valutazione probabilistica: valutatori umani esaminano almeno 200 piani conservati consecutivi e le relative richieste d'origine; il requisito è soddisfatto se non trovano dati sensibili.

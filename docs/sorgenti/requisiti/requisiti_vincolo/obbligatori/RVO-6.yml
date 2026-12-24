@@ -1,0 +1,18 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.6
+links:
+- BIS-029: T_0rSFmja7vOxnOfhX8nuNgfGUmwNlsz8X5mUcwucrU=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+- UC-15: U-4_grPyTdSqj6Dr-aMTD1-u_ArvYIJCmt7mp4SRhoY=
+- UC-16: xFeo5QN3fnboYd2IaHuidg5ygna51Mmb77vENubrFl0=
+normative: true
+note: ''
+ref: ''
+reviewed: WejctQqZxWkW89J_3rQMJ2FEjmjN-FOVg1_dTvmbfNg=
+stato: confermato
+text: |
+  I [test deterministici](gls:test-deterministico) e la [valutazione probabilistica](gls:valutazione-probabilistica) del riuso devono essere svolti da insiemi di test separati.
+verifica: revisione

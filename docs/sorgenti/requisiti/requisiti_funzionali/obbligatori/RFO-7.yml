@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.7
+links:
+- BIS-010: -KNmzdtTs_Ngnu_BNMqJms1HVdjyiWDu0uXLSbexhb8=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Vale per entrambe le forme di riuso: anche un piano nasce da dati di un team.
+ref: ''
+reviewed: JV2rPapY1y6Ardp_vvNcblWMLJa_97biriMhq_z33wg=
+stato: dichiarato
+text: |
+  Il sistema non deve usare per un utente un [elemento conservato](gls:elemento-conservato) il cui [ambito di condivisione](gls:ambito-di-condivisione) non comprende quell'utente.
+verifica: test

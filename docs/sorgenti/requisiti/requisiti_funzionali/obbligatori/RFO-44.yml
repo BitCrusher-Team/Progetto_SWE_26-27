@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.25
+links:
+- BIS-013: d8UUUAqGh083Pt-WKJzZ8XUw1zWZ0NXCvumRBey1YS8=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+- UC-11: IpDvMBO5Crepn7-H9QOFL6xE2U6HrX69ovcCZhCeodY=
+normative: true
+note: ''
+ref: ''
+reviewed: MbUmqrHzH8Y3HQ8CnkDkaUb6Y38t_pSGLKxU5mMvz1A=
+stato: dichiarato
+text: |
+  Il sistema deve stimare e associare a ogni nuovo [elemento conservato](gls:elemento-conservato) la [confidenza di sensibilità](gls:confidenza-di-sensibilita), compresa tra 0 e 1, relativa alla presenza di [dati sensibili](gls:dato-sensibile) nella [richiesta d'origine](gls:richiesta-d-origine) o nel contenuto conservato.
+verifica: test

@@ -1,15 +1,18 @@
 active: true
-decisione: ""
+decisione: ''
 derived: false
-header: "Copertura del codice"
-level: '1.3'
+header: |
+  Copertura del codice
+level: 1.3
 links:
-- BIS-029: null
+- BIS-029: T_0rSFmja7vOxnOfhX8nuNgfGUmwNlsz8X5mUcwucrU=
 normative: true
-note: "Fonte: capitolato, p. 10, tramite BIS-029; nessuna decisione di verbale esterno. Da decidere il tipo di copertura (righe, rami o entrambi) e il perimetro: la proposta è il codice scritto dal gruppo, escluso il codice di LiteLLM non modificato."
+note: |
+  Fonte: capitolato, p. 10, tramite BIS-029; nessuna decisione di verbale esterno. Da decidere il tipo di copertura (righe, rami o entrambi) e il perimetro: la proposta è il codice scritto dal gruppo, escluso il codice di LiteLLM non modificato.
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: G6EPbPHgHOFYinsj0jiSn9ckTap6QpIL63z9K7s7yFQ=
+stato: confermato
 text: |
   I test automatici raggiungono una [coverage](gls:coverage) di almeno il 70% del codice prodotto dal gruppo.
-verifica: "Rapporto di copertura prodotto da uno strumento di misura nella CI a ogni integrazione sul ramo principale."
+verifica: |
+  Rapporto di copertura prodotto da uno strumento di misura nella CI a ogni integrazione sul ramo principale.

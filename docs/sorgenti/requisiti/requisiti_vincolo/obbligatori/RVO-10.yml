@@ -1,0 +1,18 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: '21.10'
+links:
+- BIS-006: U-RShhEcUnzbhAqa7C5RO0kAckECVM5OUahaqtO-iK4=
+- UC-17: RVPEA17spwM7lR1b3BzZFSVCur8ggFRMiPWWZP2TRHg=
+- UC-18: agTZ0H1DMmDMbr8MuqbxIb8sDX5--OUMxXawJFVgG40=
+normative: true
+note: |
+  Secondo il chiarimento di Var Group (BIS-006, V3D13), «near real-time» corrisponde a un ritardo massimo di 1 giorno.
+ref: ''
+reviewed: K3CrA_pOagqCEWCuXGY_YBOOx8rojJdM_vBIR0Ka5Vo=
+stato: dichiarato
+text: |
+  I dati di [costo sostenuto](gls:costo-sostenuto), [costo evitato](gls:costo-evitato), [risparmio netto](gls:risparmio-netto) ed efficacia del [riuso](gls:riuso) consultabili dall'[amministratore LiteLLM](gls:amministratore-litellm) devono avere un [ritardo di aggiornamento](gls:ritardo-di-aggiornamento) non superiore a 1 giorno.
+verifica: test

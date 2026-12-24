@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 3.3
+links:
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
+- UC-03: SFnsJPk5VUsOC-iRAbF3Uo_aYdAFNg3usMb9X454zSk=
+normative: true
+note: ''
+ref: ''
+reviewed: YWFfmHDDGupQuUi6NS6aHUaB_V3Pvhtyh4z_hoBFXqo=
+stato: dichiarato
+text: |
+  Il sistema deve mostrare all'utente, insieme alla propria [impostazione di conservazione](gls:impostazione-di-conservazione), l'[impostazione effettiva](gls:impostazione-effettiva) di conservazione e, se è disattiva per decisione dell'[amministratore LiteLLM](gls:amministratore-litellm), questa causa.
+verifica: test

@@ -1,20 +1,23 @@
 active: true
-decisione: "V3D4"
+decisione: V3D4
 derived: false
-header: "Obiettivo di risparmio"
-level: '1.1'
+header: |
+  Obiettivo di risparmio
+level: 1.1
 links:
-- BIS-001: null
-- BIS-018: null
-- UC-16: null
-- UC-17: null
+- BIS-001: 9U5PM8Sru91zjoEoOunvyWs213vUxyOuvZyXnKvk3MU=
+- BIS-018: 4U7HtDD8LNh-hdyTlpM87xeFCGqSEsAJuAtLt_d1prc=
+- UC-16: xFeo5QN3fnboYd2IaHuidg5ygna51Mmb77vENubrFl0=
+- UC-17: RVPEA17spwM7lR1b3BzZFSVCur8ggFRMiPWWZP2TRHg=
 normative: true
-note: "Var Group considera il 50% «più che buono», non una soglia da raggiungere a ogni costo. Base di calcolo da definire: il testo la propone sul costo (risparmio netto), in alternativa al numero di richieste (hit rate). Da concordare su quale carico di riferimento si misura (dati di Var Group o costruiti dal gruppo). La stima dell'80% di richieste ridondanti del capitolato non deriva da dati empirici (Verbale esterno 3, punto 9)."
+note: |
+  Var Group considera il 50% «più che buono», non una soglia da raggiungere a ogni costo. Base di calcolo da definire: il testo la propone sul costo (risparmio netto), in alternativa al numero di richieste (hit rate). Da concordare su quale carico di riferimento si misura (dati di Var Group o costruiti dal gruppo). La stima dell'80% di richieste ridondanti del capitolato non deriva da dati empirici (Verbale esterno 3, punto 9).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: yPf0Z4xMm3WgUQVsIWrDeSwwJLkJoIT4jPBUdMLmUQY=
+stato: dichiarato
 text: |
   Sul carico di riferimento, il [risparmio netto](gls:risparmio-netto) è dell'ordine del 50% del costo che si sarebbe sostenuto senza il sistema, cioè della somma dei [costi sostenuti](gls:costo-sostenuto) e dei [costi evitati](gls:costo-evitato).
 
   L'obiettivo vale con l'accuratezza del riuso richiesta da RQO-1.
-verifica: "Valutazione probabilistica sul carico di riferimento: si calcola il rapporto e lo si riporta insieme all'accuratezza del riuso misurata nello stesso esperimento."
+verifica: |
+  Valutazione probabilistica sul carico di riferimento: si calcola il rapporto e lo si riporta insieme all'accuratezza del riuso misurata nello stesso esperimento.

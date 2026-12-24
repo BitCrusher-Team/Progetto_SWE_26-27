@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 3.2
+links:
+- BIS-007: 5zcHH_uHwcfzlJC4RhnhJ0rxQ6vptUQ8ZSP4DVNzwSE=
+- UC-03: SFnsJPk5VUsOC-iRAbF3Uo_aYdAFNg3usMb9X454zSk=
+normative: true
+note: ''
+ref: ''
+reviewed: XwM_qSkmSUKN1K940p0P4EnhtQAmLR0uCCzQVosSpLQ=
+stato: dichiarato
+text: |
+  L'[impostazione di conservazione](gls:impostazione-di-conservazione) di un utente che non l'ha mai modificata deve essere attiva.
+verifica: test

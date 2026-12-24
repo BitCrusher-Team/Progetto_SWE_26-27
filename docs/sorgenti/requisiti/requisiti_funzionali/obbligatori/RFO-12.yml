@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.12
+links:
+- BIS-007: 5zcHH_uHwcfzlJC4RhnhJ0rxQ6vptUQ8ZSP4DVNzwSE=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: ''
+ref: ''
+reviewed: fjQCxBZF8AxncwpY0N7y8ushcWH8FseMjant906wcaQ=
+stato: dichiarato
+text: |
+  Il sistema non deve conservare risposte né piani dei turni di un utente la cui [impostazione effettiva](gls:impostazione-effettiva) di conservazione è disattiva.
+verifica: test

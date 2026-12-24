@@ -1,20 +1,21 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Consultare costi e risparmio"
-importanza: "obbligatorio"
-include: ""
-level: '3.11'
+header: |
+  Consultare costi e risparmio
+importanza: obbligatorio
+include: ''
+level: 3.11
 links:
-- BIS-002: null
-- BIS-003: null
-- BIS-006: null
+- BIS-002: BJi_4Bdwbx84qK_bOGZ28u8-BEGFgHvVkmPKCEW3XXM=
+- BIS-003: vuK-iuddRiuJeYdyAIL9aPjTWdQcBlb6dTI0J2Y-p5o=
+- BIS-006: U-RShhEcUnzbhAqa7C5RO0kAckECVM5OUahaqtO-iK4=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: Ie5LdqVog6ay-n4juQcGJh78Ouw5V0asN1UwO3v3P0w=
+stato: confermato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) conosce quanto si è speso e quanto si è evitato di spendere, per [utente](gls:utente), per [team](gls:team) e in totale, per governare la spesa.
 

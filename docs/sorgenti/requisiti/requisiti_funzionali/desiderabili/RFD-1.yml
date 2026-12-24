@@ -1,0 +1,18 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.1
+links:
+- BIS-022: zkD94JlH-DID4EvAKh9RpDTmcaEqm2o0EyJkpBGMjJI=
+- BIS-033: s8QbEVUoLU0zSora-YJvSmHRK3oSdugbMejjR-LP8Vc=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Var Group ha chiesto di segnalare le risposte riusate; confermato anche per il riuso di piano.
+ref: ''
+reviewed: PT08lRCx9NVUhjv_55M8b78WMHCjIbrDXxdGUb6hN9o=
+stato: dichiarato
+text: |
+  Il sistema deve aggiungere al termine della [risposta finale](gls:risposta-finale) di un turno con [riuso di piano](gls:riuso-di-piano) la [segnalazione di riuso](gls:segnalazione-di-riuso) di piano.
+verifica: test

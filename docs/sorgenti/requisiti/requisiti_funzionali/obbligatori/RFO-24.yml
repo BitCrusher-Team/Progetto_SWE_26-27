@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 4.1
+links:
+- BIS-010: -KNmzdtTs_Ngnu_BNMqJms1HVdjyiWDu0uXLSbexhb8=
+- UC-04: G4A53qhdTKTAjX3Tv-uhuF1ds2cEqTjvjsVRcvOSluE=
+normative: true
+note: |
+  Obbligatorio per UC4: senza, l'elenco diventerebbe una fuga di dati tra colleghi (BIS-010).
+ref: ''
+reviewed: Lawx27p6MxeD55S78tO4otBFk9apYTJ0wjF7BoKuKHk=
+stato: dichiarato
+text: |
+  Il sistema non deve mostrare a un utente [elementi conservati](gls:elemento-conservato) nati da turni di altri utenti.
+verifica: test

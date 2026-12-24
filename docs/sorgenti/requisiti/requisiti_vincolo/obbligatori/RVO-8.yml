@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.8
+links:
+- BIS-031: gDQwiAdnGF78nkLDmpBHQdHdiMDl9CsP0KnZvb3T854=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+normative: true
+note: |
+  Recepisce BIS-031 (CAP p. 5-6, stato confermato). Con l'uso di [modelli ausiliari](gls:modello-ausiliario) il vincolo si estende anche all'elaborazione ausiliaria: chiamare servizi esterni fuori UE violerebbe il perimetro.
+ref: ''
+reviewed: MaNNeo2IwzjWF_EfBMeoaJRmXOrG91LlBYqRSx_qQkI=
+stato: confermato
+text: |
+  Il sistema deve memorizzare ed elaborare gli [elementi conservati](gls:elemento-conservato), i dati di costo e le richieste che passano dai suoi [modelli ausiliari](gls:modello-ausiliario) in data center situati nell'Unione Europea.
+verifica: revisione

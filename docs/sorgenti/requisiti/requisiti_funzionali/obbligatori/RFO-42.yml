@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 20.1
+links:
+- BIS-005: 4ohiA1-AK2Y9FMHkxR9q7ylBNCMqqdEVn7BHUFEoC_I=
+- UC-20: KrWexpI-4goUcZrEdOVv5Mzjn5FI9db2JRM3ukplhPE=
+normative: true
+note: |
+  Manca un requisito sulla bontà della previsione: va concordato quando ci saranno dati storici.
+ref: ''
+reviewed: Mj_FB31qk_ZIXIWwX0BkUWk6rhBFbotDQTQauzsqkMo=
+stato: confermato
+text: |
+  Il sistema deve mostrare all'[amministratore LiteLLM](gls:amministratore-litellm) la spesa già sostenuta nel mese in corso e la previsione della spesa a fine mese, per ciascun [team](gls:team) e in totale, ricalcolata almeno una volta al giorno, segnalando l'eventuale mancanza di dati sufficienti per la previsione.
+verifica: test

@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DT-A"
-header: "Continuità del servizio"
-level: '1.23'
+fonte: DT-A
+header: |
+  Continuità del servizio
+level: 1.23
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: Va-0fPFGqz2CVZS_JwJt9ogQHqHA6aPKsMExeo7jfFs=
+stato: dichiarato
 text: |
   Var Group vuole continuità del servizio: il caching è un processo di supporto e non deve impedire alle richieste di ricevere risposta.

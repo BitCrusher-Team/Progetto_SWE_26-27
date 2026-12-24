@@ -1,17 +1,20 @@
 active: true
-decisione: "V3D3"
+decisione: V3D3
 derived: false
-header: "Riconoscimento delle richieste non permanenti"
-level: '1.4'
+header: |
+  Riconoscimento delle richieste non permanenti
+level: 1.4
 links:
-- BIS-014: null
-- UC-01: null
-- UC-13: null
+- BIS-014: OgDd1Y6dn0ijkakVVfhX02eduZcRUaBsGZkG2n23OIA=
+- UC-01: HiLetDvt_VZDo_-mXRks0mwFeEFcSaF098fExbkkw1g=
+- UC-13: 2rXNgDrAU0pJrrn0j7Tm0CmxHj_mOBfYO6c07ytND6w=
 normative: true
-note: "Ipotesi del gruppo: Var Group chiede che le richieste non permanenti non siano conservate o lo siano al più per un giorno (BIS-014, V3D3), ma non fissa una soglia di riconoscimento. Il requisito limita i non riconoscimenti, non i falsi allarmi: da decidere se serve anche un limite sulle richieste permanenti riconosciute per errore. Attenzione: UC-01 (5b) dà come scadenza massima 1 settimana, BIS-014 e UC-13 un giorno."
+note: |
+  Ipotesi del gruppo: il limite di conservazione per le richieste non permanenti è stato concordato a al più una settimana (modificato rispetto al giorno iniziale di BIS-014, V3D3), ma non è fissata una soglia di riconoscimento. Il requisito limita i non riconoscimenti, non i falsi allarmi: da decidere se serve anche un limite sulle richieste permanenti riconosciute per errore.
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: smEY7ZvtfGZ4QGjMhRasQy46SNFFHi-3d_bwcMCxAr4=
+stato: ipotesi
 text: |
   Sull'insieme di valutazione, il sistema riconosce come [non permanenti](gls:richiesta-non-permanente) almeno il 95% delle richieste non permanenti.
-verifica: "Valutazione probabilistica su un insieme di richieste di cui il gruppo ha stabilito se sono permanenti; si riporta la quota riconosciuta con il suo intervallo di confidenza."
+verifica: |
+  Valutazione probabilistica su un insieme di richieste di cui il gruppo ha stabilito se sono permanenti; si riporta la quota riconosciuta con il suo intervallo di confidenza.

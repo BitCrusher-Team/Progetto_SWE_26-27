@@ -1,18 +1,20 @@
 active: true
 derived: false
-fonte: "ADR 0033"
-header: "Riconoscimento di equivalenza in due stadi con probabilità calibrata"
-level: '1.2'
+fonte: ADR 0033
+header: |
+  Riconoscimento di equivalenza in due stadi con probabilità calibrata
+level: 1.2
 links:
-- BIS-015: null
-- BIS-019: null
-- BIS-018: null
-- BIS-020: null
-motivazione: "Una probabilità calibrata rende la severità interpretabile: una soglia di 0,9 significa circa un falso hit su dieci riusi al limite della soglia. Permette di tracciare la curva costo/precisione chiesta da Var Group, e le coppie giudicate del lettore in ombra sono i dati per addestrare la regressione."
+- BIS-015: u-tqZqbeEBrG22Sqy69RxJRmx0c5PwQ9uuQ2moi243o=
+- BIS-018: 4U7HtDD8LNh-hdyTlpM87xeFCGqSEsAJuAtLt_d1prc=
+- BIS-019: MlOjCYrUTeGdSFmU5QadV89T6lqUsn6zAbjzsJn2O7E=
+- BIS-020: TkQ4Alyg3S7-9yflVjf4tp5B062Y-QbN6_2MZq1oDvs=
+motivazione: |
+  Una probabilità calibrata rende la severità interpretabile: una soglia di 0,9 significa circa un falso hit su dieci riusi al limite della soglia. Permette di tracciare la curva costo/precisione chiesta da Var Group, e le coppie giudicate del lettore in ombra sono i dati per addestrare la regressione.
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: AQUJjuNrV1IR5Boq7B3r0BNyIVqW1NB3Rxc1SkXkmVU=
+stato: dichiarato
 text: |
   Un [bi-encoder](gls:bi-encoder) seleziona le richieste d'origine candidate; un [cross-encoder](gls:cross-encoder) le riordina; una [regressione logistica](gls:regressione-logistica) combina la similarità del bi-encoder e il punteggio del cross-encoder in una probabilità di equivalenza. La severità del riconoscimento è una soglia su questa probabilità.

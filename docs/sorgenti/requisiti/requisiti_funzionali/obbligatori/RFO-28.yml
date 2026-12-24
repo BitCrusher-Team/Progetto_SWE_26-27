@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 7.3
+links:
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
+- UC-07: mBq1QUrjcnRBS51K4ohmzqmofNInYPjs-dIt5ZTa160=
+normative: true
+note: ''
+ref: ''
+reviewed: tuJTtbNBGAyzRcr0Y1ohibEjlGwXm2xwgtKvYKhOzDE=
+stato: dichiarato
+text: |
+  Il sistema deve calcolare l'impostazione effettiva di riuso e quella di conservazione di ogni utente secondo la definizione di [impostazione effettiva](gls:impostazione-effettiva).
+verifica: test

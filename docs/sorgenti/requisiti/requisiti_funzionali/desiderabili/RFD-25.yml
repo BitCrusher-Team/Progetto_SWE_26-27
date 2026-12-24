@@ -1,0 +1,18 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 7.5
+links:
+- BIS-007: 5zcHH_uHwcfzlJC4RhnhJ0rxQ6vptUQ8ZSP4DVNzwSE=
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
+- UC-07: mBq1QUrjcnRBS51K4ohmzqmofNInYPjs-dIt5ZTa160=
+- UC-08: nkuOW7PhpHH0ly8lMat-W8MPJRNpqz-zxfHnmsBdflU=
+normative: true
+note: ''
+ref: ''
+reviewed: 1UftzPQvjUeJvrxSNO08WaStv7X42cKuqK5IVmkJimo=
+stato: dichiarato
+text: |
+  Quando l'[amministratore LiteLLM](gls:amministratore-litellm) seleziona un [utente](gls:utente) per gestirne il [riuso](gls:riuso) o la [conservazione](gls:conservazione), il sistema deve mostrare lo stato di disattivazione imposto per il [team](gls:team) o per l'utente insieme alla rispettiva impostazione dell'utente e all'[impostazione effettiva](gls:impostazione-effettiva) prima e dopo la modifica.
+verifica: test

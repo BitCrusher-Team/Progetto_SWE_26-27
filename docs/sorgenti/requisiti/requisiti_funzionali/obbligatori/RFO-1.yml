@@ -1,0 +1,15 @@
+active: true
+decisione: DP-1
+derived: true
+header: ''
+level: 1.1
+links: []
+normative: true
+note: |
+  Derivato dal primo livello della cascata: per le richieste identiche il riuso è garantito, non probabile, quindi si verifica con test deterministici.
+ref: ''
+reviewed: zYp7uAtrxN_UlpUP_ECi-Ro9OxlQBNhHB-8lw_Ali2A=
+stato: dichiarato
+text: |
+  Quando riceve una [richiesta d'apertura](gls:richiesta-d-apertura) [identica](gls:richieste-identiche) alla [richiesta d'origine](gls:richiesta-d-origine) di una [risposta conservata](gls:risposta-conservata) [valida](gls:elemento-valido), il cui [ambito di condivisione](gls:ambito-di-condivisione) comprende l'utente, e l'[impostazione effettiva](gls:impostazione-effettiva) di riuso dell'utente è attiva, il sistema deve restituire la risposta conservata senza inoltrare la richiesta al provider.
+verifica: test

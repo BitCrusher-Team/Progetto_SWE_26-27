@@ -1,20 +1,21 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Impostare la conservazione per un team o un utente"
-importanza: "obbligatorio"
-include: ""
-level: '3.2'
+header: |
+  Impostare la conservazione per un team o un utente
+importanza: obbligatorio
+include: ''
+level: 3.2
 links:
-- BIS-007: null
-- BIS-008: null
-- BIS-010: null
+- BIS-007: 5zcHH_uHwcfzlJC4RhnhJ0rxQ6vptUQ8ZSP4DVNzwSE=
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
+- BIS-010: -KNmzdtTs_Ngnu_BNMqJms1HVdjyiWDu0uXLSbexhb8=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: 9RM-xlmdxH3UdZcSzsuf3ujetj3Hje5nTJ5DbCXRAqk=
+stato: dichiarato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) impedisce che le risposte di un [team](gls:team) o di un [utente](gls:utente) diventino [elementi conservati](gls:elemento-conservato), oppure revoca il divieto, per controllare quali dati restano nel sistema.
 

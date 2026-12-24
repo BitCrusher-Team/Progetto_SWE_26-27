@@ -1,0 +1,18 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 11.1
+links:
+- BIS-012: sAARcHbZZuJMhc7tVrOJqXJRzYUNZtLew8oYf0bs-4A=
+- BIS-013: d8UUUAqGh083Pt-WKJzZ8XUw1zWZ0NXCvumRBey1YS8=
+- UC-11: IpDvMBO5Crepn7-H9QOFL6xE2U6HrX69ovcCZhCeodY=
+normative: true
+note: |
+  Come scenario alternativo concordato con Var Group, l'amministratore può visualizzare anche i metadati associati all'utente d'origine, inclusa la mail.
+ref: ''
+reviewed: O8psOsJdA6ZVvJ_KACripheRk5w_26CmBOJN2mkkdkU=
+stato: dichiarato
+text: |
+  Il sistema deve mostrare all'[amministratore LiteLLM](gls:amministratore-litellm) l'elenco degli [elementi validi](gls:elemento-valido) con, per ciascuno, il tipo, la [richiesta d'origine](gls:richiesta-d-origine), il contenuto, il [team](gls:team) d'origine, l'[ambito di condivisione](gls:ambito-di-condivisione), l'istante di conservazione, la [scadenza](gls:scadenza), la [confidenza di sensibilità](gls:confidenza-di-sensibilita) e il numero di riusi, consentendo inoltre di visualizzare i metadati associati all'utente d'origine, inclusa la mail, e segnalando l'eventuale assenza di elementi validi.
+verifica: test

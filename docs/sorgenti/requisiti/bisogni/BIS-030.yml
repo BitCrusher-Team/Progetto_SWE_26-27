@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "CAP p. 10"
-header: "Logica originale"
+fonte: CAP p. 10
+header: |
+  Logica originale
 level: '1.30'
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: 561k-yXRFE8H_6It31wbxTBqOR-7QsrFvDXKpPAGnZQ=
+stato: confermato
 text: |
   Il capitolato richiede logica originale sostanziale su cache semantica e FinOps.

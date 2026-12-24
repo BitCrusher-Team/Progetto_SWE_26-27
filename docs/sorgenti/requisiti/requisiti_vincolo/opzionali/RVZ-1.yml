@@ -1,0 +1,24 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.1
+links:
+- BIS-035: WbgTvVIfiSWKguYB_po7_G2bll-7DRiJ7RFn7iU2Iw8=
+- UC-07: mBq1QUrjcnRBS51K4ohmzqmofNInYPjs-dIt5ZTa160=
+- UC-08: nkuOW7PhpHH0ly8lMat-W8MPJRNpqz-zxfHnmsBdflU=
+- UC-10: q85lg90_Y2xzu-dD11HgrXd87Wmo5MmjijMOOWTLY9k=
+- UC-11: IpDvMBO5Crepn7-H9QOFL6xE2U6HrX69ovcCZhCeodY=
+- UC-12: W3gRRfO1CqeoPff0SJOpClCqOewjRUx-mO4WYzwOYxc=
+- UC-13: 2rXNgDrAU0pJrrn0j7Tm0CmxHj_mOBfYO6c07ytND6w=
+- UC-14: FLIV_Rpbg-VM8USYmjFjNSn3Gml1yWZesq8xi5CNYUU=
+- UC-15: U-4_grPyTdSqj6Dr-aMTD1-u_ArvYIJCmt7mp4SRhoY=
+- UC-16: xFeo5QN3fnboYd2IaHuidg5ygna51Mmb77vENubrFl0=
+normative: true
+note: ''
+ref: ''
+reviewed: XP8d0lEYNEyh8NL8VdFx4Tggut664nP7hG7iJl3f5AM=
+stato: dichiarato
+text: |
+  Le funzioni dell'[amministratore LiteLLM](gls:amministratore-litellm) relative agli [elementi conservati](gls:elemento-conservato) e alle impostazioni di riuso e conservazione devono essere accessibili dall'interfaccia di amministrazione di LiteLLM, con le credenziali e i permessi già definiti in LiteLLM.
+verifica: revisione

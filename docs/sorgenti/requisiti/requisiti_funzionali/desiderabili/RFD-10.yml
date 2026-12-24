@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 2.3
+links:
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
+- UC-02: ZKHPYOw9zGt0jHQGN4KBSm_lMEECHLI7kXYEECRRqiQ=
+normative: true
+note: ''
+ref: ''
+reviewed: aGON2phDcglH5ClmeYQuOj-Ja_T3VQd7Op_iM3YiyUo=
+stato: dichiarato
+text: |
+  Il sistema deve mostrare all'utente, insieme alla propria [impostazione di riuso](gls:impostazione-di-riuso), l'[impostazione effettiva](gls:impostazione-effettiva) di riuso e, se è disattiva per decisione dell'[amministratore LiteLLM](gls:amministratore-litellm), questa causa.
+verifica: test
