@@ -1,0 +1,312 @@
+% Titolo: Riferimenti e README nel nuovo layout, avvio del PoC e configurazione di LiteLLM
+\documentclass[a4paper, 11pt]{article}
+
+% --- PACCHETTI ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% Rientro uniforme per tutti i paragrafi.
+\setlength{\parindent}{0pt}
+\setlength{\headheight}{14pt}
+% Loghi disponibili sia nel repository sia nel progetto Overleaf.
+\graphicspath{{assets/images/LogoVerbali/}{../../../../assets/images/LogoVerbali/}{./}}
+
+% --- CONFIGURAZIONE HEADER E FOOTER ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Bit Crusher}
+\fancyhead[R]{Verbale Interno N. 15}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Configurazione link indice
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Dati da completare prima dell'approvazione (in rosso)
+\setlength{\emergencystretch}{3em}
+\newcommand{\dacompletare}[1]{\textcolor{red}{[#1]}}
+% Codice o percorso in monospazio, che va a capo dopo - / _ : (come nelle Norme)
+\ExplSyntaxOn
+\tl_new:N \l__vi_cod_tl
+\cs_generate_variant:Nn \tl_replace_all:Nnn { NVn }
+\NewDocumentCommand{\cod}{m}
+  {
+    \tl_set:Nn \l__vi_cod_tl {#1}
+    \tl_replace_all:Nnn \l__vi_cod_tl { - } { -\allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { / } { /\allowbreak }
+    \tl_replace_all:NVn \l__vi_cod_tl \c_colon_str { \c_colon_str \allowbreak }
+    \tl_replace_all:Nnn \l__vi_cod_tl { \_ } { \_\allowbreak }
+    \texttt { \tl_use:N \l__vi_cod_tl }
+  }
+\ExplSyntaxOff
+
+% ==========================================
+% \RifDecisione{codice}: collegamento a una decisione di un verbale
+% (Norme di Progetto, bur:colonnadecisionale e cnv:ancore; ADR 0032).
+%   \RifDecisione{V3D2}   -> Verbale_esterno_03.pdf#nameddest=V3D2
+%   \RifDecisione{VI10D1} -> Verbale_interno_10.pdf#nameddest=VI10D1
+% Il codice deve contenere il numero del verbale e quello della decisione.
+% ==========================================
+\makeatletter
+\newcommand{\BCSitoVerbali}{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/verbali}
+\newcommand{\RifDecisione}[1]{\bc@rifdec#1\@nil}
+\def\bc@rifdec V#1D#2\@nil{\bc@rifdec@tipo#1\@fine{#2}}
+\def\bc@rifdec@tipo#1#2\@fine#3{%
+  \if I#1%
+    \bc@rifdec@link{interni}{interno}{#2}{VI#2D#3}%
+  \else
+    \bc@rifdec@link{esterni}{esterno}{#1#2}{V#1#2D#3}%
+  \fi}
+\def\bc@rifdec@link#1#2#3#4{%
+  \href{\BCSitoVerbali/verbali_#1/Verbale_#2_\ifnum#3<10 0\fi#3.pdf\#nameddest=#4}{#4}}
+\makeatother
+
+\begin{document}
+
+% ==========================================
+% FRONTESPIZIO
+% ==========================================
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+    \centering
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{UnipdLogoRosso.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.7\textwidth]{BitCrusherTeamNero.png}
+    \end{minipage}
+
+    \vspace{1.5cm}
+    {\Large \textbf{UNIVERSITÀ DEGLI STUDI DI PADOVA}} \\
+    \vspace{0.3cm}
+    {\large Corso di Laurea in Informatica} \\
+    \vspace{0.3cm}
+    {\large Insegnamento di Ingegneria del Software} \\
+    \vspace{0.3cm}
+    {\large Anno Accademico 2026/2027} \\
+
+    \vspace{2cm}
+    {\Huge \textbf{Verbale di Riunione}} \\
+    \vspace{0.5cm}
+    {\Large Riunione Interna \#15}
+
+    \vspace{2cm}
+    \begin{flushleft}
+        \large
+        \textbf{Gruppo:} Bit Crusher \\
+        \textbf{Email:} bitcrusherteam@gmail.com \\
+        \textbf{Versione:} v0.1.1 \\
+        \textbf{Data della riunione:} 2026-12-21 \\
+        \textbf{Data ultima modifica:} 24 dicembre 2026
+    \end{flushleft}
+    \vfill
+\end{titlepage}
+\hypersetup{pageanchor=true}
+
+\newpage
+
+% ==========================================
+% REGISTRO DELLE MODIFICHE
+% (dalla versione più recente; all'approvazione: 1.0.0 la prima volta, poi i+1.0.0)
+% ==========================================
+\section*{Registro delle Modifiche}
+\vspace{0.5cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+0.1.1 & 2026-12-24 & Alexandru Mitu & Erik Giuliano & Modificate scadenze \\ \hline
+0.1.0 & 2026-12-22 & Alexandru Mitu & Erik Giuliano & Prima stesura del verbale di riunione. \\ \hline
+\end{tabularx}
+\end{center}
+
+\newpage
+
+% ==========================================
+% INDICE
+% ==========================================
+\tableofcontents
+\newpage
+
+% ==========================================
+% 1. INFORMAZIONI GENERALI
+% ==========================================
+\section{Informazioni Generali}
+\begin{itemize}
+    \item \textbf{Luogo/Piattaforma:} Riunione Discord
+    \item \textbf{Data:} 2026-12-21
+    \item \textbf{Orario di inizio:} 17:30
+    \item \textbf{Orario di fine:} 18:50
+    \item \textbf{Responsabile:} Pietro Leonardo Acampora
+    \item \textbf{Scriba:} Alexandru Mitu
+\end{itemize}
+
+\vspace{0.5cm}
+\textbf{Partecipanti presenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Pietro Leonardo Acampora & 2146762 \\ \hline
+Marco Bollettin & 2147955 \\ \hline
+Erik Giuliano & 2138012 \\ \hline
+Alexandru Mitu & 2101083 \\ \hline
+Alex Singh & 2148621 \\ \hline
+\end{tabularx}
+
+\vspace{0.5cm}
+\textbf{Partecipanti assenti:} \\
+\vspace{0.2cm}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.8\textwidth}{|X|c|}
+\hline
+\textbf{Nome e Cognome} & \textbf{Matricola} \\ \hline
+Riccardo Pozzato & 2147988 \\ \hline
+Antonio Tufano & 2137972 \\ \hline
+\end{tabularx}
+
+% ==========================================
+% 2. ORDINE DEL GIORNO
+% ==========================================
+\vspace{0.5cm}
+\section{Ordine del Giorno}
+Gli argomenti previsti per la riunione odierna sono:
+\begin{enumerate}
+    \item Riporto dei capitolati e caricamento dei paper di riferimento nel nuovo layout del repository.
+    \item Aggiornamento del README al nuovo layout.
+    \item Inizializzazione del repository del PoC dal fork di LiteLLM.
+    \item Passo 0 del PoC: misura della quota di spesa dei primi turni con uso di strumenti.
+    \item Configurazione di LiteLLM.
+\end{enumerate}
+
+% ==========================================
+% 3. RESOCONTO DELLA RIUNIONE
+% (una sottosezione per argomento dell'ordine del giorno; le decisioni si citano col loro codice,
+% es. \RifDecisione{VI11D1})
+% ==========================================
+\newpage
+\section{Resoconto della Riunione}
+
+\subsection{Capitolati e paper di riferimento nel nuovo layout}
+Il gruppo ha rilevato che, con il nuovo layout del repository, i capitolati non si trovano più nella posizione prevista. Anche il materiale di studio raccolto dai componenti, cioè paper e appunti personali, non ha ancora una collocazione condivisa: chi cerca una fonte deve sapere a chi chiederla, anziché trovarla nel repository.
+
+È stato quindi concordato di riportare i capitolati nel nuovo layout e di raccogliere nella cartella \cod{docs/riferimenti/} i documenti dei capitolati, gli appunti personali e i paper di riferimento (\RifDecisione{VI15D1}).
+
+\subsection{Aggiornamento del README al nuovo layout}
+Il gruppo ha discusso la necessità di allineare il README alla riorganizzazione del repository. I percorsi che riporta descrivono la struttura precedente della documentazione, e chi lo consulta come punto di accesso ai documenti viene indirizzato in modo errato.
+
+Si è deciso di modificare il README perché rifletta la documentazione attuale, comprese le cartelle \cod{docs/riferimenti/paper}, \cod{docs/riferimenti/appunti} e \cod{docs/riferimenti/capitolati} (\RifDecisione{VI15D2}).
+
+\subsection{Repository del PoC dal fork di LiteLLM}
+Per avviare il PoC il gruppo ha bisogno di una base di codice su cui lavorare, e ha scelto di partire da un fork di LiteLLM. Il codice del PoC va tenuto distinto dalla documentazione, pur restando raggiungibile dal repository di progetto.
+
+Il gruppo ha pertanto concordato di inizializzare il repository del PoC dal fork di LiteLLM e di inserirne il riferimento nel repository di progetto come \emph{submodule} di git, nella cartella \cod{poc/}. L'attività precede sia la configurazione di LiteLLM sia il passo 0 del PoC (\RifDecisione{VI15D3}).
+
+\subsection{Passo 0 del PoC}
+Prima di progettare il meccanismo di caching, il gruppo deve sapere quanto pesano sulla spesa complessiva i primi turni in cui il modello fa uso di strumenti. Senza questo dato non è possibile stimare il risparmio ottenibile, né decidere su quali richieste concentrare il lavoro.
+
+Si è deciso di misurare, come passo 0 del PoC, il costo netto dei primi turni con uso di strumenti e la distribuzione delle iterazioni, ricavandoli dai log di spesa di LiteLLM. La misura richiede che il repository del PoC sia inizializzato (\RifDecisione{VI15D3}) e che LiteLLM sia configurato (\RifDecisione{VI15D5}). L'attività è affidata ad Antonio Tufano (\RifDecisione{VI15D4}).
+
+\subsection{Configurazione di LiteLLM}
+Il gruppo ha discusso la necessità di disporre di un'istanza di LiteLLM funzionante, in grado di instradare le richieste verso i modelli forniti. La configurazione è necessaria per ottenere i log di spesa su cui si basa il passo 0 del PoC.
+
+È stato concordato di configurare LiteLLM inserendo la chiave API per i modelli forniti, \cod{eu.anthropic.claude-haiku-4-5-20251001-v1} ed \cod{eu.anthropic.claude-sonnet-4-6}. L'attività è affidata a Marco Bollettin (\RifDecisione{VI15D5}).
+
+% ==========================================
+% 4. DECISIONI
+% (una riga per decisione; il codice VI<M>D<N> è l'ancora: \hypertarget{VI11D1}{VI11D1})
+% ==========================================
+\newpage
+\section{Decisioni}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.6cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+>{\raggedright\arraybackslash}p{6.4cm}|
+}
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice} & \textbf{Decisione} & \textbf{Motivazione} \\ \hline
+\endhead
+
+\hypertarget{VI15D1}{VI15D1}
+& Riportare i capitolati nel nuovo layout del repository e caricare i paper di riferimento in \cod{docs/riferimenti/}.
+& Rendere capitolati, appunti e paper reperibili da tutti i componenti in un'unica posizione. \\ \hline
+\hypertarget{VI15D2}{VI15D2}
+& Modificare il README per il nuovo layout del repository.
+& Indirizzare correttamente chi lo consulta ai documenti attuali e alle nuove cartelle dei riferimenti. \\ \hline
+\hypertarget{VI15D3}{VI15D3}
+& Inizializzare il repository del PoC dal fork di LiteLLM e collegarlo al repository di progetto come \emph{submodule}.
+& Disporre di una base di codice per il PoC, separata dalla documentazione ma raggiungibile dal repository di progetto. \\ \hline
+\hypertarget{VI15D4}{VI15D4}
+& Svolgere il passo 0 del PoC, misurando la quota di spesa dei primi turni con uso di strumenti dai log di spesa di LiteLLM.
+& Stimare il risparmio ottenibile e orientare la progettazione del caching. \\ \hline
+\hypertarget{VI15D5}{VI15D5}
+& Configurare LiteLLM con la chiave API per i modelli forniti.
+& Disporre di un'istanza funzionante, necessaria al PoC e alle misure di spesa. \\ \hline
+\end{longtable}
+
+% ==========================================
+% 5. AZIONI DA SVOLGERE (TO-DO)
+% (una riga per azione; «Codice Rif.» è la carta in OpenProject, OP\#n, o «da creare» finche' non c'è:
+% la carta si crea entro 24 ore, Norma bur:decisioni)
+% ==========================================
+\section{Azioni da Svolgere (To-Do)}
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|
+>{\raggedright\arraybackslash}p{1.5cm}|
+>{\raggedright\arraybackslash}p{4.3cm}|
+>{\raggedright\arraybackslash}p{2.7cm}|
+>{\raggedright\arraybackslash}p{2.0cm}|
+>{\raggedright\arraybackslash}p{3.0cm}|
+}
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endfirsthead
+\hline
+\textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
+\endhead
+
+OP\#112 & Riportare i capitolati nel nuovo layout del repository e caricare i paper. & Erik Giuliano & 2026-12-27 & \RifDecisione{VI15D1} \\ \hline
+OP\#113 & Modificare il README per il nuovo layout. & Erik Giuliano & 2026-12-27 & \RifDecisione{VI15D2} \\ \hline
+OP\#114 & Inizializzare il repository per il PoC dal fork di LiteLLM. & Erik Giuliano & 2026-12-27 & \RifDecisione{VI15D3} \\ \hline
+OP\#115 & Svolgere il passo 0 del PoC: misurare la quota di spesa dei primi turni con uso di strumenti. & Antonio Tufano & 2026-12-27 & \RifDecisione{VI15D4} \\ \hline
+OP\#116 & Configurare LiteLLM. & Marco Bollettin & 2026-12-27 & \RifDecisione{VI15D5} \\ \hline
+OP\#118 & Redazione del Verbale Interno \#15. & Alexandru Mitu & 2026-12-25 & \cod{bur:verbale} \\ \hline
+OP\#119 & Verifica del Verbale Interno \#15. & Erik Giuliano & 2026-12-25 & \cod{org:indipendenza} \\ \hline
+\end{longtable}
+
+
+% ==========================================
+% 6. PROSSIMA RIUNIONE
+% ==========================================
+\section{Prossima Riunione}
+\begin{itemize}
+    \item \textbf{Data:} 2026-12-28
+    \item \textbf{Ora:} 17:30
+    \item \textbf{OdG preliminare:} Mosaico
+\end{itemize}
+
+\end{document}
