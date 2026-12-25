@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-G §Retention e controllo della cache"
-header: "Domande non permanenti"
-level: '1.14'
+fonte: V3D3; VE4 §3; V5D13
+header: |
+  Domande non permanenti
+level: 1.14
 links: []
 normative: true
-note: ""
+note: |
+  V3D3 fissava un giorno: VE4 §3 e V5D13 lo sostituiscono con una settimana. È un limite massimo: il prodotto può usare una durata minore.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: xNex1CKSMwXKCyd7fbE0m5158xjwuiA5eVN_1LhyhLA=
+stato: confermato
 text: |
-  Le domande di natura non permanente, come «che tempo fa oggi», non vanno conservate, oppure vanno conservate con una retention di un giorno o meno.
+  Le domande di natura non permanente, come «che tempo fa oggi», non vanno conservate, oppure vanno conservate con una retention di al più una settimana.

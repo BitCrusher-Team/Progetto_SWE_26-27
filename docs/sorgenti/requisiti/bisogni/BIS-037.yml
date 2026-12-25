@@ -1,13 +1,15 @@
 active: false
 derived: false
-fonte: "DT-A"
-header: "Riuso di frammenti di ragionamento"
-level: '1.37'
+fonte: VE3 §7
+header: |
+  Riuso di frammenti di ragionamento
+level: 1.37
 links: []
 normative: true
-note: "Scartato: i blocchi di ragionamento sono firmati e legati al loro prefisso (BIS-028), quindi non si possono trapiantare in un'altra richiesta. Resta possibile dare testo al modello come contesto, ma è un'altra soluzione (BIS-033)."
+note: |
+  Scartato nella forma letterale: i blocchi di ragionamento sono firmati e legati al loro prefisso (BIS-028), quindi non si trapiantano in un'altra richiesta. La versione praticabile è il riuso di piano, che dà al modello i passi come testo (BIS-033, DP-3).
 ref: ''
-reviewed: null
-stato: "scartato"
+reviewed: PrztI9sdktXuCgLoCGnLhTnyjFiSqiodwHChYls7yHA=
+stato: scartato
 text: |
   Var Group ha suggerito di comporre nuovi ragionamenti con parti di ragionamenti già conservati.

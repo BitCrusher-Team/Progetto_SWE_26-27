@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-G §Prestazioni; DT-A"
-header: "Risparmio e accuratezza"
-level: '1.18'
+fonte: V3D4; V3D15; V4D11; V4D12
+header: |
+  Risparmio e accuratezza
+level: 1.18
 links: []
 normative: true
-note: "Contraddizione tra 80% e 90%: va risolta con Var Group prima di fissare RQ-01."
+note: |
+  V4D12 chiude la questione tra 80% e 90% aperta in V3D15. Restano da definire la base di calcolo del risparmio (V4D11) e la misura dell'accuratezza (VE4 §9).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: Jl6q_sMjklTNWNpCdOunkQzOb0SO3ptkk8dct73tw6I=
+stato: confermato
 text: |
-  Il risparmio non deve essere totale: va bilanciato con l'accuratezza. Un risparmio del 50% è più che buono con un'accuratezza alta: almeno l'80% secondo gli appunti di gruppo, 90 casi giusti su 100 secondo gli appunti di Alex Singh.
+  Il risparmio non deve essere totale: va bilanciato con l'accuratezza. Un risparmio di circa il 50% è più che buono con un'accuratezza del riuso di almeno il 90%, con una confidenza del 95%. Se il massimo raggiungibile è inferiore la soglia può essere abbassata: un sistema fermo all'80% non va scartato.

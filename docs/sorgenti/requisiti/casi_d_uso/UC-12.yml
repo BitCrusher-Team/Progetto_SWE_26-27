@@ -1,29 +1,36 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Far scadere elementi conservati"
-importanza: "obbligatorio"
-include: "UC-11"
-level: '3.6'
+header: |
+  Far scadere elementi conservati
+importanza: obbligatorio
+include: UC-11
+level: 3.6
 links:
-- BIS-012: null
+- BIS-012: YVjcWH2ZIGhzmCAm7_jzkNoAgsWIQrfxWKYtjkEfUtA=
+- BIS-027: lLxNeHRXa9bt36J_PiCrgkhpL7hHUb_xDCRQw0gFYnQ=
+- BIS-035: WbgTvVIfiSWKguYB_po7_G2bll-7DRiJ7RFn7iU2Iw8=
+- BIS-039: d7aareKeB8CPbgpRZsGnkiMN2hGv-VdrN3sBjGBPNIg=
 normative: true
-note: ""
+note: |
+  È il modo in cui l'amministratore elimina un elemento (V5D11): scaduto, non si usa più, non si mostra più e viene cancellato entro il termine di RVO-4 (V5D12).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: doeIuDMdRNYhVmNJDhVcCZyA9x7JqIJmDHNSmIf86YE=
+stato: confermato
 text: |
-  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) impedisce subito il [riuso](gls:riuso) di [elementi conservati](gls:elemento-conservato), ad esempio perché contengono [dati sensibili](gls:dato-sensibile).
+  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) impedisce subito il [riuso](gls:riuso) di [elementi conservati](gls:elemento-conservato) e ne ottiene la cancellazione, ad esempio perché contengono [dati sensibili](gls:dato-sensibile).
 
   **Precondizioni.** L'amministratore è autenticato come amministratore di LiteLLM.
 
   **Trigger.** L'amministratore sceglie di far scadere elementi.
 
-  **Postcondizioni.** La [scadenza](gls:scadenza) degli elementi scelti è trascorsa: non sono più riusati.
+  **Postcondizioni.**
+  - La [scadenza](gls:scadenza) degli elementi scelti è trascorsa: il sistema non li usa e non li mostra in alcun elenco.
+  - Entro 1 settimana dalla scadenza il sistema ne ha cancellato il contenuto, la [richiesta d'origine](gls:richiesta-d-origine) e ogni dato ricavato da essi.
 
   **Scenario principale.**
-  1. L'amministratore seleziona gli elementi (UC-11, incluso).
+  1. L'amministratore seleziona uno o più elementi (UC-11, incluso).
   2. L'amministratore chiede la scadenza immediata e la conferma.
   3. Il sistema porta la scadenza degli elementi all'istante presente e conferma l'esito.
 

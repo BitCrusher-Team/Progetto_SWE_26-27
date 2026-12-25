@@ -1,18 +1,21 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Consultare la previsione di spesa"
-importanza: "obbligatorio"
-include: ""
-level: '3.14'
+header: |
+  Consultare la previsione di spesa
+importanza: obbligatorio
+include: ''
+level: 3.14
 links:
-- BIS-005: null
+- BIS-005: 4ohiA1-AK2Y9FMHkxR9q7ylBNCMqqdEVn7BHUFEoC_I=
+- BIS-036: yGQIfkS0x2ASinWqjmLjgoPnE16GsVJjjSqAiIbZw8U=
 normative: true
-note: ""
+note: |
+  Approvato in V4D5. Manca un requisito sulla bontà della previsione: va concordato quando ci saranno dati storici (RFO-42).
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: mlhM6_UWcPonVzQIxpbsAznORUBmE-q6fH7XWGzMpAs=
+stato: confermato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) stima la spesa del mese in corso, per [team](gls:team) e in totale, per pianificare il [budget](gls:budget).
 
@@ -23,7 +26,7 @@ text: |
   **Postcondizioni.** Nessuna modifica.
 
   **Scenario principale.**
-  1. Il sistema mostra la previsione ([forecast](gls:forecast)) della spesa a fine mese, per ciascun team e in totale, con la spesa già sostenuta nel mese.
+  1. Il sistema mostra la spesa già sostenuta nel mese e la previsione ([forecast](gls:forecast)) della spesa a fine mese, ricalcolata almeno una volta al giorno, per ciascun team e in totale.
 
   **Scenari alternativi.**
-  - **1a.** Mancano i dati per una previsione: il sistema lo indica. Fine.
+  - **1a.** Mancano i dati per una previsione: il sistema mostra la spesa già sostenuta e lo indica. Fine.

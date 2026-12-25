@@ -1,33 +1,35 @@
 active: true
-attore_primario: "Utente"
-attori_secondari: ""
+attore_primario: Utente
+attori_secondari: ''
 derived: false
-header: "Impostare la conservazione delle proprie risposte"
-importanza: "desiderabile"
-include: ""
-level: '2.2'
+header: |
+  Impostare la conservazione dei propri turni
+importanza: desiderabile
+include: ''
+level: 2.2
 links:
-- BIS-007: null
-- BIS-008: null
-- BIS-027: null
+- BIS-007: 7gXBU6MWY4Jqe5zDpCOhfP2--Jwyof4hMoCqrg7Z2Rk=
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
+- BIS-027: lLxNeHRXa9bt36J_PiCrgkhpL7hHUb_xDCRQw0gFYnQ=
 normative: true
-note: "Come per UC-02: che sia l'utente a impostarla è un'ipotesi interna."
+note: |
+  V5D2 estende alla conservazione ciò che V4D3 aveva deciso per il riuso: attiva se mai modificata, e l'utente può cambiarla. Canale come in UC-02.
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: kDMEcD2iGdOkG1RIabz4y69Wh4mRsfRE093fXdyEu80=
+stato: confermato
 text: |
-  **Obiettivo.** L'[utente](gls:utente) decide se le risposte alle proprie [richieste di primo turno](gls:richiesta-di-primo-turno) possono diventare [elementi conservati](gls:elemento-conservato), così da non lasciare nel sistema ciò che chiede.
+  **Obiettivo.** L'[utente](gls:utente) decide se le risposte e i piani dei propri turni possono diventare [elementi conservati](gls:elemento-conservato), così da non lasciare nel sistema ciò che chiede.
 
   **Precondizioni.** L'utente è autenticato presso il sistema.
 
-  **Trigger.** L'utente apre le proprie impostazioni.
+  **Trigger.** L'utente chiede esplicitamente di vedere o cambiare le proprie impostazioni.
 
-  **Postcondizioni.** L'[impostazione di conservazione](gls:impostazione-di-conservazione) dell'utente ha il valore scelto; vale per le richieste successive.
+  **Postcondizioni.** L'[impostazione di conservazione](gls:impostazione-di-conservazione) dell'utente ha il valore scelto; vale per i turni successivi.
 
   **Scenario principale.**
-  1. Il sistema mostra l'impostazione di conservazione dell'utente e l'[impostazione effettiva](gls:impostazione-effettiva) di conservazione.
+  1. Il sistema mostra l'impostazione di conservazione dell'utente, che è attiva se l'utente non l'ha mai modificata, e l'[impostazione effettiva](gls:impostazione-effettiva) di conservazione.
   2. L'utente attiva o disattiva l'impostazione di conservazione.
   3. Il sistema registra il nuovo valore e mostra l'impostazione effettiva risultante.
 
   **Scenari alternativi.**
-  - **1a.** L'[amministratore LiteLLM](gls:amministratore-litellm) ha disattivato la conservazione per l'utente o per il suo team: il sistema lo indica insieme all'impostazione effettiva. L'utente può comunque cambiare la propria impostazione.
+  - **1a.** L'[amministratore LiteLLM](gls:amministratore-litellm) ha disattivato la conservazione per l'utente o per il suo team: il sistema lo indica insieme all'impostazione effettiva. L'utente può comunque cambiare la propria impostazione, che avrà effetto quando l'amministratore revocherà la disattivazione.

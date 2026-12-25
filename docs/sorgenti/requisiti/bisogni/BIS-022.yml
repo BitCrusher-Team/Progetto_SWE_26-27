@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DT-G §Interfaccia utente; DT-A"
-header: "Riconoscere il riuso"
-level: '1.22'
+fonte: V3D6; V4D10
+header: |
+  Riconoscere il riuso
+level: 1.22
 links: []
 normative: true
-note: "Gli appunti di gruppo dicono «inizio o fine», quelli di Alex Singh «alla fine»."
+note: V3D6 ammette inizio o fine; il gruppo ha scelto la fine (RFO-3).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: W-Th8pG4wg5BbzzjCb5u2yMO3MlBq3uow_Qx1TTcQXM=
+stato: confermato
 text: |
-  Deve essere visibile subito se una risposta proviene dalla cache, ad esempio con un testo all'inizio o alla fine della risposta.
+  Deve essere visibile subito se una risposta proviene dalla cache, ad esempio con un testo all'inizio o alla fine della risposta. Anche il riuso del piano va segnalato, con un indicatore distinto.

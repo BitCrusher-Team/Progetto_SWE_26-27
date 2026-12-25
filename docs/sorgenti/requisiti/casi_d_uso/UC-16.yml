@@ -1,34 +1,39 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Regolare il compromesso tra costo evitato e correttezza"
-importanza: "obbligatorio"
-include: ""
+header: |
+  Regolare il compromesso tra costo evitato e correttezza
+importanza: obbligatorio
+include: ''
 level: '3.10'
 links:
-- BIS-015: null
-- BIS-018: null
-- BIS-019: null
-- BIS-020: null
+- BIS-001: 9U5PM8Sru91zjoEoOunvyWs213vUxyOuvZyXnKvk3MU=
+- BIS-015: u-tqZqbeEBrG22Sqy69RxJRmx0c5PwQ9uuQ2moi243o=
+- BIS-018: Jl6q_sMjklTNWNpCdOunkQzOb0SO3ptkk8dct73tw6I=
+- BIS-019: MlOjCYrUTeGdSFmU5QadV89T6lqUsn6zAbjzsJn2O7E=
+- BIS-020: R_FNsuPyf-0tiqulW24OHDMoPJP4O5yxi-1GgbFcmxk=
+- BIS-035: WbgTvVIfiSWKguYB_po7_G2bll-7DRiJ7RFn7iU2Iw8=
 normative: true
-note: ""
+note: |
+  Il valore predefinito sta sul punto della curva che bilancia costo evitato e correttezza (VE4 §2) e si trova nel PoC.
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: xPPDjMf48qf0p_A6rEU9esegauXdTnmY1YxsP4CgajY=
+stato: confermato
 text: |
-  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) sceglie la [severità del riconoscimento](gls:severita-del-riconoscimento) che dà il compromesso preferito tra [costo evitato](gls:costo-evitato) e correttezza del [riuso](gls:riuso).
+  **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) sceglie, per ciascuna forma di [riuso](gls:riuso), la [severità del riconoscimento](gls:severita-del-riconoscimento) che dà il compromesso preferito tra [costo evitato](gls:costo-evitato) e correttezza.
 
   **Precondizioni.** L'amministratore è autenticato come amministratore di LiteLLM.
 
   **Trigger.** L'amministratore chiede di regolare la severità.
 
-  **Postcondizioni.** La severità scelta vale per i riconoscimenti successivi.
+  **Postcondizioni.** La severità scelta vale per le richieste successive.
 
   **Scenario principale.**
-  1. Il sistema mostra la severità in vigore e, per ciascun livello di severità, la quota di richieste che avrebbero ricevuto riuso e la quota di riusi giudicati corretti, stimate sulle coppie giudicate del [lettore in ombra](gls:lettore-in-ombra).
-  2. L'amministratore sceglie un livello di severità.
-  3. Il sistema lo registra.
+  1. L'amministratore sceglie la forma di riuso: [riuso integrale](gls:riuso-integrale) per equivalenza o [riuso di piano](gls:riuso-di-piano).
+  2. Il sistema mostra la severità in vigore e, per ciascun livello di severità, l'[hit rate](gls:hit-rate) e la quota di riusi giudicati adatti, stimati sulle coppie giudicate del [lettore in ombra](gls:lettore-in-ombra).
+  3. L'amministratore sceglie un livello di severità.
+  4. Il sistema lo registra.
 
   **Scenari alternativi.**
-  - **1a.** Non ci sono coppie giudicate: il sistema mostra solo la severità in vigore e indica che mancano i dati. Si prosegue dal passo 2.
+  - **2a.** Non ci sono coppie giudicate: il sistema mostra solo la severità in vigore e indica che mancano i dati. Si prosegue dal passo 3.

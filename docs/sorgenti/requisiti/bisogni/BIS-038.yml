@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "V3D1; VE3 §1"
-header: "Decidere per ogni richiesta"
-level: '1.38'
+fonte: V3D1; VE3 §1; V5D10
+header: |
+  Decidere per ogni richiesta
+level: 1.38
 links: []
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: yke539FuLxpluGEMNztY0k6t39CrWSKKTFpIf_dKi80=
+stato: confermato
 text: |
-  Per ogni richiesta il sistema stabilisce se la risposta è cachabile, se è già presente in cache o se conviene saltare del tutto le ottimizzazioni.
+  Per ogni richiesta il sistema stabilisce se la risposta è cachabile, se è già presente in cache o se conviene saltare del tutto le ottimizzazioni. Non sono cachabili la risposta e il piano di un turno in cui il provider ha dato errore o non ha risposto in tempo.

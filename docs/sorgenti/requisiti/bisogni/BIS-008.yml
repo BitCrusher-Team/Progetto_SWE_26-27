@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-A (2026-11-25)"
-header: "Precedenza dell'amministratore"
-level: '1.8'
+fonte: VE3 §3; VE4 §2
+header: |
+  Precedenza dell'amministratore
+level: 1.8
 links: []
 normative: true
-note: "Da confermare se la regola vale separatamente per riuso e conservazione."
+note: |
+  La regola vale separatamente per riuso e conservazione: sono due impostazioni distinte e conta quella effettiva (VE4 §2).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
+stato: confermato
 text: |
   Quando l'amministratore disattiva il caching per un team o un utente, la sua scelta prevale su quella dell'utente; l'amministratore non può invece attivarlo al posto dell'utente.

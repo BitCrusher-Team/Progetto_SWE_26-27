@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "CAP p. 8"
-header: "Budget e avvisi"
-level: '1.4'
+fonte: CAP p. 8; VE3 §8; V4D7
+header: |
+  Budget e avvisi
+level: 1.4
 links: []
 normative: true
-note: "LiteLLM gestisce già un budget per persona (DT-G §Informazioni): verificare che cosa offre la v1.106.7 prima di stabilire che cosa resta da realizzare."
+note: |
+  Aperto in V4D7: verificare se LiteLLM v1.106.7 invia già avvisi per posta e chiedere se gli avvisi rientrano nel perimetro. Il portale aziendale gestisce già i budget per team e per utente (VE4 §2): va chiarito che cosa resta da realizzare.
 ref: ''
-reviewed: null
-stato: "confermato"
+reviewed: WFUm6x1ZX_NZfzvxbEWePVY-cN1rw7zaz4Lez2rzkLc=
+stato: confermato
 text: |
-  Var Group vuole definire budget di spesa e ricevere avvisi automatici quando la spesa li supera.
+  Var Group vuole definire budget di spesa e ricevere avvisi automatici quando la spesa li supera. Le richieste si bloccano solo a budget esaurito; gli aumenti di budget si chiedono per posta e non passano dal sistema.

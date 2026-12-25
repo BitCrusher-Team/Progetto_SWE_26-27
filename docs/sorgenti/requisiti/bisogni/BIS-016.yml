@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-A"
-header: "Le informazioni interne cambiano"
-level: '1.16'
+fonte: VE3 §2
+header: |
+  Le informazioni interne cambiano
+level: 1.16
 links: []
 normative: true
-note: "Nessun requisito per ora: serve sapere da Var Group quali cambiamenti il sistema può osservare. Doorstop segnala che il bisogno non ha figli: è voluto."
+note: |
+  Nessun requisito per ora: serve sapere da Var Group quali cambiamenti il sistema può osservare. Doorstop segnala che il bisogno non ha figli: è voluto.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: akoWdcSW9zP8ugl64isvqAlGo8K8fRwWg_R_ed6Y4Bk=
+stato: dichiarato
 text: |
-  Quando cambiano le informazioni interne su cui si basa una risposta, cambia anche ciò che si può riusare.
+  Quando cambiano le informazioni interne su cui si basa una risposta, cambia anche ciò che si può riusare (per deprecazione).

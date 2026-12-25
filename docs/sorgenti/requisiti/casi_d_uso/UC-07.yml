@@ -1,19 +1,21 @@
 active: true
-attore_primario: "Amministratore LiteLLM"
-attori_secondari: ""
+attore_primario: Amministratore LiteLLM
+attori_secondari: ''
 derived: false
-header: "Impostare il riuso per un team o un utente"
-importanza: "obbligatorio"
-include: ""
-level: '3.1'
+header: |
+  Impostare il riuso per un team o un utente
+importanza: obbligatorio
+include: ''
+level: 3.1
 links:
-- BIS-007: null
-- BIS-008: null
+- BIS-007: 7gXBU6MWY4Jqe5zDpCOhfP2--Jwyof4hMoCqrg7Z2Rk=
+- BIS-008: Zvx9NpHxyNWyp99oXQPlzlk-LwzrzzZkTAX2-KT8q68=
+- BIS-035: WbgTvVIfiSWKguYB_po7_G2bll-7DRiJ7RFn7iU2Iw8=
 normative: true
-note: ""
+note: ''
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: 8v1LuPGWPQ9ucfxH__YceFsZ9Dg2hWtwt7vljlRNHbA=
+stato: confermato
 text: |
   **Obiettivo.** L'[amministratore LiteLLM](gls:amministratore-litellm) esclude dal [riuso](gls:riuso) un [team](gls:team) o un [utente](gls:utente), oppure revoca l'esclusione, per controllare dove il riuso è ammesso.
 
@@ -21,10 +23,12 @@ text: |
 
   **Trigger.** L'amministratore sceglie di cambiare l'esclusione.
 
-  **Postcondizioni.** La disattivazione del riuso per il team o l'utente scelto ha il valore indicato; le [impostazioni effettive](gls:impostazione-effettiva) degli utenti interessati lo riflettono.
+  **Postcondizioni.**
+  - La disattivazione del riuso per il team o l'utente scelto ha il valore indicato; le [impostazioni effettive](gls:impostazione-effettiva) degli utenti interessati lo riflettono.
+  - Le [impostazioni di riuso](gls:impostazione-di-riuso) scelte dagli utenti sono invariate: l'amministratore non può attivarle al loro posto.
 
   **Scenario principale.**
   1. L'amministratore seleziona un team o un utente.
-  2. Il sistema mostra se il riuso è disattivato per il team o per l'utente e, per un utente, anche la sua [impostazione di riuso](gls:impostazione-di-riuso) e quella effettiva.
+  2. Il sistema mostra se il riuso è disattivato per il team o per l'utente e, per un utente, anche la sua impostazione di riuso e quella effettiva.
   3. L'amministratore disattiva il riuso o revoca la disattivazione.
   4. Il sistema registra la scelta e mostra le impostazioni effettive risultanti.

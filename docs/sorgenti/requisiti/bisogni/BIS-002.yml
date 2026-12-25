@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "CAP p. 8; DT-G §Informazioni; DT-A"
-header: "Sapere chi spende"
-level: '1.2'
+fonte: CAP p. 8; V3D12; VE3 §5
+header: |
+  Sapere chi spende
+level: 1.2
 links: []
 normative: true
-note: "Modifica del capitolato: va registrata in un verbale esterno approvato."
+note: |
+  Modifica del capitolato registrata in V3D12 e confermata con V5D1. Che ogni utente appartenga a un solo team è un'ipotesi (RVD-2).
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: BJi_4Bdwbx84qK_bOGZ28u8-BEGFgHvVkmPKCEW3XXM=
+stato: confermato
 text: |
   Var Group vuole attribuire costi e consumi dell'IA a chi li genera. Il capitolato indica team, progetto e utente; nell'incontro del 2026-11-23 Var Group ha ristretto le dimensioni a utente e team, escludendo organizzazione e progetto perché richiederebbero una configurazione manuale.

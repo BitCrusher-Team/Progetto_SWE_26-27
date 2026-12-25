@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-G §Sicurezza e accessi; DT-A; CAP p. 10"
-header: "Nessuna fuga di dati tra team"
+fonte: V3D2; VE3 §2; V4D1; V5D4; V5D9; CAP p. 10
+header: |
+  Nessuna fuga di dati tra team
 level: '1.10'
 links: []
 normative: true
-note: ""
+note: |
+  Il valore 0,2 della soglia è un'ipotesi da validare nel PoC (V5D4). V5D9 rimanda a «RTD17»: si intende RFD-17.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: hucrrdNtmHaAOEJzoYPTtcM-t4GhcJ6dyj8rHbMzkvU=
+stato: confermato
 text: |
-  Una risposta non deve mai raggiungere un utente che non ha accesso ai dati su cui si basa: un elemento nato nel team HR non deve arrivare a un altro reparto.
+  Una risposta non deve mai raggiungere un utente che non ha accesso ai dati su cui si basa: un elemento nato nel team HR non deve arrivare a un altro reparto. Gli ambiti di condivisione sono utente, team e globale. Un nuovo elemento eredita l'ambito del team d'origine; può diventare globale solo se riguarda informazioni comuni, cioè se la confidenza che contenga dati sensibili è sotto una soglia che l'amministratore vede e configura.

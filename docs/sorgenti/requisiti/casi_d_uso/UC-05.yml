@@ -1,29 +1,34 @@
 active: true
-attore_primario: "Utente"
-attori_secondari: ""
+attore_primario: Utente
+attori_secondari: ''
 derived: false
-header: "Eliminare propri elementi conservati"
-importanza: "desiderabile"
-include: "UC-04"
-level: '2.4'
+header: |
+  Eliminare propri elementi conservati
+importanza: opzionale
+include: UC-04
+level: 2.4
 links:
-- BIS-027: null
+- BIS-027: lLxNeHRXa9bt36J_PiCrgkhpL7hHUb_xDCRQw0gFYnQ=
+- BIS-039: d7aareKeB8CPbgpRZsGnkiMN2hGv-VdrN3sBjGBPNIg=
 normative: true
-note: ""
+note: |
+  Opzionale per V4D4. Il termine di cancellazione è confermato in V5D12 (RVO-4).
 ref: ''
-reviewed: null
-stato: "ipotesi"
+reviewed: QHfcLPJEjaDydD6im49dPxjcHFZbPWvUS9wv2LHuBGg=
+stato: confermato
 text: |
-  **Obiettivo.** L'[utente](gls:utente) toglie dal sistema risposte alle proprie richieste che non vuole siano conservate.
+  **Obiettivo.** L'[utente](gls:utente) toglie dal sistema risposte e piani nati dai propri turni che non vuole siano conservati.
 
   **Precondizioni.** L'utente è autenticato presso il sistema.
 
   **Trigger.** L'utente sceglie di eliminare elementi.
 
-  **Postcondizioni.** Gli [elementi conservati](gls:elemento-conservato) scelti non sono più [validi](gls:elemento-valido) e non compaiono più nell'elenco.
+  **Postcondizioni.**
+  - Gli [elementi conservati](gls:elemento-conservato) scelti non sono più [validi](gls:elemento-valido): il sistema non li usa e non li mostra in alcun elenco.
+  - Entro 1 settimana dall'eliminazione il sistema ne ha cancellato il contenuto, la [richiesta d'origine](gls:richiesta-d-origine) e ogni dato ricavato da essi.
 
   **Scenario principale.**
-  1. L'utente seleziona, tra i propri elementi conservati (UC-04, incluso), quelli da eliminare.
+  1. L'utente seleziona uno o più dei propri elementi conservati (UC-04, incluso).
   2. L'utente conferma l'eliminazione.
   3. Il sistema elimina gli elementi e conferma l'esito.
 

@@ -1,13 +1,15 @@
 active: true
 derived: false
-fonte: "DT-A"
-header: "Client e percorso delle richieste"
-level: '1.24'
+fonte: V3D11; VE3 §1; V5D8; VE5 §2
+header: |
+  Client e percorso delle richieste
+level: 1.24
 links: []
 normative: true
-note: "Da confermare che Claude Desktop sia configurato in modalità di inferenza di terze parti, con LiteLLM come gateway."
+note: |
+  Da confermare che Claude Desktop sia configurato in modalità di inferenza di terze parti, con LiteLLM come gateway.
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: ToqBLCw9zgY33aFwapwCmosEd9Zce-Oz5HVL9L1QPoM=
+stato: confermato
 text: |
-  Gli utenti usano l'agente di Anthropic nell'applicativo Claude; tutte le richieste passano dagli endpoint di LiteLLM.
+  Gli utenti usano l'agente di Anthropic nell'applicativo Claude; tutte le richieste passano dagli endpoint di LiteLLM. Il sistema non deve modificarle, salvo l'aggiunta del piano, e deve usare il modello scelto dall'utente, lo stesso per pianificare e per eseguire: per ora non si introduce un modello più economico.

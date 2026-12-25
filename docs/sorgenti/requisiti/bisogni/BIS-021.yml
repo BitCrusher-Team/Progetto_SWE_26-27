@@ -1,13 +1,14 @@
 active: true
 derived: false
-fonte: "DT-G §Dashboard"
-header: "Le ottimizzazioni funzionano?"
-level: '1.21'
+fonte: V3D5; V4D6; V4D10
+header: |
+  Le ottimizzazioni funzionano?
+level: 1.21
 links: []
 normative: true
-note: "Da chiarire se «categorie di utenti» significa team."
+note: 'Ipotesi: le «categorie di utenti» sono i team (RFO-39).'
 ref: ''
-reviewed: null
-stato: "dichiarato"
+reviewed: Q8hueh0SLXfwDJTeNtkORBAb52fJgksLVY098K9WU5w=
+stato: confermato
 text: |
-  La dashboard deve far capire se le ottimizzazioni funzionano, e se funzionano solo per certe categorie di utenti.
+  La dashboard deve far capire se le ottimizzazioni funzionano, e se funzionano solo per certe categorie di utenti. Servono viste pronte solo per le informazioni che portano a un'azione; per il resto i dati registrati, compreso l'uso di ogni ottimizzazione, devono permettere interrogazioni ad hoc.
