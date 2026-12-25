@@ -312,6 +312,13 @@
                     data-bs-placement="left"
                     title="BIS-038">1.38 Decidere per ogni richiesta (BIS-038)</a>
                 </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BIS-039"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BIS-039">1.39 Chi vede e gestisce gli elementi conservati (BIS-039)</a>
+                </li>
                 </ul>
                 </ul>
             </ul>
@@ -358,7 +365,7 @@
       <H1><p>Test document for development of <em>Doorstop</em></p></H1>
       <h2 id="BIS-001">1.1 Pagare una sola volta le domande equivalenti <small>(BIS-001)</small></h2>
 <p>Var Group paga a consumo ogni richiesta ai modelli, anche quando una domanda equivalente ha già ricevuto risposta, e vuole evitare di pagare più volte la stessa risposta.</p>
-<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
 <table>
 <thead>
 <tr>
@@ -379,7 +386,7 @@
 </table>
 <h2 id="BIS-002">1.2 Sapere chi spende <small>(BIS-002)</small></h2>
 <p>Var Group vuole attribuire costi e consumi dell'IA a chi li genera. Il capitolato indica team, progetto e utente; nell'incontro del 2026-11-23 Var Group ha ristretto le dimensioni a utente e team, escludendo organizzazione e progetto perché richiederebbero una configurazione manuale.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a>, <a href="UC.html#UC-19">UC-19 Impostare un budget</a></p>
 <table>
 <thead>
 <tr>
@@ -390,32 +397,7 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>CAP p. 8; DT-G §Informazioni; DT-A</td>
-</tr>
-<tr>
-<td>stato</td>
-<td>dichiarato</td>
-</tr>
-<tr>
-<td>note</td>
-<td>Modifica del capitolato: va registrata in un verbale esterno approvato.</td>
-</tr>
-</tbody>
-</table>
-<h2 id="BIS-003">1.3 Misurare il risparmio reale <small>(BIS-003)</small></h2>
-<p>Var Group vuole misurare il risparmio reale prodotto dalla cache. Il monitoraggio dei costi spetta agli amministratori di LiteLLM; per l'utente il dato è accessorio.</p>
-<p><em>Child links:</em> <a href="DP.html#DP-5">DP-5 Gruppo di controllo per il costo evitato del riuso di piano</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
-<table>
-<thead>
-<tr>
-<th>Attribute</th>
-<th>Value</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>fonte</td>
-<td>CAP p. 8; DT-A</td>
+<td>CAP p. 8; V3D12; VE3 §5</td>
 </tr>
 <tr>
 <td>stato</td>
@@ -423,12 +405,41 @@
 </tr>
 <tr>
 <td>note</td>
-<td>La seconda frase è dichiarata (DT-A), non scritta nel capitolato.</td>
+<td>Modifica del capitolato registrata in V3D12 e confermata con V5D1. Che ogni utente appartenga a un solo team è un'ipotesi (RVD-2).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-003">1.3 Misurare il risparmio reale <small>(BIS-003)</small></h2>
+<p>Var Group vuole misurare il risparmio reale prodotto dalla cache. Il monitoraggio dei costi spetta agli amministratori di LiteLLM; per l'utente il dato è accessorio.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-5">DP-5 Gruppo di controllo per il costo evitato del riuso di piano</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>CAP p. 8; VE3 §5</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>La seconda frase viene dal verbale esterno 3 (§5), non dal capitolato.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-004">1.4 Budget e avvisi <small>(BIS-004)</small></h2>
-<p>Var Group vuole definire budget di spesa e ricevere avvisi automatici quando la spesa li supera.</p>
+<p>Var Group vuole definire budget di spesa e ricevere avvisi automatici quando la spesa li supera. Le richieste si bloccano solo a budget esaurito; gli aumenti di budget si chiedono per posta e non passano dal sistema.</p>
 <p><em>Child links:</em> <a href="UC.html#UC-19">UC-19 Impostare un budget</a></p>
 <table>
 <thead>
@@ -440,7 +451,7 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>CAP p. 8</td>
+<td>CAP p. 8; VE3 §8; V4D7</td>
 </tr>
 <tr>
 <td>stato</td>
@@ -448,7 +459,11 @@
 </tr>
 <tr>
 <td>note</td>
-<td>LiteLLM gestisce già un budget per persona (DT-G §Informazioni): verificare che cosa offre la v1.106.7 prima di stabilire che cosa resta da realizzare.</td>
+<td>Aperto in V4D7: verificare se LiteLLM v1.106.7 invia già avvisi per posta e chiedere se gli avvisi rientrano nel perimetro. Il portale aziendale gestisce già i budget per team e per utente (VE4 §2): va chiarito che cosa resta da realizzare.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -465,7 +480,7 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>CAP p. 8-9</td>
+<td>CAP p. 8-9; V4D5</td>
 </tr>
 <tr>
 <td>stato</td>
@@ -486,21 +501,25 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>CAP p. 9; DT-A</td>
+<td>CAP p. 9; V3D13; VE4 §8</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
 <td>La voce near-real-time del Glossario di progetto parla di pochi secondi: va corretta.</td>
 </tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
 </tbody>
 </table>
 <h2 id="BIS-007">1.7 Riuso selettivo <small>(BIS-007)</small></h2>
-<p>Il caching deve poter essere attivato o disattivato per un singolo team o per un singolo utente.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione delle proprie risposte</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
+<p>Il caching deve poter essere attivato o disattivato per un singolo team o per un singolo utente: per il team decide l'amministratore, per l'utente sia l'amministratore sia l'utente stesso. Riuso e conservazione sono attivi per chi non ha mai cambiato le proprie impostazioni. Le impostazioni cambiano solo se l'utente lo chiede esplicitamente: non è l'agente a decidere.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
 <table>
 <thead>
 <tr>
@@ -511,21 +530,25 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Caching semantico</td>
+<td>V3D1; V4D2; V4D3; V5D2</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Gli appunti non dicono chi attiva e disattiva: per team è l'amministratore; per il singolo utente può essere l'amministratore, l'utente stesso o entrambi.</td>
+<td>Il comando dell'utente sul riuso vale sia per le risposte sia per i piani, che VE4 chiama «rielaborazione» (V4D3). Il canale concordato è una skill riconosciuta dal back-end (V4D2).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-008">1.8 Precedenza dell'amministratore <small>(BIS-008)</small></h2>
 <p>Quando l'amministratore disattiva il caching per un team o un utente, la sua scelta prevale su quella dell'utente; l'amministratore non può invece attivarlo al posto dell'utente.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione delle proprie risposte</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
 <table>
 <thead>
 <tr>
@@ -536,21 +559,25 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-A (2026-11-25)</td>
+<td>VE3 §3; VE4 §2</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Da confermare se la regola vale separatamente per riuso e conservazione.</td>
+<td>La regola vale separatamente per riuso e conservazione: sono due impostazioni distinte e conta quella effettiva (VE4 §2).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-009">1.9 Solo il primo turno <small>(BIS-009)</small></h2>
-<p>Il caching riguarda soltanto il primo turno delle conversazioni (prompt one-shot); le conversazioni a più turni sono affidate a un altro gruppo.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<p>Il caching riguarda soltanto il primo turno delle conversazioni (prompt one-shot), che comprende l'intero ciclo dell'agente fino alla risposta finale; le conversazioni a più turni sono affidate a un altro gruppo.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
 <table>
 <thead>
 <tr>
@@ -561,21 +588,17 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Caching semantico; DT-A</td>
+<td>V3D1; V4D16</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
-</tr>
-<tr>
-<td>note</td>
-<td>Da chiarire se le richieste che proseguono il primo turno dopo l'uso di uno strumento rientrano nel perimetro.</td>
+<td>confermato</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-010">1.10 Nessuna fuga di dati tra team <small>(BIS-010)</small></h2>
-<p>Una risposta non deve mai raggiungere un utente che non ha accesso ai dati su cui si basa: un elemento nato nel team HR non deve arrivare a un altro reparto.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a>, <a href="UC.html#UC-09">UC-09 Consentire l'ambito globale agli elementi di un team</a></p>
+<p>Una risposta non deve mai raggiungere un utente che non ha accesso ai dati su cui si basa: un elemento nato nel team HR non deve arrivare a un altro reparto. Gli ambiti di condivisione sono utente, team e globale. Un nuovo elemento eredita l'ambito del team d'origine; può diventare globale solo se riguarda informazioni comuni, cioè se la confidenza che contenga dati sensibili è sotto una soglia che l'amministratore vede e configura.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-04">UC-04 Consultare i propri elementi conservati</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a>, <a href="UC.html#UC-09">UC-09 Consentire l'ambito globale agli elementi di un team</a></p>
 <table>
 <thead>
 <tr>
@@ -586,17 +609,25 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Sicurezza e accessi; DT-A; CAP p. 10</td>
+<td>V3D2; VE3 §2; V4D1; V5D4; V5D9; CAP p. 10</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Il valore 0,2 della soglia è un'ipotesi da validare nel PoC (V5D4). V5D9 rimanda a «RTD17»: si intende RFD-17.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-011">1.11 Risposte che dipendono dagli accessi <small>(BIS-011)</small></h2>
 <p>Se la stessa domanda può avere risposte diverse per utenti con accessi diversi ai dati privati, la risposta non va conservata.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
 <table>
 <thead>
 <tr>
@@ -607,11 +638,11 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Sicurezza e accessi</td>
+<td>V3D2; VE3 §2</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
@@ -620,8 +651,8 @@
 </tbody>
 </table>
 <h2 id="BIS-012">1.12 Retention e controllo <small>(BIS-012)</small></h2>
-<p>Ogni elemento in cache deve avere una retention. Un amministratore della cache deve poter far scadere gli elementi o prolungarne la retention, anche per eliminare un dato sensibile finito in cache. La retention deve essere verificabile alla fine del flusso, in produzione.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
+<p>Ogni elemento in cache deve avere una retention, verificabile alla fine del flusso, in produzione; è accettabile una retention uniforme per tutti i team. Un amministratore della cache deve poter far scadere gli elementi o prolungarne la retention, anche per eliminare un dato sensibile finito in cache. Gli elementi scaduti non vanno più usati né mostrati, e non serve un archivio storico.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
 <table>
 <thead>
 <tr>
@@ -632,17 +663,25 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Retention e controllo della cache; DT-A</td>
+<td>V3D3; VE3 §3; V4D5; V5D5; V5D11</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>V4D5 aveva approvato la retention per team; V5D5 la giudica non necessaria (scrive «per singolo tema»: si intende team). Resta come requisito opzionale (RFZ-2).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-013">1.13 Confidenza di sensibilità <small>(BIS-013)</small></h2>
 <p>Per ogni elemento in cache deve essere visibile la confidenza che contenga dati sensibili.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-09">UC-09 Consentire l'ambito globale agli elementi di un team</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a></p>
 <table>
 <thead>
 <tr>
@@ -653,17 +692,17 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Retention e controllo della cache</td>
+<td>V3D3</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-014">1.14 Domande non permanenti <small>(BIS-014)</small></h2>
-<p>Le domande di natura non permanente, come «che tempo fa oggi», non vanno conservate, oppure vanno conservate con una retention di un giorno o meno.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
+<p>Le domande di natura non permanente, come «che tempo fa oggi», non vanno conservate, oppure vanno conservate con una retention di al più una settimana.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
 <table>
 <thead>
 <tr>
@@ -674,17 +713,25 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Retention e controllo della cache</td>
+<td>V3D3; VE4 §3; V5D13</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>V3D3 fissava un giorno: VE4 §3 e V5D13 lo sostituiscono con una settimana. È un limite massimo: il prodotto può usare una durata minore.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-015">1.15 Soglia e invalidazione <small>(BIS-015)</small></h2>
 <p>Il capitolato chiede una soglia di similarità configurabile e l'invalidazione per TTL e per versioning.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
 <table>
 <thead>
 <tr>
@@ -703,12 +750,16 @@
 </tr>
 <tr>
 <td>note</td>
-<td>Sono soluzioni proposte: nei requisiti compaiono come severità del riconoscimento, retention e scadenza. Il versioning resta da definire (BIS-016).</td>
+<td>Sono soluzioni proposte: nei requisiti compaiono come severità del riconoscimento, retention e scadenza; la soglia è descritta in DP-2. Del versioning è coperto solo il cambio di modello (RFO-19): il resto è in BIS-016.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-016">1.16 Le informazioni interne cambiano <small>(BIS-016)</small></h2>
-<p>Quando cambiano le informazioni interne su cui si basa una risposta, cambia anche ciò che si può riusare.</p>
+<p>Quando cambiano le informazioni interne su cui si basa una risposta, cambia anche ciò che si può riusare (per deprecazione).</p>
 <table>
 <thead>
 <tr>
@@ -719,7 +770,7 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-A</td>
+<td>VE3 §2</td>
 </tr>
 <tr>
 <td>stato</td>
@@ -729,11 +780,15 @@
 <td>note</td>
 <td>Nessun requisito per ora: serve sapere da Var Group quali cambiamenti il sistema può osservare. Doorstop segnala che il bisogno non ha figli: è voluto.</td>
 </tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
 </tbody>
 </table>
 <h2 id="BIS-017">1.17 Latenza <small>(BIS-017)</small></h2>
-<p>Il sistema non deve aggiungere più di 500 ms al tempo di risposta normale.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="DP.html#DP-4">DP-4 Tempo per livello, salto dei livelli e rami paralleli</a></p>
+<p>Il sistema non deve aggiungere più di 500 ms al tempo di risposta normale. Di questi, al più 10 ms per cercare una richiesta identica, 200 ms per il riconoscimento di equivalenza e 250 ms per la scelta del piano. Le misure si fanno su 100 richieste in sequenza.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-4">DP-4 Tempo per livello, salto dei livelli e rami paralleli</a></p>
 <table>
 <thead>
 <tr>
@@ -744,21 +799,25 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Prestazioni; DT-A</td>
+<td>V3D4; V4D11; VE4 §8</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Da concordare il percentile e il punto di misura.</td>
+<td>Percentile e punto di misura restano da concordare (VE4 §8): RPO-1 propone il 95° percentile e il primo frammento della risposta.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-018">1.18 Risparmio e accuratezza <small>(BIS-018)</small></h2>
-<p>Il risparmio non deve essere totale: va bilanciato con l'accuratezza. Un risparmio del 50% è più che buono con un'accuratezza alta: almeno l'80% secondo gli appunti di gruppo, 90 casi giusti su 100 secondo gli appunti di Alex Singh.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<p>Il risparmio non deve essere totale: va bilanciato con l'accuratezza. Un risparmio di circa il 50% è più che buono con un'accuratezza del riuso di almeno il 90%, con una confidenza del 95%. Se il massimo raggiungibile è inferiore la soglia può essere abbassata: un sistema fermo all'80% non va scartato.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
 <table>
 <thead>
 <tr>
@@ -769,15 +828,19 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Prestazioni; DT-A</td>
+<td>V3D4; V3D15; V4D11; V4D12</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Contraddizione tra 80% e 90%: va risolta con Var Group prima di fissare RQ-01.</td>
+<td>V4D12 chiude la questione tra 80% e 90% aperta in V3D15. Restano da definire la base di calcolo del risparmio (V4D11) e la misura dell'accuratezza (VE4 §9).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -794,17 +857,17 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-A</td>
+<td>VE3 §4; VE4 §2</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-020">1.20 Lettore in ombra <small>(BIS-020)</small></h2>
-<p>Var Group suggerisce un «lettore in ombra» per stimare la confidenza e calibrare le soglie sul ragionamento.</p>
-<p><em>Child links:</em> <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<p>Var Group approva un «lettore in ombra» come fase precedente al rilascio: stima la confidenza e calibra le soglie prima di attivare il riuso. Finché è attivo per un team, per quel team non si riusa nulla. All'amministratore vanno mostrate le coppie non ancora giudicate.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
 <table>
 <thead>
 <tr>
@@ -815,16 +878,20 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-A</td>
+<td>V3D14; V4D5; V5D6</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Il giudizio delle coppie può essere limitato a un team piccolo (VE5 §2).</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-021">1.21 Le ottimizzazioni funzionano? <small>(BIS-021)</small></h2>
-<p>La dashboard deve far capire se le ottimizzazioni funzionano, e se funzionano solo per certe categorie di utenti.</p>
+<p>La dashboard deve far capire se le ottimizzazioni funzionano, e se funzionano solo per certe categorie di utenti. Servono viste pronte solo per le informazioni che portano a un'azione; per il resto i dati registrati, compreso l'uso di ogni ottimizzazione, devono permettere interrogazioni ad hoc.</p>
 <p><em>Child links:</em> <a href="DP.html#DP-5">DP-5 Gruppo di controllo per il costo evitato del riuso di piano</a>, <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a></p>
 <table>
 <thead>
@@ -836,21 +903,21 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Dashboard</td>
+<td>V3D5; V4D6; V4D10</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Da chiarire se «categorie di utenti» significa team.</td>
+<td>Ipotesi: le «categorie di utenti» sono i team (RFO-39).</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-022">1.22 Riconoscere il riuso <small>(BIS-022)</small></h2>
-<p>Deve essere visibile subito se una risposta proviene dalla cache, ad esempio con un testo all'inizio o alla fine della risposta.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a></p>
+<p>Deve essere visibile subito se una risposta proviene dalla cache, ad esempio con un testo all'inizio o alla fine della risposta. Anche il riuso del piano va segnalato, con un indicatore distinto.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
 <table>
 <thead>
 <tr>
@@ -861,21 +928,21 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Interfaccia utente; DT-A</td>
+<td>V3D6; V4D10</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Gli appunti di gruppo dicono «inizio o fine», quelli di Alex Singh «alla fine».</td>
+<td>V3D6 ammette inizio o fine; il gruppo ha scelto la fine (RFO-3).</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-023">1.23 Continuità del servizio <small>(BIS-023)</small></h2>
 <p>Var Group vuole continuità del servizio: il caching è un processo di supporto e non deve impedire alle richieste di ricevere risposta.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta a una richiesta di primo turno</a>, <a href="DP.html#DP-4">DP-4 Tempo per livello, salto dei livelli e rami paralleli</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-4">DP-4 Tempo per livello, salto dei livelli e rami paralleli</a></p>
 <table>
 <thead>
 <tr>
@@ -886,16 +953,17 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-A</td>
+<td>V3D14; VE3 §4; V4D12</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-024">1.24 Client e percorso delle richieste <small>(BIS-024)</small></h2>
-<p>Gli utenti usano l'agente di Anthropic nell'applicativo Claude; tutte le richieste passano dagli endpoint di LiteLLM.</p>
+<p>Gli utenti usano l'agente di Anthropic nell'applicativo Claude; tutte le richieste passano dagli endpoint di LiteLLM. Il sistema non deve modificarle, salvo l'aggiunta del piano, e deve usare il modello scelto dall'utente, lo stesso per pianificare e per eseguire: per ora non si introduce un modello più economico.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
 <table>
 <thead>
 <tr>
@@ -906,15 +974,19 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-A</td>
+<td>V3D11; VE3 §1; V5D8; VE5 §2</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
 <td>Da confermare che Claude Desktop sia configurato in modalità di inferenza di terze parti, con LiteLLM come gateway.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -930,20 +1002,24 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Informazioni; DT-A; CAP p. 10</td>
+<td>V3D7; V3D11; CAP p. 10</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
 <td>Attenua il vincolo del capitolato «LiteLLM come proxy base (non reinventarlo)».</td>
 </tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
 </tbody>
 </table>
 <h2 id="BIS-026">1.26 Esclusioni dal perimetro <small>(BIS-026)</small></h2>
-<p>Non rientrano nel progetto la classificazione dei dati in Gold, Silver e Bronze e le organizzazioni e i progetti come dimensioni di attribuzione.</p>
+<p>Non rientrano nel progetto la classificazione dei dati in Gold, Silver e Bronze, le organizzazioni e i progetti come dimensioni di attribuzione, e il progetto come ambito di condivisione.</p>
 <table>
 <thead>
 <tr>
@@ -954,11 +1030,11 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Informazioni; DT-A</td>
+<td>V3D7; V3D12; V4D1</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
@@ -967,8 +1043,8 @@
 </tbody>
 </table>
 <h2 id="BIS-027">1.27 Dati personali conservati <small>(BIS-027)</small></h2>
-<p>Le richieste conservate possono contenere dati personali: l'interessato ha diritto di accedervi e di ottenerne la cancellazione, e il capitolato richiede un responsabile del trattamento.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-03">UC-03 Impostare la conservazione delle proprie risposte</a>, <a href="UC.html#UC-04">UC-04 Consultare i propri elementi conservati</a>, <a href="UC.html#UC-05">UC-05 Eliminare propri elementi conservati</a></p>
+<p>Le richieste conservate possono contenere dati personali: l'interessato ha diritto di accedervi e di ottenerne la cancellazione, e il capitolato richiede un responsabile del trattamento. Il contenuto derivato da un elemento eliminato o scaduto va cancellato entro una settimana.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a>, <a href="UC.html#UC-04">UC-04 Consultare i propri elementi conservati</a>, <a href="UC.html#UC-05">UC-05 Eliminare propri elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a></p>
 <table>
 <thead>
 <tr>
@@ -979,21 +1055,25 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>NOR-GDPR artt. 15 e 17; CAP p. 5</td>
+<td>NOR-GDPR artt. 15 e 17; CAP p. 5; V5D12</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>ipotesi</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Ipotesi interna: va confermata con Var Group e con il responsabile del trattamento.</td>
+<td>Var Group ha confermato il termine di cancellazione (V5D12). Resta da indicare il responsabile del trattamento (CAP p. 5).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-028">1.28 Vincoli dell'ambiente Anthropic <small>(BIS-028)</small></h2>
 <p>Nei modelli Claude attuali un blocco di ragionamento è legato a tutto ciò che lo precede: istruzioni di sistema, strumenti e messaggi. Se cambia, il blocco non è più valido. Il prompt caching di Anthropic riconosce solo prefissi identici.</p>
-<p><em>Child links:</em> <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
 <table>
 <thead>
 <tr>
@@ -1073,8 +1153,8 @@
 </tbody>
 </table>
 <h2 id="BIS-032">1.32 Dove si può ottimizzare il ragionamento <small>(BIS-032)</small></h2>
-<p>Var Group chiede di individuare dove si può ottimizzare il ragionamento nei prompt one-shot, con un elenco delle aree.</p>
-<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
+<p>Var Group chiede di individuare dove si può ottimizzare il ragionamento nei prompt one-shot, con un elenco delle aree; indica le <a href="gls:skill">skill</a> e gli <a href="gls:strumento">strumenti</a> come aree candidate.</p>
+<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
 <table>
 <thead>
 <tr>
@@ -1085,7 +1165,7 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-A</td>
+<td>V3D16; VE3 §1</td>
 </tr>
 <tr>
 <td>stato</td>
@@ -1093,13 +1173,17 @@
 </tr>
 <tr>
 <td>note</td>
-<td>Da confermare se è un'analisi da consegnare o una funzione del prodotto.</td>
+<td>Aperto in V3D16: va chiarito se è un documento da consegnare o una funzione del prodotto. RVD-1 assume il documento.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-033">1.33 Ottimizzare parti dell'agente <small>(BIS-033)</small></h2>
-<p>Opzionale: ottimizzare singole parti dell'attività dell'agente, ad esempio ridurre le <a href="gls:skill">skill</a> e gli <a href="gls:strumento">strumenti</a> considerati in base alla domanda, così da usare meno contesto e meno ragionamento. Var Group suggerisce una RAG.</p>
-<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
+<p>Opzionale: ottimizzare singole parti dell'attività dell'agente, così da usare meno contesto e meno ragionamento. Var Group aveva suggerito una RAG per ridurre le <a href="gls:skill">skill</a> e gli <a href="gls:strumento">strumenti</a> considerati; ha poi accettato, come punto di partenza da valutare nel PoC, il riuso dei passi con cui l'agente ha già risolto una richiesta simile quando la risposta non è in cache.</p>
+<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
 <table>
 <thead>
 <tr>
@@ -1110,15 +1194,19 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Parti opzionali; DT-A</td>
+<td>V3D9; VE4 §5; V4D9; V4D3</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Nessun requisito per ora: serve prima uno studio di fattibilità. Doorstop segnala che il bisogno non ha figli: è voluto.</td>
+<td>È il bisogno del riuso di piano (DP-3). I requisiti che ne discendono sono desiderabili perché la richiesta è opzionale. Il guadagno va misurato nel PoC.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -1135,16 +1223,17 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Parti opzionali</td>
+<td>V3D10</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-035">1.35 Gestione nella dashboard di LiteLLM <small>(BIS-035)</small></h2>
 <p>Opzionale: integrare la gestione della cache nella dashboard di LiteLLM, così che l'amministratore della cache coincida con l'amministratore di LiteLLM e i controlli di accesso esistano già.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
 <table>
 <thead>
 <tr>
@@ -1155,16 +1244,17 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-G §Parti opzionali; DT-A</td>
+<td>V3D8</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-036">1.36 FinOps in LiteLLM <small>(BIS-036)</small></h2>
 <p>Opzionale: integrare la dashboard FinOps in LiteLLM.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a>, <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a>, <a href="UC.html#UC-19">UC-19 Impostare un budget</a>, <a href="UC.html#UC-20">UC-20 Consultare la previsione di spesa</a></p>
 <table>
 <thead>
 <tr>
@@ -1175,17 +1265,17 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>DT-A</td>
+<td>VE3 §7</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 </tbody>
 </table>
 <h2 id="BIS-038">1.38 Decidere per ogni richiesta <small>(BIS-038)</small></h2>
-<p>Per ogni richiesta il sistema stabilisce se la risposta è cachabile, se è già presente in cache o se conviene saltare del tutto le ottimizzazioni.</p>
-<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a></p>
+<p>Per ogni richiesta il sistema stabilisce se la risposta è cachabile, se è già presente in cache o se conviene saltare del tutto le ottimizzazioni. Non sono cachabili la risposta e il piano di un turno in cui il provider ha dato errore o non ha risposto in tempo.</p>
+<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
 <table>
 <thead>
 <tr>
@@ -1196,11 +1286,40 @@
 <tbody>
 <tr>
 <td>fonte</td>
-<td>V3D1; VE3 §1</td>
+<td>V3D1; VE3 §1; V5D10</td>
 </tr>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
+</tr>
+</tbody>
+</table>
+<h2 id="BIS-039">1.39 Chi vede e gestisce gli elementi conservati <small>(BIS-039)</small></h2>
+<p>L'amministratore vede e gestisce tutti gli elementi conservati, compresi i dati dell'utente che li ha generati, come la mail. L'utente vede e gestisce soltanto i propri.</p>
+<p><em>Child links:</em> <a href="UC.html#UC-04">UC-04 Consultare i propri elementi conservati</a>, <a href="UC.html#UC-05">UC-05 Eliminare propri elementi conservati</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fonte</td>
+<td>V5D2; V5D3</td>
+</tr>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Chiude V4D8, che aveva lasciato aperto l'accesso dell'amministratore ai singoli elementi.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
