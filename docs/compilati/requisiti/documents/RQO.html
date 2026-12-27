@@ -140,8 +140,8 @@
     <div class="bd-intro ps-lg-4">
       <H1><p>Test document for development of <em>Doorstop</em></p></H1>
       <h2 id="RQO-1">1.1 Accuratezza del riuso <small>(RQO-1)</small></h2>
-<p>Sul carico di riferimento, in almeno l'80% delle richieste servite con <a href="gls:riuso">riuso</a> la richiesta e la <a href="gls:richiesta-d-origine">richiesta d'origine</a> dell'<a href="gls:elemento-conservato">elemento conservato</a> riusato sono <a href="gls:richieste-equivalenti">richieste equivalenti</a> secondo valutatori umani, con un livello di confidenza del 95%.</p>
-<p>Equivalentemente, i <a href="gls:falso-hit">falsi hit</a> sono al più il 20% dei riusi.</p>
+<p>Sul carico di riferimento, in almeno il 90% delle richieste servite con <a href="gls:riuso-integrale">riuso integrale</a> per equivalenza la richiesta e la <a href="gls:richiesta-d-origine">richiesta d'origine</a> dell'<a href="gls:elemento-conservato">elemento conservato</a> riusato sono <a href="gls:richieste-equivalenti">richieste equivalenti</a> secondo valutatori umani, con un livello di confidenza del 95%.</p>
+<p>Equivalentemente, i <a href="gls:falso-hit">falsi hit</a> sono al più il 10% dei riusi.</p>
 <p><em>Parent links:</em> <a href="BIS.html#BIS-018">BIS-018 Risparmio e accuratezza</a>, <a href="BIS.html#BIS-019">BIS-019 Il punto di equilibrio</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a>, <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a></p>
 <table>
 <thead>
@@ -153,19 +153,27 @@
 <tbody>
 <tr>
 <td>stato</td>
-<td>dichiarato</td>
+<td>confermato</td>
 </tr>
 <tr>
 <td>verifica</td>
-<td>Valutazione probabilistica su un campione di coppie (richiesta, richiesta d'origine) giudicate da valutatori umani, provenienti dal lettore in ombra (UC-15) e dall'insieme di valutazione del gruppo: il limite inferiore dell'intervallo di confidenza al 95% non è sotto l'80%.</td>
+<td>Valutazione probabilistica su un campione di coppie (richiesta, richiesta d'origine) giudicate da valutatori umani, provenienti dal lettore in ombra (UC-15) e dall'insieme di valutazione del gruppo: il limite inferiore dell'intervallo di confidenza al 95% non è sotto il 90%.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>decisione</td>
-<td>V3D4; V3D15</td>
+<td>V3D4; V3D15; V4D12</td>
 </tr>
 <tr>
 <td>note</td>
-<td>La soglia è ancora da decidere, in base all'efficacia raggiungibile dal sistema che stiamo costruendo. Il gruppo propone il 90%. Il punto di equilibrio con il risparmio (RQD-1) resta da trovare. «Sul 95% dei campioni» è inteso come livello di confidenza del 95%: da confermare. Da decidere se distinguere i riusi «imprecisi ma pertinenti» da quelli «non pertinenti» (BIS-019) con una seconda soglia.</td>
+<td>Soglia del 90% confermata in V4D12 (chiude V3D15). Il punto di equilibrio con il risparmio (RQD-1) resta da trovare. «Sul 95% dei campioni» è inteso come livello di confidenza del 95%: da confermare. Da decidere se distinguere i riusi «imprecisi ma pertinenti» da quelli «non pertinenti» (BIS-019) con una seconda soglia.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -190,12 +198,20 @@
 <td>Test A/B: lo stesso insieme di richieste di prova si invia con il sistema funzionante e con le funzioni di riuso e di conservazione rese indisponibili; in entrambi i casi tutte le richieste ricevono risposta.</td>
 </tr>
 <tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td>decisione</td>
 <td>V3D14</td>
 </tr>
 <tr>
 <td>note</td>
 <td>Il comportamento («si prosegue come se l'elemento non esistesse») è anche in UC-01, scenario 2b: qui si fissa la proprietà di affidabilità. Da chiarire se la continuità riguarda anche la registrazione dei costi, e se un costo non registrato durante un guasto si recupera dopo o si perde.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -219,8 +235,16 @@
 <td>Rapporto di copertura prodotto da uno strumento di misura nella CI a ogni integrazione sul ramo principale.</td>
 </tr>
 <tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td>note</td>
 <td>Fonte: capitolato, p. 10, tramite BIS-029; nessuna decisione di verbale esterno. Da decidere il tipo di copertura (righe, rami o entrambi) e il perimetro: la proposta è il codice scritto dal gruppo, escluso il codice di LiteLLM non modificato.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -244,12 +268,20 @@
 <td>Valutazione probabilistica su un insieme di richieste di cui il gruppo ha stabilito se sono permanenti; si riporta la quota riconosciuta con il suo intervallo di confidenza.</td>
 </tr>
 <tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td>decisione</td>
 <td>V3D3</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Ipotesi del gruppo: Var Group chiede che le richieste non permanenti non siano conservate o lo siano al più per un giorno (BIS-014, V3D3), ma non fissa una soglia di riconoscimento. Il requisito limita i non riconoscimenti, non i falsi allarmi: da decidere se serve anche un limite sulle richieste permanenti riconosciute per errore. Attenzione: UC-01 (5b) dà come scadenza massima 1 settimana, BIS-014 e UC-13 un giorno.</td>
+<td>Ipotesi del gruppo: il limite di conservazione per le richieste non permanenti è stato concordato a al più una settimana (modificato rispetto al giorno iniziale di BIS-014, V3D3), ma non è fissata una soglia di riconoscimento. Il requisito limita i non riconoscimenti, non i falsi allarmi: da decidere se serve anche un limite sulle richieste permanenti riconosciute per errore.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -274,12 +306,20 @@
 <td>Valutazione probabilistica su coppie giudicate da valutatori umani: per ogni intervallo con almeno 30 coppie si confronta la frazione di coppie equivalenti con il centro dell'intervallo.</td>
 </tr>
 <tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td>decisione</td>
 <td>V3D4; V3D14</td>
 </tr>
 <tr>
 <td>note</td>
 <td>Ipotesi del gruppo. Var Group chiede di calibrare le soglie con il lettore in ombra (BIS-020, V3D14) e di scegliere il punto di equilibrio tra costo e precisione (BIS-019): senza questa proprietà la severità del riconoscimento (UC-16) non avrebbe il significato promesso a Var Group. La voce «probabilità di equivalenza» va aggiunta al glossario.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -296,11 +336,15 @@
 <tbody>
 <tr>
 <td>stato</td>
-<td>ipotesi</td>
+<td>dichiarato</td>
 </tr>
 <tr>
 <td>verifica</td>
 <td>Valutazione probabilistica: valutatori umani esaminano almeno 200 piani conservati consecutivi e le relative richieste d'origine; il requisito è soddisfatto se non trovano dati sensibili.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>decisione</td>
@@ -308,7 +352,11 @@
 </tr>
 <tr>
 <td>note</td>
-<td>Da discutere. Nessun errore su 200 piani dà un limite superiore di circa 1,5% al 95% (regola del 3). La pulizia del piano la fa un modello: non è garantita per costruzione. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: il collegamento più vicino è BIS-033 (V3D9); da coordinare con i requisiti funzionali (#102). La voce «piano» va aggiunta al glossario.</td>
+<td>Obiettivo di almeno 200 piani consecutivi concordato rispetto ai 100 inizialmente previsti. Nessun errore su 200 piani dà un limite superiore di circa 1,5% al 95% (regola del 3). La pulizia del piano la fa un modello: non è garantita per costruzione. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: il collegamento più vicino è BIS-033 (V3D9); da coordinare con i requisiti funzionali (#102). La voce «piano» va aggiunta al glossario.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>

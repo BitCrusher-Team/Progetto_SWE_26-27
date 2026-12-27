@@ -148,6 +148,10 @@
 <td>Il livello esatto è deterministico e quasi gratuito; quello per equivalenza costa modelli ausiliari ma copre le domande ripetute con parole diverse; il riuso di piano costa comunque una generazione, ma copre i compiti agentici simili che non hanno la stessa risposta. Ogni livello è più caro e meno sicuro del precedente, quindi si prova solo quando il precedente non basta.</td>
 </tr>
 <tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td>fonte</td>
 <td>ADR 0033</td>
 </tr>
@@ -173,6 +177,10 @@
 <td>Una probabilità calibrata rende la severità interpretabile: una soglia di 0,9 significa circa un falso hit su dieci riusi al limite della soglia. Permette di tracciare la curva costo/precisione chiesta da Var Group, e le coppie giudicate del lettore in ombra sono i dati per addestrare la regressione.</td>
 </tr>
 <tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td>fonte</td>
 <td>ADR 0033</td>
 </tr>
@@ -195,7 +203,11 @@
 <tbody>
 <tr>
 <td>motivazione</td>
-<td>È la versione praticabile del riuso di parti del ragionamento (BIS-037): i blocchi di ragionamento non si trapiantano, un piano come testo sì. A differenza di APC il pianificatore non diventa un modello piccolo, quindi il risparmio viene solo dal ragionamento che il piano evita al modello: è un'ipotesi da misurare (RQD-3). Il recupero per similarità, al posto della corrispondenza esatta di APC, compensa un estrattore non deterministico al prezzo di una soglia in più.</td>
+<td>È la versione praticabile del riuso di parti del ragionamento (BIS-037): i blocchi di ragionamento non si trapiantano, un piano come testo sì. A differenza di APC il pianificatore non diventa un modello piccolo, quindi il risparmio viene solo dal ragionamento che il piano evita al modello: è un'ipotesi da misurare (RQD-2). Il recupero per similarità, al posto della corrispondenza esatta di APC, compensa un estrattore non deterministico al prezzo di una soglia in più.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>fonte</td>
@@ -208,7 +220,7 @@
 </tbody>
 </table>
 <h2 id="DP-4">1.4 Tempo per livello, salto dei livelli e rami paralleli <small>(DP-4)</small></h2>
-<p>Il limite di 500 ms si divide fra i livelli secondo RPO-2. Il riconoscimento di equivalenza e l'estrazione della parola chiave partono insieme, appena fallisce la ricerca esatta; un livello che non ha più margine si salta.</p>
+<p>Il limite di 500 ms si divide fra i livelli secondo RPO-3. Il riconoscimento di equivalenza e l'estrazione della parola chiave partono insieme, appena fallisce la ricerca esatta; un livello che non ha più margine si salta.</p>
 <p><em>Parent links:</em> <a href="BIS.html#BIS-017">BIS-017 Latenza</a>, <a href="BIS.html#BIS-023">BIS-023 Continuità del servizio</a></p>
 <table>
 <thead>
@@ -221,6 +233,10 @@
 <tr>
 <td>motivazione</td>
 <td>Sul miss completo, il caso più frequente a cache fredda, i tempi dei livelli si sommerebbero; con i due rami in parallelo il costo è il più lungo dei due. I tempi dipendono soprattutto dall'esecuzione dei <a href="gls:modello-ausiliario">modelli ausiliari</a> su GPU: su CPU un modello generativo da 2 miliardi di parametri richiede secondi, non centinaia di millisecondi. Da chiedere a Var Group quale infrastruttura è disponibile.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>fonte</td>
@@ -246,6 +262,10 @@
 <tr>
 <td>motivazione</td>
 <td>Il costo evitato dal riuso di piano non è osservabile: il modello ha comunque generato, e quanto avrebbe speso senza piano non si sa. Senza un confronto la dashboard FinOps mostrerebbe un numero non verificabile.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>fonte</td>

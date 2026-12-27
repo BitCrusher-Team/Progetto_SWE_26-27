@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html>
+<head><title>doc-RFO</title>
+  <meta charset="utf-8" />
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" href="../template/bootstrap.min.css" />
+  <link rel="stylesheet" href="../template/general.css" />
+  <link type="text/css" rel="stylesheet" href="../template/doorstop.css" />
+  <!-- Load MathJax 3 from the template directory -->
+  <script src="../template/tex-mml-chtml.js" id="MathJax-script" async></script>
+  <!-- MathJax 3 Configuration -->
+  <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+<link rel="stylesheet" href="../../../../assets/css/doorstop.css" />
+</head>
+<body>
+
+  <header class="navbar navbar-expand-lg navbar-dark bd-navbar sticky-top text-bg-secondary">
+  <nav class="container-xxl bd-gutter flex-wrap flex-lg-nowrap" aria-label="Document attributes">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Documents</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../traceability.html">Traceability</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contents
+            </a>
+            <ul class="dropdown-menu" style="max-height: 70vh; overflow-y: auto;">
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#toc"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="toc">Table of Contents</a>
+                </li>
+                    <ul>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-1"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-1">1.1 Quando riceve una [richiesta d&#039;apertura](gls:richiesta-d-apertura) [identica](gls:richieste-identiche) alla [richiesta d&#039;origine](gls:richiesta-d-origine) di una [risposta conservata](gls:risposta-conservata) [valida](gls:elemento-valido), il cui [ambito di condivisione](gls:ambito-di-condivisione) comprende l&#039;utente, e l&#039;[impostazione effettiva](gls:impostazione-effettiva) di riuso dell&#039;utente è attiva, il sistema deve restituire la risposta conservata senza inoltrare la richiesta al provider. (RFO-1)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-2"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-2">1.2 Quando il sistema riconosce una [richiesta d&#039;apertura](gls:richiesta-d-apertura) come equivalente alla [richiesta d&#039;origine](gls:richiesta-d-origine) di una [risposta conservata](gls:risposta-conservata) [valida](gls:elemento-valido), il cui [ambito di condivisione](gls:ambito-di-condivisione) comprende l&#039;utente, e l&#039;[impostazione effettiva](gls:impostazione-effettiva) di riuso dell&#039;utente è attiva, il sistema deve restituire la risposta conservata senza inoltrare la richiesta al provider. (RFO-2)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-3"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-3">1.3 Il sistema deve aggiungere al termine di ogni risposta restituita con [riuso integrale](gls:riuso-integrale) la [segnalazione di riuso](gls:segnalazione-di-riuso). (RFO-3)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-4"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-4">1.4 Il sistema deve inoltrare al provider ogni [richiesta di generazione](gls:richiesta-di-generazione) senza modificarla, salvo l&#039;aggiunta del [piano](gls:piano) prevista dal [riuso di piano](gls:riuso-di-piano). (RFO-4)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-5"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-5">1.5 Il sistema deve inoltrare ogni [richiesta di generazione](gls:richiesta-di-generazione) al modello indicato nella richiesta. (RFO-5)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-6"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-6">1.6 Il sistema non deve applicare né riuso né conservazione alle [richieste di generazione](gls:richiesta-di-generazione) che non sono [richieste del primo turno](gls:richiesta-di-primo-turno). (RFO-6)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-7"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-7">1.7 Il sistema non deve usare per un utente un [elemento conservato](gls:elemento-conservato) il cui [ambito di condivisione](gls:ambito-di-condivisione) non comprende quell&#039;utente. (RFO-7)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-8"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-8">1.8 Il sistema deve assegnare a ogni nuovo [elemento conservato](gls:elemento-conservato) l&#039;ambito team del team d&#039;origine, salvo quanto stabilito da RFD-17 e RFD-27. (RFO-8)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-9"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-9">1.9 Il sistema non deve conservare né la [risposta finale](gls:risposta-finale) né il [piano](gls:piano) di un [turno](gls:turno) con [accesso differenziato](gls:accesso-differenziato). (RFO-9)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-10"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-10">1.10 Il sistema deve assegnare a ogni [risposta conservata](gls:risposta-conservata) nata da una [richiesta non permanente](gls:richiesta-non-permanente) una [scadenza](gls:scadenza) non successiva a 1 settimana dall&#039;istante di conservazione. (RFO-10)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-11"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-11">1.11 Il sistema non deve usare alcuna forma di [riuso](gls:riuso) per le richieste di un utente la cui [impostazione effettiva](gls:impostazione-effettiva) di riuso è disattiva. (RFO-11)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-12"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-12">1.12 Il sistema non deve conservare risposte né piani dei turni di un utente la cui [impostazione effettiva](gls:impostazione-effettiva) di conservazione è disattiva. (RFO-12)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-13"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-13">1.13 Se non riesce a stabilire una forma di [riuso](gls:riuso), per un guasto o perché supererebbe il limite di tempo fissato per essa, il sistema deve proseguire senza quella forma e, se non ne resta alcuna, inoltrare la richiesta al provider e restituirne la risposta. (RFO-13)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-14"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-14">1.14 Il sistema non deve conservare né la risposta né il [piano](gls:piano) di un [turno](gls:turno) che non è [riuscito](gls:turno-riuscito) o in cui il provider ha restituito un errore, è andato in timeout o ha interrotto la risposta. (RFO-14)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-15"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-15">1.15 Il sistema deve registrare, per ogni [richiesta di generazione](gls:richiesta-di-generazione), l&#039;utente, il [team](gls:team), il modello indicato, l&#039;istante, il [costo sostenuto](gls:costo-sostenuto) (anche in caso di errore o interruzione da parte del provider), la forma di [riuso](gls:riuso) applicata e, se la richiesta è servita con [riuso integrale](gls:riuso-integrale), il [costo evitato](gls:costo-evitato). (RFO-15)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-16"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-16">1.16 Il sistema deve rendere riusabile fino alla [scadenza](gls:scadenza) la [risposta finale](gls:risposta-finale) di un [turno riuscito](gls:turno-riuscito) del primo turno, quando la [conservazione](gls:conservazione) non è esclusa da RFO-9, RFO-12 o RFO-14. (RFO-16)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-17"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-17">1.17 Il sistema deve assegnare a ogni nuovo [elemento conservato](gls:elemento-conservato) una [scadenza](gls:scadenza) pari all&#039;istante di conservazione più la [retention](gls:retention) predefinita in vigore per il team d&#039;origine e per il tipo dell&#039;elemento. (RFO-17)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-18"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-18">1.18 Il sistema non deve usare un [elemento conservato](gls:elemento-conservato) né mostrarlo in alcun elenco dopo la sua [scadenza](gls:scadenza). (RFO-18)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-19"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-19">1.19 Il sistema non deve restituire con [riuso integrale](gls:riuso-integrale) una [risposta conservata](gls:risposta-conservata) generata da un modello diverso da quello indicato nella richiesta. (RFO-19)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-20"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-20">1.20 Se la credenziale di una [richiesta di generazione](gls:richiesta-di-generazione) non è valida, il sistema deve rifiutare la richiesta. (RFO-20)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-21"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-21">1.21 Il sistema deve tentare il [riconoscimento di equivalenza](gls:riconoscimento-di-equivalenza) solo per le richieste d&#039;apertura senza una risposta conservata identica, e il [riuso di piano](gls:riuso-di-piano) solo per quelle senza [riuso integrale](gls:riuso-integrale). (RFO-21)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-22"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-22">1.22 Per ogni [riconoscimento di equivalenza](gls:riconoscimento-di-equivalenza) il sistema deve calcolare una [probabilità di equivalenza](gls:probabilita-di-equivalenza) e riusare solo se non è inferiore alla soglia che corrisponde alla [severità del riconoscimento](gls:severita-del-riconoscimento) in vigore. (RFO-22)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-23"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-23">1.23 Se il tempo già trascorso dalla ricezione della [richiesta d&#039;apertura](gls:richiesta-d-apertura) non lascia a una forma di [riuso](gls:riuso) il [tempo di ricerca](gls:tempo-di-ricerca) fissato per essa dai requisiti prestazionali, il sistema deve saltarla. (RFO-23)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-43"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-43">1.24 Quando una [richiesta di generazione](gls:richiesta-di-generazione) viene inoltrata al provider senza riuso integrale, il sistema deve restituire al [client Claude](gls:client-claude) la risposta generata oppure l&#039;errore restituito dal provider in caso di errore o interruzione. (RFO-43)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-44"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-44">1.25 Il sistema deve stimare e associare a ogni nuovo [elemento conservato](gls:elemento-conservato) la [confidenza di sensibilità](gls:confidenza-di-sensibilita), compresa tra 0 e 1, relativa alla presenza di [dati sensibili](gls:dato-sensibile) nella [richiesta d&#039;origine](gls:richiesta-d-origine) o nel contenuto conservato. (RFO-44)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-45"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-45">1.26 Il sistema deve consentire la gestione delle impostazioni personali e dei propri [elementi conservati](gls:elemento-conservato) esclusivamente al relativo [utente](gls:utente) autenticato e riservare le funzioni di configurazione, gestione della cache, calibrazione e monitoraggio [FinOps](gls:finops) al solo [amministratore LiteLLM](gls:amministratore-litellm) autenticato. (RFO-45)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-24"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-24">4.1 Il sistema non deve mostrare a un utente [elementi conservati](gls:elemento-conservato) nati da turni di altri utenti. (RFO-24)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-25"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-25">5.1 Dopo l&#039;eliminazione di un [elemento conservato](gls:elemento-conservato), il sistema non deve più usarlo né mostrarlo in alcun elenco. (RFO-25)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-26"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-26">7.1 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di disattivare il [riuso](gls:riuso) per un [team](gls:team) e di revocare la disattivazione. (RFO-26)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-27"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-27">7.2 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di disattivare il [riuso](gls:riuso) per un singolo utente e di revocare la disattivazione. (RFO-27)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-28"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-28">7.3 Il sistema deve calcolare l&#039;impostazione effettiva di riuso e quella di conservazione di ogni utente secondo la definizione di [impostazione effettiva](gls:impostazione-effettiva). (RFO-28)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-29"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-29">7.4 Il sistema non deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di attivare l&#039;[impostazione di riuso](gls:impostazione-di-riuso) o l&#039;[impostazione di conservazione](gls:impostazione-di-conservazione) di un utente. (RFO-29)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-30"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-30">8.1 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di disattivare la [conservazione](gls:conservazione) per un [team](gls:team) e di revocare la disattivazione. (RFO-30)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-31"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-31">8.2 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di disattivare la [conservazione](gls:conservazione) per un singolo utente e di revocare la disattivazione. (RFO-31)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-32"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-32">10.1 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di impostare una [retention](gls:retention) predefinita positiva valida per tutti i [team](gls:team), separatamente per le risposte e per i piani, rifiutando con segnalazione le durate non positive. (RFO-32)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-33"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-33">11.1 Il sistema deve mostrare all&#039;[amministratore LiteLLM](gls:amministratore-litellm) l&#039;elenco degli [elementi validi](gls:elemento-valido) con, per ciascuno, il tipo, la [richiesta d&#039;origine](gls:richiesta-d-origine), il contenuto, il [team](gls:team) d&#039;origine, l&#039;[ambito di condivisione](gls:ambito-di-condivisione), l&#039;istante di conservazione, la [scadenza](gls:scadenza), la [confidenza di sensibilità](gls:confidenza-di-sensibilita) e il numero di riusi, consentendo inoltre di visualizzare i metadati associati all&#039;utente d&#039;origine, inclusa la mail, e segnalando l&#039;eventuale assenza di elementi validi. (RFO-33)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-34"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-34">12.1 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di selezionare uno o più [elementi conservati](gls:elemento-conservato) e, previa conferma, portarne la [scadenza](gls:scadenza) all&#039;istante presente confermando l&#039;esito, senza apportare modifiche in caso di annullamento. (RFO-34)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-35"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-35">13.1 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di spostare in avanti la [scadenza](gls:scadenza) di uno o più [elementi conservati](gls:elemento-conservato), confermando l&#039;esito dell&#039;operazione. (RFO-35)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-36"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-36">13.2 Il sistema non deve estendere la [scadenza](gls:scadenza) di una [risposta conservata](gls:risposta-conservata) nata da una [richiesta non permanente](gls:richiesta-non-permanente) oltre 1 settimana dall&#039;istante di conservazione, segnalando il rifiuto all&#039;[amministratore LiteLLM](gls:amministratore-litellm). (RFO-36)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-37"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-37">16.1 Il sistema deve mostrare all&#039;[amministratore LiteLLM](gls:amministratore-litellm) la [severità del riconoscimento](gls:severita-del-riconoscimento) in vigore e permettergli di impostarla separatamente per il [riuso integrale](gls:riuso-integrale) per equivalenza e per il [riuso di piano](gls:riuso-di-piano). (RFO-37)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-38"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-38">17.1 Il sistema deve mostrare all&#039;[amministratore LiteLLM](gls:amministratore-litellm), per un intervallo di date scelto, il [costo sostenuto](gls:costo-sostenuto), il [costo evitato](gls:costo-evitato) per ciascuna forma di [riuso](gls:riuso) e il [risparmio netto](gls:risparmio-netto) per ciascun utente, per ciascun [team](gls:team) e in totale, giorno per giorno, con l&#039;[intervallo di confidenza](gls:intervallo-di-confidenza) del costo evitato dal riuso di piano, segnalando l&#039;eventuale assenza di richieste nell&#039;intervallo. (RFO-38)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-39"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-39">18.1 Il sistema deve mostrare all&#039;[amministratore LiteLLM](gls:amministratore-litellm), per ciascuna forma di [riuso](gls:riuso), per ciascun [team](gls:team) e in totale, in un intervallo di date scelto: l&#039;[hit rate](gls:hit-rate), il numero di richieste servite, il [costo evitato](gls:costo-evitato), la mediana e il 95° [percentile](gls:percentile) della [latenza aggiunta](gls:latenza-aggiunta) e, se esistono coppie giudicate del [lettore in ombra](gls:lettore-in-ombra), la quota di riusi giudicati adatti, segnalando l&#039;eventuale assenza di richieste nell&#039;intervallo. (RFO-39)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-40"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-40">19.1 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di impostare un [budget](gls:budget) mensile positivo per un utente o per un [team](gls:team), rifiutando con segnalazione gli importi non positivi. (RFO-40)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-41"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-41">19.2 Quando la spesa di un utente o di un [team](gls:team) nel mese supera il suo [budget](gls:budget), il sistema deve inviare un [alert](gls:alert) all&#039;[amministratore LiteLLM](gls:amministratore-litellm) entro 24 ore dal superamento. (RFO-41)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFO-42"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFO-42">20.1 Il sistema deve mostrare all&#039;[amministratore LiteLLM](gls:amministratore-litellm) la spesa già sostenuta nel mese in corso e la previsione della spesa a fine mese, per ciascun [team](gls:team) e in totale, ricalcolata almeno una volta al giorno, segnalando l&#039;eventuale mancanza di dati sufficienti per la previsione. (RFO-42)</a>
+                </li>
+                </ul>
+                </ul>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <!-- Insert logotype. -->
+            <img src="../template/logo-black-white.png" alt="Doorstop" height="128"
+              class="d-inline-block align-text-top">
+          </div>
+        </div>
+        <div class="col-6 align-self-center">
+          <div class="bd-lead text-nowrap text-center">
+            <span class="text-monospace"><strong>doc-RFO</strong></span>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">Ref</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">By</span>
+            <p><span class="text-monospace">-</span></p>
+            <span class="text-muted">Issue</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </nav>
+</header>
+<div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+  <main class="bd-main order-1">
+    <div class="bd-intro ps-lg-4">
+      <H1><p>Test document for development of <em>Doorstop</em></p></H1>
+      <h2 id="RFO-1">1.1 RFO-1</h2>
+<p>Quando riceve una <a href="gls:richiesta-d-apertura">richiesta d'apertura</a> <a href="gls:richieste-identiche">identica</a> alla <a href="gls:richiesta-d-origine">richiesta d'origine</a> di una <a href="gls:risposta-conservata">risposta conservata</a> <a href="gls:elemento-valido">valida</a>, il cui <a href="gls:ambito-di-condivisione">ambito di condivisione</a> comprende l'utente, e l'<a href="gls:impostazione-effettiva">impostazione effettiva</a> di riuso dell'utente è attiva, il sistema deve restituire la risposta conservata senza inoltrare la richiesta al provider.</p>
+<p><em>Parent links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>DP-1</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Derivato dal primo livello della cascata: per le richieste identiche il riuso è garantito, non probabile, quindi si verifica con test deterministici.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-2">1.2 RFO-2</h2>
+<p>Quando il sistema riconosce una <a href="gls:richiesta-d-apertura">richiesta d'apertura</a> come equivalente alla <a href="gls:richiesta-d-origine">richiesta d'origine</a> di una <a href="gls:risposta-conservata">risposta conservata</a> <a href="gls:elemento-valido">valida</a>, il cui <a href="gls:ambito-di-condivisione">ambito di condivisione</a> comprende l'utente, e l'<a href="gls:impostazione-effettiva">impostazione effettiva</a> di riuso dell'utente è attiva, il sistema deve restituire la risposta conservata senza inoltrare la richiesta al provider.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-001">BIS-001 Pagare una sola volta le domande equivalenti</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Riguarda ciò che il sistema fa dopo il <a href="gls:riconoscimento-di-equivalenza">riconoscimento di equivalenza</a>; la soglia di correttezza del riconoscimento è definita in RQO-1.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-3">1.3 RFO-3</h2>
+<p>Il sistema deve aggiungere al termine di ogni risposta restituita con <a href="gls:riuso-integrale">riuso integrale</a> la <a href="gls:segnalazione-di-riuso">segnalazione di riuso</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-022">BIS-022 Riconoscere il riuso</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>V3D6 ammette inizio o fine; la fine è la scelta del gruppo.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-4">1.4 RFO-4</h2>
+<p>Il sistema deve inoltrare al provider ogni <a href="gls:richiesta-di-generazione">richiesta di generazione</a> senza modificarla, salvo l'aggiunta del <a href="gls:piano">piano</a> prevista dal <a href="gls:riuso-di-piano">riuso di piano</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-024">BIS-024 Client e percorso delle richieste</a>, <a href="BIS.html#BIS-028">BIS-028 Vincoli dell'ambiente Anthropic</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-5">1.5 RFO-5</h2>
+<p>Il sistema deve inoltrare ogni <a href="gls:richiesta-di-generazione">richiesta di generazione</a> al modello indicato nella richiesta.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-018">BIS-018 Risparmio e accuratezza</a>, <a href="BIS.html#BIS-024">BIS-024 Client e percorso delle richieste</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Esclude che il sistema scelga di nascosto un modello più economico: cambiare modello cambierebbe la risposta senza che l'utente lo sappia. Confermato l'uso dello stesso modello frontier selezionato dall'utente sia per il planner sia per l'agente; un eventuale ottimizzatore potrà essere introdotto successivamente.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-6">1.6 RFO-6</h2>
+<p>Il sistema non deve applicare né riuso né conservazione alle <a href="gls:richiesta-di-generazione">richieste di generazione</a> che non sono <a href="gls:richiesta-di-primo-turno">richieste del primo turno</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-009">BIS-009 Solo il primo turno</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-7">1.7 RFO-7</h2>
+<p>Il sistema non deve usare per un utente un <a href="gls:elemento-conservato">elemento conservato</a> il cui <a href="gls:ambito-di-condivisione">ambito di condivisione</a> non comprende quell'utente.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Vale per entrambe le forme di riuso: anche un piano nasce da dati di un team.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-8">1.8 RFO-8</h2>
+<p>Il sistema deve assegnare a ogni nuovo <a href="gls:elemento-conservato">elemento conservato</a> l'ambito team del team d'origine, salvo quanto stabilito da RFD-17 e RFD-27.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-9">1.9 RFO-9</h2>
+<p>Il sistema non deve conservare né la <a href="gls:risposta-finale">risposta finale</a> né il <a href="gls:piano">piano</a> di un <a href="gls:turno">turno</a> con <a href="gls:accesso-differenziato">accesso differenziato</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-011">BIS-011 Risposte che dipendono dagli accessi</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Come il sistema riconosca l'accesso differenziato dipende da come Var Group rappresenta i permessi sui dati: che dipende dall'organizzazione di LiteLLM.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-10">1.10 RFO-10</h2>
+<p>Il sistema deve assegnare a ogni <a href="gls:risposta-conservata">risposta conservata</a> nata da una <a href="gls:richiesta-non-permanente">richiesta non permanente</a> una <a href="gls:scadenza">scadenza</a> non successiva a 1 settimana dall'istante di conservazione.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-014">BIS-014 Domande non permanenti</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Non conservare affatto la risposta soddisfa il requisito. Il piano dello stesso turno non ha questo limite: il modo di rispondere non invecchia come la risposta.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-11">1.11 RFO-11</h2>
+<p>Il sistema non deve usare alcuna forma di <a href="gls:riuso">riuso</a> per le richieste di un utente la cui <a href="gls:impostazione-effettiva">impostazione effettiva</a> di riuso è disattiva.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-12">1.12 RFO-12</h2>
+<p>Il sistema non deve conservare risposte né piani dei turni di un utente la cui <a href="gls:impostazione-effettiva">impostazione effettiva</a> di conservazione è disattiva.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-13">1.13 RFO-13</h2>
+<p>Se non riesce a stabilire una forma di <a href="gls:riuso">riuso</a>, per un guasto o perché supererebbe il limite di tempo fissato per essa, il sistema deve proseguire senza quella forma e, se non ne resta alcuna, inoltrare la richiesta al provider e restituirne la risposta.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-017">BIS-017 Latenza</a>, <a href="BIS.html#BIS-023">BIS-023 Continuità del servizio</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-14">1.14 RFO-14</h2>
+<p>Il sistema non deve conservare né la risposta né il <a href="gls:piano">piano</a> di un <a href="gls:turno">turno</a> che non è <a href="gls:turno-riuscito">riuscito</a> o in cui il provider ha restituito un errore, è andato in timeout o ha interrotto la risposta.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-018">BIS-018 Risparmio e accuratezza</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-15">1.15 RFO-15</h2>
+<p>Il sistema deve registrare, per ogni <a href="gls:richiesta-di-generazione">richiesta di generazione</a>, l'utente, il <a href="gls:team">team</a>, il modello indicato, l'istante, il <a href="gls:costo-sostenuto">costo sostenuto</a> (anche in caso di errore o interruzione da parte del provider), la forma di <a href="gls:riuso">riuso</a> applicata e, se la richiesta è servita con <a href="gls:riuso-integrale">riuso integrale</a>, il <a href="gls:costo-evitato">costo evitato</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-002">BIS-002 Sapere chi spende</a>, <a href="BIS.html#BIS-003">BIS-003 Misurare il risparmio reale</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-16">1.16 RFO-16</h2>
+<p>Il sistema deve rendere riusabile fino alla <a href="gls:scadenza">scadenza</a> la <a href="gls:risposta-finale">risposta finale</a> di un <a href="gls:turno-riuscito">turno riuscito</a> del primo turno, quando la <a href="gls:conservazione">conservazione</a> non è esclusa da RFO-9, RFO-12 o RFO-14.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-001">BIS-001 Pagare una sola volta le domande equivalenti</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Deriva dalla terza postcondizione di UC-01, non dal passo 5: si verifica con una seconda richiesta d'apertura identica.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-17">1.17 RFO-17</h2>
+<p>Il sistema deve assegnare a ogni nuovo <a href="gls:elemento-conservato">elemento conservato</a> una <a href="gls:scadenza">scadenza</a> pari all'istante di conservazione più la <a href="gls:retention">retention</a> predefinita in vigore per il team d'origine e per il tipo dell'elemento.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Senza il requisito opzionale RFZ-2 la retention predefinita è uniforme per tutti i team (RFO-32).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-18">1.18 RFO-18</h2>
+<p>Il sistema non deve usare un <a href="gls:elemento-conservato">elemento conservato</a> né mostrarlo in alcun elenco dopo la sua <a href="gls:scadenza">scadenza</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Non è previsto un archivio storico: la cache viene sovrascritta e l'amministratore può eliminare gli elementi.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-19">1.19 RFO-19</h2>
+<p>Il sistema non deve restituire con <a href="gls:riuso-integrale">riuso integrale</a> una <a href="gls:risposta-conservata">risposta conservata</a> generata da un modello diverso da quello indicato nella richiesta.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-015">BIS-015 Soglia e invalidazione</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Prima applicazione del «versioning» del capitolato; le altre restano da definire (BIS-016).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-20">1.20 RFO-20</h2>
+<p>Se la credenziale di una <a href="gls:richiesta-di-generazione">richiesta di generazione</a> non è valida, il sistema deve rifiutare la richiesta.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Comportamento già offerto da LiteLLM: verificarlo sulla v1.106.7.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-21">1.21 RFO-21</h2>
+<p>Il sistema deve tentare il <a href="gls:riconoscimento-di-equivalenza">riconoscimento di equivalenza</a> solo per le richieste d'apertura senza una risposta conservata identica, e il <a href="gls:riuso-di-piano">riuso di piano</a> solo per quelle senza <a href="gls:riuso-integrale">riuso integrale</a>.</p>
+<p><em>Parent links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>DP-1</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Si verifica dal registro delle decisioni del sistema, con modelli ausiliari sostituiti da simulazioni.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-22">1.22 RFO-22</h2>
+<p>Per ogni <a href="gls:riconoscimento-di-equivalenza">riconoscimento di equivalenza</a> il sistema deve calcolare una <a href="gls:probabilita-di-equivalenza">probabilità di equivalenza</a> e riusare solo se non è inferiore alla soglia che corrisponde alla <a href="gls:severita-del-riconoscimento">severità del riconoscimento</a> in vigore.</p>
+<p><em>Parent links:</em> <a href="DP.html#DP-2">DP-2 Riconoscimento di equivalenza in due stadi con probabilità calibrata</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>DP-2</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-23">1.23 RFO-23</h2>
+<p>Se il tempo già trascorso dalla ricezione della <a href="gls:richiesta-d-apertura">richiesta d'apertura</a> non lascia a una forma di <a href="gls:riuso">riuso</a> il <a href="gls:tempo-di-ricerca">tempo di ricerca</a> fissato per essa dai requisiti prestazionali, il sistema deve saltarla.</p>
+<p><em>Parent links:</em> <a href="DP.html#DP-4">DP-4 Tempo per livello, salto dei livelli e rami paralleli</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>DP-4</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Il limite di tempo di ricerca per ciascuna forma di riuso è fissato in RPO-3.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-43">1.24 RFO-43</h2>
+<p>Quando una <a href="gls:richiesta-di-generazione">richiesta di generazione</a> viene inoltrata al provider senza riuso integrale, il sistema deve restituire al <a href="gls:client-claude">client Claude</a> la risposta generata oppure l'errore restituito dal provider in caso di errore o interruzione.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-024">BIS-024 Client e percorso delle richieste</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-44">1.25 RFO-44</h2>
+<p>Il sistema deve stimare e associare a ogni nuovo <a href="gls:elemento-conservato">elemento conservato</a> la <a href="gls:confidenza-di-sensibilita">confidenza di sensibilità</a>, compresa tra 0 e 1, relativa alla presenza di <a href="gls:dato-sensibile">dati sensibili</a> nella <a href="gls:richiesta-d-origine">richiesta d'origine</a> o nel contenuto conservato.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-013">BIS-013 Confidenza di sensibilità</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-45">1.26 RFO-45</h2>
+<p>Il sistema deve consentire la gestione delle impostazioni personali e dei propri <a href="gls:elemento-conservato">elementi conservati</a> esclusivamente al relativo <a href="gls:utente">utente</a> autenticato e riservare le funzioni di configurazione, gestione della cache, calibrazione e monitoraggio <a href="gls:finops">FinOps</a> al solo <a href="gls:amministratore-litellm">amministratore LiteLLM</a> autenticato.</p>
+<p><em>Parent links:</em> <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a>, <a href="UC.html#UC-04">UC-04 Consultare i propri elementi conservati</a>, <a href="UC.html#UC-05">UC-05 Eliminare propri elementi conservati</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a>, <a href="UC.html#UC-09">UC-09 Consentire l'ambito globale agli elementi di un team</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a>, <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a>, <a href="UC.html#UC-19">UC-19 Impostare un budget</a>, <a href="UC.html#UC-20">UC-20 Consultare la previsione di spesa</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Traduce le precondizioni di autenticazione dei casi d'uso utente (UC-02..UC-05) e amministratore (UC-07..UC-20).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-24">4.1 RFO-24</h2>
+<p>Il sistema non deve mostrare a un utente <a href="gls:elemento-conservato">elementi conservati</a> nati da turni di altri utenti.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a>, <a href="UC.html#UC-04">UC-04 Consultare i propri elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Obbligatorio per UC-04: senza, l'elenco diventerebbe una fuga di dati tra colleghi (BIS-010).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-25">5.1 RFO-25</h2>
+<p>Dopo l'eliminazione di un <a href="gls:elemento-conservato">elemento conservato</a>, il sistema non deve più usarlo né mostrarlo in alcun elenco.</p>
+<p><em>Parent links:</em> <a href="UC.html#UC-05">UC-05 Eliminare propri elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-26">7.1 RFO-26</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di disattivare il <a href="gls:riuso">riuso</a> per un <a href="gls:team">team</a> e di revocare la disattivazione.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-27">7.2 RFO-27</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di disattivare il <a href="gls:riuso">riuso</a> per un singolo utente e di revocare la disattivazione.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-28">7.3 RFO-28</h2>
+<p>Il sistema deve calcolare l'impostazione effettiva di riuso e quella di conservazione di ogni utente secondo la definizione di <a href="gls:impostazione-effettiva">impostazione effettiva</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-008">BIS-008 Precedenza dell'amministratore</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-29">7.4 RFO-29</h2>
+<p>Il sistema non deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di attivare l'<a href="gls:impostazione-di-riuso">impostazione di riuso</a> o l'<a href="gls:impostazione-di-conservazione">impostazione di conservazione</a> di un utente.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-008">BIS-008 Precedenza dell'amministratore</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-30">8.1 RFO-30</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di disattivare la <a href="gls:conservazione">conservazione</a> per un <a href="gls:team">team</a> e di revocare la disattivazione.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-31">8.2 RFO-31</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di disattivare la <a href="gls:conservazione">conservazione</a> per un singolo utente e di revocare la disattivazione.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-32">10.1 RFO-32</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di impostare una <a href="gls:retention">retention</a> predefinita positiva valida per tutti i <a href="gls:team">team</a>, separatamente per le risposte e per i piani, rifiutando con segnalazione le durate non positive.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-33">11.1 RFO-33</h2>
+<p>Il sistema deve mostrare all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> l'elenco degli <a href="gls:elemento-valido">elementi validi</a> con, per ciascuno, il tipo, la <a href="gls:richiesta-d-origine">richiesta d'origine</a>, il contenuto, il <a href="gls:team">team</a> d'origine, l'<a href="gls:ambito-di-condivisione">ambito di condivisione</a>, l'istante di conservazione, la <a href="gls:scadenza">scadenza</a>, la <a href="gls:confidenza-di-sensibilita">confidenza di sensibilità</a> e il numero di riusi, consentendo inoltre di visualizzare i metadati associati all'utente d'origine, inclusa la mail, e segnalando l'eventuale assenza di elementi validi.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="BIS.html#BIS-013">BIS-013 Confidenza di sensibilità</a>, <a href="BIS.html#BIS-039">BIS-039 Chi vede e gestisce gli elementi conservati</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>V5D2; V5D3</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Come scenario alternativo concordato con Var Group, l'amministratore può visualizzare anche i metadati associati all'utente d'origine, inclusa la mail.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-34">12.1 RFO-34</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di selezionare uno o più <a href="gls:elemento-conservato">elementi conservati</a> e, previa conferma, portarne la <a href="gls:scadenza">scadenza</a> all'istante presente confermando l'esito, senza apportare modifiche in caso di annullamento.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Var Group chiede che la retention sia verificabile alla fine del flusso, in produzione: il test va ripetuto nell'ambiente di sviluppo condiviso da Var Group (V3D11).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-35">13.1 RFO-35</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di spostare in avanti la <a href="gls:scadenza">scadenza</a> di uno o più <a href="gls:elemento-conservato">elementi conservati</a>, confermando l'esito dell'operazione.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-012">BIS-012 Retention e controllo</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-36">13.2 RFO-36</h2>
+<p>Il sistema non deve estendere la <a href="gls:scadenza">scadenza</a> di una <a href="gls:risposta-conservata">risposta conservata</a> nata da una <a href="gls:richiesta-non-permanente">richiesta non permanente</a> oltre 1 settimana dall'istante di conservazione, segnalando il rifiuto all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-014">BIS-014 Domande non permanenti</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-37">16.1 RFO-37</h2>
+<p>Il sistema deve mostrare all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> la <a href="gls:severita-del-riconoscimento">severità del riconoscimento</a> in vigore e permettergli di impostarla separatamente per il <a href="gls:riuso-integrale">riuso integrale</a> per equivalenza e per il <a href="gls:riuso-di-piano">riuso di piano</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-015">BIS-015 Soglia e invalidazione</a>, <a href="BIS.html#BIS-019">BIS-019 Il punto di equilibrio</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>La «soglia di similarità» ottimale è scoperta durante la progettazione e sperimentazione col PoC.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-38">17.1 RFO-38</h2>
+<p>Il sistema deve mostrare all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a>, per un intervallo di date scelto, il <a href="gls:costo-sostenuto">costo sostenuto</a>, il <a href="gls:costo-evitato">costo evitato</a> per ciascuna forma di <a href="gls:riuso">riuso</a> e il <a href="gls:risparmio-netto">risparmio netto</a> per ciascun utente, per ciascun <a href="gls:team">team</a> e in totale, giorno per giorno, con l'<a href="gls:intervallo-di-confidenza">intervallo di confidenza</a> del costo evitato dal riuso di piano, segnalando l'eventuale assenza di richieste nell'intervallo.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-002">BIS-002 Sapere chi spende</a>, <a href="BIS.html#BIS-003">BIS-003 Misurare il risparmio reale</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>La definizione di risparmio netto va confermata con Var Group.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-39">18.1 RFO-39</h2>
+<p>Il sistema deve mostrare all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a>, per ciascuna forma di <a href="gls:riuso">riuso</a>, per ciascun <a href="gls:team">team</a> e in totale, in un intervallo di date scelto: l'<a href="gls:hit-rate">hit rate</a>, il numero di richieste servite, il <a href="gls:costo-evitato">costo evitato</a>, la mediana e il 95° <a href="gls:percentile">percentile</a> della <a href="gls:latenza-aggiunta">latenza aggiunta</a> e, se esistono coppie giudicate del <a href="gls:lettore-in-ombra">lettore in ombra</a>, la quota di riusi giudicati adatti, segnalando l'eventuale assenza di richieste nell'intervallo.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-021">BIS-021 Le ottimizzazioni funzionano?</a>, <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Ipotesi: le «categorie di utenti» del verbale sono i team.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-40">19.1 RFO-40</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di impostare un <a href="gls:budget">budget</a> mensile positivo per un utente o per un <a href="gls:team">team</a>, rifiutando con segnalazione gli importi non positivi.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-004">BIS-004 Budget e avvisi</a>, <a href="UC.html#UC-19">UC-19 Impostare un budget</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-41">19.2 RFO-41</h2>
+<p>Quando la spesa di un utente o di un <a href="gls:team">team</a> nel mese supera il suo <a href="gls:budget">budget</a>, il sistema deve inviare un <a href="gls:alert">alert</a> all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> entro 24 ore dal superamento.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-004">BIS-004 Budget e avvisi</a>, <a href="UC.html#UC-19">UC-19 Impostare un budget</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Il canale dell'avviso va concordato con Var Group.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFO-42">20.1 RFO-42</h2>
+<p>Il sistema deve mostrare all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> la spesa già sostenuta nel mese in corso e la previsione della spesa a fine mese, per ciascun <a href="gls:team">team</a> e in totale, ricalcolata almeno una volta al giorno, segnalando l'eventuale mancanza di dati sufficienti per la previsione.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-005">BIS-005 Prevedere la spesa</a>, <a href="UC.html#UC-20">UC-20 Consultare la previsione di spesa</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>confermato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Manca un requisito sulla bontà della previsione: va concordato quando ci saranno dati storici.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+    </div>
+  </main>
+</div>
+<script src="../template/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

@@ -139,12 +139,20 @@
 <td>Misurazione: il sistema registra la latenza aggiunta di ogni richiesta; un benchmark ripetibile su almeno 100 richieste riporta il 95° percentile e la distribuzione completa, separatamente per richieste inoltrate e richieste servite con riuso.</td>
 </tr>
 <tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td>decisione</td>
 <td>V3D4</td>
 </tr>
 <tr>
 <td>note</td>
 <td>Il limite di 500 ms è dichiarato (BIS-017, V3D4); il 95° percentile e il campione di almeno 100 richieste sono concordati nel gruppo e accettati da Var Group. La misura sul primo frammento della risposta, data dalla voce latenza aggiunta, va mostrata a Var Group: il suo «tempo di risposta normale» potrebbe intendere il tempo totale. Il comportamento oltre il limite è in UC-01, scenario 2b. I limiti delle singole fasi sono in RPO-3.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -168,6 +176,10 @@
 <td>Misurazione: su un campione di richieste si misura il ritardo tra l'istante della richiesta e la comparsa dei suoi costi nei dati consultabili; nessun ritardo supera un giorno.</td>
 </tr>
 <tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td>decisione</td>
 <td>V3D13</td>
 </tr>
@@ -175,10 +187,14 @@
 <td>note</td>
 <td>Per Var Group «near real-time» significa al più un giorno: la voce near-real-time del Glossario di progetto va corretta (glossari.yml, da_correggere). È un ritardo massimo: nulla vieta di fare meglio. Da chiarire se il limite vale anche per la previsione di spesa (UC-20) e per gli avvisi di budget (UC-19).</td>
 </tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
 </tbody>
 </table>
 <h2 id="RPO-3">1.3 Tempi di ricerca di un elemento riusabile <small>(RPO-3)</small></h2>
-<p>Su un campione di almeno 1000 richieste consecutive, il tempo che il sistema impiega per stabilire se esiste un <a href="gls:elemento-valido">elemento valido</a> riusabile non supera:
+<p>Su un campione di almeno 100 richieste consecutive, il tempo che il sistema impiega per stabilire se esiste un <a href="gls:elemento-valido">elemento valido</a> riusabile non supera:
 <ul>
 <li>10 ms per una richiesta identica alla <a href="gls:richiesta-d-origine">richiesta d'origine</a> di un elemento valido;</li>
 <li>200 ms per il <a href="gls:riconoscimento-di-equivalenza">riconoscimento di equivalenza</a>;</li>
@@ -199,15 +215,23 @@
 </tr>
 <tr>
 <td>verifica</td>
-<td>Misurazione: un benchmark ripetibile su almeno 1000 richieste consecutive registra il tempo di ciascuna fase e ne riporta la distribuzione.</td>
+<td>Misurazione: un benchmark ripetibile su almeno 100 richieste consecutive registra il tempo di ciascuna fase e ne riporta la distribuzione.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>decisione</td>
-<td>V3D4; V3D9</td>
+<td>V3D4; V3D9; V4D11</td>
 </tr>
 <tr>
 <td>note</td>
-<td>Valori concordati nel gruppo: ripartiscono il limite di 500 ms di RPO-1 (BIS-017, V3D4) tra le fasi della ricerca. Il riconoscimento di equivalenza in due fasi è una scelta di progettazione e non compare nel testo. Il riuso del piano non ha ancora un bisogno né un caso d'uso propri: il collegamento più vicino è BIS-033 (V3D9), la cui nota dice «nessun requisito per ora»; da coordinare con i requisiti funzionali (#102). La voce «piano» va aggiunta al glossario.</td>
+<td>Valori concordati nel gruppo: ripartiscono il limite di 500 ms di RPO-1 (BIS-017, V3D4) tra le fasi della ricerca. Il riconoscimento di equivalenza in due fasi è una scelta di progettazione e non compare nel testo. Il riuso del piano è collegato a BIS-033 (V3D9) e coordinato con i requisiti funzionali (RFD-1..RFD-5).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>

@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html>
+<head><title>doc-RFD</title>
+  <meta charset="utf-8" />
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" href="../template/bootstrap.min.css" />
+  <link rel="stylesheet" href="../template/general.css" />
+  <link type="text/css" rel="stylesheet" href="../template/doorstop.css" />
+  <!-- Load MathJax 3 from the template directory -->
+  <script src="../template/tex-mml-chtml.js" id="MathJax-script" async></script>
+  <!-- MathJax 3 Configuration -->
+  <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+<link rel="stylesheet" href="../../../../assets/css/doorstop.css" />
+</head>
+<body>
+
+  <header class="navbar navbar-expand-lg navbar-dark bd-navbar sticky-top text-bg-secondary">
+  <nav class="container-xxl bd-gutter flex-wrap flex-lg-nowrap" aria-label="Document attributes">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Documents</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../traceability.html">Traceability</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contents
+            </a>
+            <ul class="dropdown-menu" style="max-height: 70vh; overflow-y: auto;">
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#toc"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="toc">Table of Contents</a>
+                </li>
+                    <ul>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-1"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-1">1.1 Il sistema deve aggiungere al termine della [risposta finale](gls:risposta-finale) di un turno con [riuso di piano](gls:riuso-di-piano) la [segnalazione di riuso](gls:segnalazione-di-riuso) di piano. (RFD-1)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-2"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-2">1.2 Quando per una [richiesta d&#039;apertura](gls:richiesta-d-apertura) non c&#039;è [riuso integrale](gls:riuso-integrale) ed esiste un [piano conservato](gls:piano-conservato) [valido](gls:elemento-valido) per il suo [intento](gls:intento), il cui [ambito di condivisione](gls:ambito-di-condivisione) comprende l&#039;utente, e l&#039;[impostazione effettiva](gls:impostazione-effettiva) di riuso è attiva, il sistema deve inoltrare la richiesta con il piano aggiunto. (RFD-2)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-3"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-3">1.3 Al termine di un [turno riuscito](gls:turno-riuscito) del primo turno in cui l&#039;agente ha usato almeno uno [strumento](gls:strumento), il sistema deve rendere riusabile il [piano](gls:piano) del turno fino alla [scadenza](gls:scadenza), quando la [conservazione](gls:conservazione) non è esclusa da RFO-9, RFO-12 o RFO-14. (RFD-3)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-4"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-4">1.4 Nel [riuso di piano](gls:riuso-di-piano) il sistema deve aggiungere il [piano](gls:piano) in coda all&#039;ultimo messaggio dell&#039;utente della [richiesta d&#039;apertura](gls:richiesta-d-apertura), lasciando invariati istruzioni di sistema, strumenti e messaggi precedenti. (RFD-4)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-5"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-5">1.5 In tutte le richieste del [ciclo dell&#039;agente](gls:ciclo-dell-agente) di un turno con [riuso di piano](gls:riuso-di-piano), il sistema deve aggiungere lo stesso testo del [piano](gls:piano) nella stessa posizione. (RFD-5)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-27"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-27">1.6 Quando per un [elemento conservato](gls:elemento-conservato) non è applicabile la condivisione a livello di [team](gls:team) — perché l&#039;[utente](gls:utente) d&#039;origine non appartiene a un team o perché la condivisione di team è disabilitata per quel team — il sistema deve assegnare all&#039;elemento l&#039;ambito utente, rendendolo riusabile dal solo utente d&#039;origine. (RFD-27)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-8"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-8">2.1 Il sistema deve permettere all&#039;utente di attivare e disattivare la propria [impostazione di riuso](gls:impostazione-di-riuso). (RFD-8)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-9"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-9">2.2 L&#039;[impostazione di riuso](gls:impostazione-di-riuso) di un utente che non l&#039;ha mai modificata deve essere attiva. (RFD-9)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-10"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-10">2.3 Il sistema deve mostrare all&#039;utente, insieme alla propria [impostazione di riuso](gls:impostazione-di-riuso), l&#039;[impostazione effettiva](gls:impostazione-effettiva) di riuso e, se è disattiva per decisione dell&#039;[amministratore LiteLLM](gls:amministratore-litellm), questa causa. (RFD-10)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-11"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-11">3.1 Il sistema deve permettere all&#039;utente di attivare e disattivare la propria [impostazione di conservazione](gls:impostazione-di-conservazione). (RFD-11)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-12"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-12">3.2 L&#039;[impostazione di conservazione](gls:impostazione-di-conservazione) di un utente che non l&#039;ha mai modificata deve essere attiva. (RFD-12)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-13"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-13">3.3 Il sistema deve mostrare all&#039;utente, insieme alla propria [impostazione di conservazione](gls:impostazione-di-conservazione), l&#039;[impostazione effettiva](gls:impostazione-effettiva) di conservazione e, se è disattiva per decisione dell&#039;[amministratore LiteLLM](gls:amministratore-litellm), questa causa. (RFD-13)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-25"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-25">7.5 Quando l&#039;[amministratore LiteLLM](gls:amministratore-litellm) seleziona un [utente](gls:utente) per gestirne il [riuso](gls:riuso) o la [conservazione](gls:conservazione), il sistema deve mostrare lo stato di disattivazione imposto per il [team](gls:team) o per l&#039;utente insieme alla rispettiva impostazione dell&#039;utente e all&#039;[impostazione effettiva](gls:impostazione-effettiva) prima e dopo la modifica. (RFD-25)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-16"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-16">9.1 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di consentire o negare, per ciascun [team](gls:team), l&#039;ambito globale agli elementi conservati nati nel team. (RFD-16)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-17"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-17">9.2 Quando l&#039;ambito globale è consentito per un [team](gls:team), il sistema deve assegnare l&#039;ambito globale ai nuovi [elementi conservati](gls:elemento-conservato) nati nel team la cui [confidenza di sensibilità](gls:confidenza-di-sensibilita) è inferiore alla soglia in vigore. (RFD-17)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-26"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-26">9.3 Il sistema deve mostrare all&#039;[amministratore LiteLLM](gls:amministratore-litellm) la soglia di [confidenza di sensibilità](gls:confidenza-di-sensibilita) sotto cui un [elemento conservato](gls:elemento-conservato) può ricevere l&#039;ambito globale, e permettergli di modificarla. (RFD-26)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-19"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-19">11.1 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di restringere l&#039;elenco degli elementi per tipo, per team d&#039;origine, per [ambito di condivisione](gls:ambito-di-condivisione), per intervallo di [scadenza](gls:scadenza) e per valore minimo di [confidenza di sensibilità](gls:confidenza-di-sensibilita), e di ordinarlo per confidenza di sensibilità. (RFD-19)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-20"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-20">14.1 Il sistema deve permettere all&#039;[amministratore LiteLLM](gls:amministratore-litellm) di attivare e disattivare il [lettore in ombra](gls:lettore-in-ombra) per un [team](gls:team) o per tutti i team. (RFD-20)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-21"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-21">14.2 Per le [richieste d&#039;apertura](gls:richiesta-d-apertura) degli utenti di un team con [lettore in ombra](gls:lettore-in-ombra) attivo, il sistema deve inoltrare la richiesta senza riuso, restituire la risposta generata e registrare la richiesta, l&#039;[elemento conservato](gls:elemento-conservato) che avrebbe usato con la sua forma di riuso, e la risposta finale generata. (RFD-21)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-22"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-22">14.3 Finché il [lettore in ombra](gls:lettore-in-ombra) è attivo per un team, il sistema non deve usare alcuna forma di [riuso](gls:riuso) per le richieste degli utenti di quel team. (RFD-22)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-23"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-23">15.1 Il sistema deve mostrare all&#039;[amministratore LiteLLM](gls:amministratore-litellm) le coppie non giudicate registrate dal [lettore in ombra](gls:lettore-in-ombra) (con richiesta, risposta o piano dell&#039;[elemento conservato](gls:elemento-conservato) individuato e [risposta finale](gls:risposta-finale) generata dal provider), segnalando l&#039;eventuale assenza di coppie da giudicare, e permettergli di giudicare adatta o non adatta ciascuna coppia. (RFD-23)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-24"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-24">16.1 Il sistema deve mostrare all&#039;[amministratore LiteLLM](gls:amministratore-litellm), per ciascuna forma di [riuso](gls:riuso) e per ciascun livello di [severità del riconoscimento](gls:severita-del-riconoscimento), l&#039;[hit rate](gls:hit-rate) e la quota di riusi giudicati adatti, stimati sulle coppie giudicate del [lettore in ombra](gls:lettore-in-ombra), segnalando l&#039;eventuale mancanza di coppie giudicate. (RFD-24)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-6"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-6">17.1 Per il 10% delle richieste d&#039;apertura per cui esiste un [piano conservato](gls:piano-conservato) riusabile, scelte a caso, il sistema deve inoltrare la richiesta senza piano e registrarla nel [gruppo di controllo](gls:gruppo-di-controllo). (RFD-6)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#RFD-7"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="RFD-7">17.2 Il sistema deve stimare il [costo evitato](gls:costo-evitato) dal [riuso di piano](gls:riuso-di-piano) in un intervallo di date come differenza fra il costo medio per turno del [gruppo di controllo](gls:gruppo-di-controllo) e quello dei turni con piano, moltiplicata per il numero di turni con piano, e calcolarne l&#039;[intervallo di confidenza](gls:intervallo-di-confidenza) al 95%. (RFD-7)</a>
+                </li>
+                </ul>
+                </ul>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <!-- Insert logotype. -->
+            <img src="../template/logo-black-white.png" alt="Doorstop" height="128"
+              class="d-inline-block align-text-top">
+          </div>
+        </div>
+        <div class="col-6 align-self-center">
+          <div class="bd-lead text-nowrap text-center">
+            <span class="text-monospace"><strong>doc-RFD</strong></span>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">Ref</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">By</span>
+            <p><span class="text-monospace">-</span></p>
+            <span class="text-muted">Issue</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </nav>
+</header>
+<div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+  <main class="bd-main order-1">
+    <div class="bd-intro ps-lg-4">
+      <H1><p>Test document for development of <em>Doorstop</em></p></H1>
+      <h2 id="RFD-1">1.1 RFD-1</h2>
+<p>Il sistema deve aggiungere al termine della <a href="gls:risposta-finale">risposta finale</a> di un turno con <a href="gls:riuso-di-piano">riuso di piano</a> la <a href="gls:segnalazione-di-riuso">segnalazione di riuso</a> di piano.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-022">BIS-022 Riconoscere il riuso</a>, <a href="BIS.html#BIS-033">BIS-033 Ottimizzare parti dell'agente</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Var Group ha chiesto di segnalare le risposte riusate; confermato anche per il riuso di piano.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-2">1.2 RFD-2</h2>
+<p>Quando per una <a href="gls:richiesta-d-apertura">richiesta d'apertura</a> non c'è <a href="gls:riuso-integrale">riuso integrale</a> ed esiste un <a href="gls:piano-conservato">piano conservato</a> <a href="gls:elemento-valido">valido</a> per il suo <a href="gls:intento">intento</a>, il cui <a href="gls:ambito-di-condivisione">ambito di condivisione</a> comprende l'utente, e l'<a href="gls:impostazione-effettiva">impostazione effettiva</a> di riuso è attiva, il sistema deve inoltrare la richiesta con il piano aggiunto.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-032">BIS-032 Dove si può ottimizzare il ragionamento</a>, <a href="BIS.html#BIS-033">BIS-033 Ottimizzare parti dell'agente</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Desiderabile perché Var Group ha indicato l'ottimizzazione delle parti dell'agente come opzionale (V3D9); il gruppo ha scelto di realizzarla (DP-3).</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-3">1.3 RFD-3</h2>
+<p>Al termine di un <a href="gls:turno-riuscito">turno riuscito</a> del primo turno in cui l'agente ha usato almeno uno <a href="gls:strumento">strumento</a>, il sistema deve rendere riusabile il <a href="gls:piano">piano</a> del turno fino alla <a href="gls:scadenza">scadenza</a>, quando la <a href="gls:conservazione">conservazione</a> non è esclusa da RFO-9, RFO-12 o RFO-14.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-033">BIS-033 Ottimizzare parti dell'agente</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-4">1.4 RFD-4</h2>
+<p>Nel <a href="gls:riuso-di-piano">riuso di piano</a> il sistema deve aggiungere il <a href="gls:piano">piano</a> in coda all'ultimo messaggio dell'utente della <a href="gls:richiesta-d-apertura">richiesta d'apertura</a>, lasciando invariati istruzioni di sistema, strumenti e messaggi precedenti.</p>
+<p><em>Parent links:</em> <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>DP-3</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Il prompt caching di Anthropic riconosce solo prefissi identici (BIS-028): un piano inserito nelle istruzioni di sistema annullerebbe la cache del provider a ogni richiesta.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-5">1.5 RFD-5</h2>
+<p>In tutte le richieste del <a href="gls:ciclo-dell-agente">ciclo dell'agente</a> di un turno con <a href="gls:riuso-di-piano">riuso di piano</a>, il sistema deve aggiungere lo stesso testo del <a href="gls:piano">piano</a> nella stessa posizione.</p>
+<p><em>Parent links:</em> <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>DP-3</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Applica RVO-3: se il piano cambiasse fra una richiesta e l'altra, i blocchi di ragionamento già prodotti non sarebbero più validi.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-27">1.6 RFD-27</h2>
+<p>Quando per un <a href="gls:elemento-conservato">elemento conservato</a> non è applicabile la condivisione a livello di <a href="gls:team">team</a> — perché l'<a href="gls:utente">utente</a> d'origine non appartiene a un team o perché la condivisione di team è disabilitata per quel team — il sistema deve assegnare all'elemento l'ambito utente, rendendolo riusabile dal solo utente d'origine.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>V4D1</td>
+</tr>
+<tr>
+<td>note</td>
+<td>Copre il valore «ambito utente» previsto da V4D1 e BIS-010 (un utente può riusare i propri elementi, quelli del proprio team e quelli globali, mai quelli di un altro utente). Ipotesi da confermare con il gruppo e con Var Group in coordinamento con RVD-2 e RFO-8.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-8">2.1 RFD-8</h2>
+<p>Il sistema deve permettere all'utente di attivare e disattivare la propria <a href="gls:impostazione-di-riuso">impostazione di riuso</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-9">2.2 RFD-9</h2>
+<p>L'<a href="gls:impostazione-di-riuso">impostazione di riuso</a> di un utente che non l'ha mai modificata deve essere attiva.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-10">2.3 RFD-10</h2>
+<p>Il sistema deve mostrare all'utente, insieme alla propria <a href="gls:impostazione-di-riuso">impostazione di riuso</a>, l'<a href="gls:impostazione-effettiva">impostazione effettiva</a> di riuso e, se è disattiva per decisione dell'<a href="gls:amministratore-litellm">amministratore LiteLLM</a>, questa causa.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-008">BIS-008 Precedenza dell'amministratore</a>, <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-11">3.1 RFD-11</h2>
+<p>Il sistema deve permettere all'utente di attivare e disattivare la propria <a href="gls:impostazione-di-conservazione">impostazione di conservazione</a>.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="BIS.html#BIS-027">BIS-027 Dati personali conservati</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-12">3.2 RFD-12</h2>
+<p>L'<a href="gls:impostazione-di-conservazione">impostazione di conservazione</a> di un utente che non l'ha mai modificata deve essere attiva.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-13">3.3 RFD-13</h2>
+<p>Il sistema deve mostrare all'utente, insieme alla propria <a href="gls:impostazione-di-conservazione">impostazione di conservazione</a>, l'<a href="gls:impostazione-effettiva">impostazione effettiva</a> di conservazione e, se è disattiva per decisione dell'<a href="gls:amministratore-litellm">amministratore LiteLLM</a>, questa causa.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-008">BIS-008 Precedenza dell'amministratore</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-25">7.5 RFD-25</h2>
+<p>Quando l'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> seleziona un <a href="gls:utente">utente</a> per gestirne il <a href="gls:riuso">riuso</a> o la <a href="gls:conservazione">conservazione</a>, il sistema deve mostrare lo stato di disattivazione imposto per il <a href="gls:team">team</a> o per l'utente insieme alla rispettiva impostazione dell'utente e all'<a href="gls:impostazione-effettiva">impostazione effettiva</a> prima e dopo la modifica.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-007">BIS-007 Riuso selettivo</a>, <a href="BIS.html#BIS-008">BIS-008 Precedenza dell'amministratore</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-16">9.1 RFD-16</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di consentire o negare, per ciascun <a href="gls:team">team</a>, l'ambito globale agli elementi conservati nati nel team.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a>, <a href="UC.html#UC-09">UC-09 Consentire l'ambito globale agli elementi di un team</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-17">9.2 RFD-17</h2>
+<p>Quando l'ambito globale è consentito per un <a href="gls:team">team</a>, il sistema deve assegnare l'ambito globale ai nuovi <a href="gls:elemento-conservato">elementi conservati</a> nati nel team la cui <a href="gls:confidenza-di-sensibilita">confidenza di sensibilità</a> è inferiore alla soglia in vigore.</p>
+<p><em>Parent links:</em> <a href="UC.html#UC-09">UC-09 Consentire l'ambito globale agli elementi di un team</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>V5D4</td>
+</tr>
+<tr>
+<td>note</td>
+<td>La soglia è mostrata e configurabile dall'amministratore secondo RFD-26 (V5D4); il valore predefinito 0,2 è un'ipotesi da validare nel PoC.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-26">9.3 RFD-26</h2>
+<p>Il sistema deve mostrare all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> la soglia di <a href="gls:confidenza-di-sensibilita">confidenza di sensibilità</a> sotto cui un <a href="gls:elemento-conservato">elemento conservato</a> può ricevere l'ambito globale, e permettergli di modificarla.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-010">BIS-010 Nessuna fuga di dati tra team</a>, <a href="UC.html#UC-09">UC-09 Consentire l'ambito globale agli elementi di un team</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>V5D4</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-19">11.1 RFD-19</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di restringere l'elenco degli elementi per tipo, per team d'origine, per <a href="gls:ambito-di-condivisione">ambito di condivisione</a>, per intervallo di <a href="gls:scadenza">scadenza</a> e per valore minimo di <a href="gls:confidenza-di-sensibilita">confidenza di sensibilità</a>, e di ordinarlo per confidenza di sensibilità.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-013">BIS-013 Confidenza di sensibilità</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-20">14.1 RFD-20</h2>
+<p>Il sistema deve permettere all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> di attivare e disattivare il <a href="gls:lettore-in-ombra">lettore in ombra</a> per un <a href="gls:team">team</a> o per tutti i team.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-020">BIS-020 Lettore in ombra</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-21">14.2 RFD-21</h2>
+<p>Per le <a href="gls:richiesta-d-apertura">richieste d'apertura</a> degli utenti di un team con <a href="gls:lettore-in-ombra">lettore in ombra</a> attivo, il sistema deve inoltrare la richiesta senza riuso, restituire la risposta generata e registrare la richiesta, l'<a href="gls:elemento-conservato">elemento conservato</a> che avrebbe usato con la sua forma di riuso, e la risposta finale generata.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-020">BIS-020 Lettore in ombra</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-22">14.3 RFD-22</h2>
+<p>Finché il <a href="gls:lettore-in-ombra">lettore in ombra</a> è attivo per un team, il sistema non deve usare alcuna forma di <a href="gls:riuso">riuso</a> per le richieste degli utenti di quel team.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-020">BIS-020 Lettore in ombra</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-23">15.1 RFD-23</h2>
+<p>Il sistema deve mostrare all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a> le coppie non giudicate registrate dal <a href="gls:lettore-in-ombra">lettore in ombra</a> (con richiesta, risposta o piano dell'<a href="gls:elemento-conservato">elemento conservato</a> individuato e <a href="gls:risposta-finale">risposta finale</a> generata dal provider), segnalando l'eventuale assenza di coppie da giudicare, e permettergli di giudicare adatta o non adatta ciascuna coppia.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-020">BIS-020 Lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>note</td>
+<td>L'attività di valutazione delle coppie può essere limitata a un team piccolo.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-24">16.1 RFD-24</h2>
+<p>Il sistema deve mostrare all'<a href="gls:amministratore-litellm">amministratore LiteLLM</a>, per ciascuna forma di <a href="gls:riuso">riuso</a> e per ciascun livello di <a href="gls:severita-del-riconoscimento">severità del riconoscimento</a>, l'<a href="gls:hit-rate">hit rate</a> e la quota di riusi giudicati adatti, stimati sulle coppie giudicate del <a href="gls:lettore-in-ombra">lettore in ombra</a>, segnalando l'eventuale mancanza di coppie giudicate.</p>
+<p><em>Parent links:</em> <a href="BIS.html#BIS-019">BIS-019 Il punto di equilibrio</a>, <a href="BIS.html#BIS-020">BIS-020 Lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>dichiarato</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-6">17.1 RFD-6</h2>
+<p>Per il 10% delle richieste d'apertura per cui esiste un <a href="gls:piano-conservato">piano conservato</a> riusabile, scelte a caso, il sistema deve inoltrare la richiesta senza piano e registrarla nel <a href="gls:gruppo-di-controllo">gruppo di controllo</a>.</p>
+<p><em>Parent links:</em> <a href="DP.html#DP-5">DP-5 Gruppo di controllo per il costo evitato del riuso di piano</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>DP-5</td>
+</tr>
+<tr>
+<td>note</td>
+<td>La frazione è un compromesso: più grande dà una stima più precisa, ma rinuncia a più risparmio.</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="RFD-7">17.2 RFD-7</h2>
+<p>Il sistema deve stimare il <a href="gls:costo-evitato">costo evitato</a> dal <a href="gls:riuso-di-piano">riuso di piano</a> in un intervallo di date come differenza fra il costo medio per turno del <a href="gls:gruppo-di-controllo">gruppo di controllo</a> e quello dei turni con piano, moltiplicata per il numero di turni con piano, e calcolarne l'<a href="gls:intervallo-di-confidenza">intervallo di confidenza</a> al 95%.</p>
+<p><em>Parent links:</em> <a href="DP.html#DP-5">DP-5 Gruppo di controllo per il costo evitato del riuso di piano</a></p>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stato</td>
+<td>ipotesi</td>
+</tr>
+<tr>
+<td>verifica</td>
+<td>test</td>
+</tr>
+<tr>
+<td>decisione</td>
+<td>DP-5</td>
+</tr>
+</tbody>
+</table>
+    </div>
+  </main>
+</div>
+<script src="../template/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

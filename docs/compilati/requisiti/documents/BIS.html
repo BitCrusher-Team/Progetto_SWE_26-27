@@ -386,7 +386,7 @@
 </table>
 <h2 id="BIS-002">1.2 Sapere chi spende <small>(BIS-002)</small></h2>
 <p>Var Group vuole attribuire costi e consumi dell'IA a chi li genera. Il capitolato indica team, progetto e utente; nell'incontro del 2026-11-23 Var Group ha ristretto le dimensioni a utente e team, escludendo organizzazione e progetto perché richiederebbero una configurazione manuale.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a>, <a href="UC.html#UC-19">UC-19 Impostare un budget</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a>, <a href="UC.html#UC-19">UC-19 Impostare un budget</a>, <a href="RVD.html#RVD-2">RVD-2</a>, <a href="RVO.html#RVO-9">RVO-9</a></p>
 <table>
 <thead>
 <tr>
@@ -519,7 +519,7 @@
 </table>
 <h2 id="BIS-007">1.7 Riuso selettivo <small>(BIS-007)</small></h2>
 <p>Il caching deve poter essere attivato o disattivato per un singolo team o per un singolo utente: per il team decide l'amministratore, per l'utente sia l'amministratore sia l'utente stesso. Riuso e conservazione sono attivi per chi non ha mai cambiato le proprie impostazioni. Le impostazioni cambiano solo se l'utente lo chiede esplicitamente: non è l'agente a decidere.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="UC.html#UC-02">UC-02 Impostare il riuso per le proprie richieste</a>, <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a>, <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a>, <a href="RVO.html#RVO-11">RVO-11</a></p>
 <table>
 <thead>
 <tr>
@@ -963,7 +963,7 @@
 </table>
 <h2 id="BIS-024">1.24 Client e percorso delle richieste <small>(BIS-024)</small></h2>
 <p>Gli utenti usano l'agente di Anthropic nell'applicativo Claude; tutte le richieste passano dagli endpoint di LiteLLM. Il sistema non deve modificarle, salvo l'aggiunta del piano, e deve usare il modello scelto dall'utente, lo stesso per pianificare e per eseguire: per ora non si introduce un modello più economico.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="RVO.html#RVO-2">RVO-2</a></p>
 <table>
 <thead>
 <tr>
@@ -992,6 +992,7 @@
 </table>
 <h2 id="BIS-025">1.25 LiteLLM <small>(BIS-025)</small></h2>
 <p>LiteLLM non è obbligatorio, ma è preferito: va sostituito solo se impone limiti strutturali al progetto. Il fork di Var Group è modificabile; la versione fissata è la v1.106.7.</p>
+<p><em>Child links:</em> <a href="RVO.html#RVO-1">RVO-1</a></p>
 <table>
 <thead>
 <tr>
@@ -1044,7 +1045,7 @@
 </table>
 <h2 id="BIS-027">1.27 Dati personali conservati <small>(BIS-027)</small></h2>
 <p>Le richieste conservate possono contenere dati personali: l'interessato ha diritto di accedervi e di ottenerne la cancellazione, e il capitolato richiede un responsabile del trattamento. Il contenuto derivato da un elemento eliminato o scaduto va cancellato entro una settimana.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a>, <a href="UC.html#UC-04">UC-04 Consultare i propri elementi conservati</a>, <a href="UC.html#UC-05">UC-05 Eliminare propri elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-03">UC-03 Impostare la conservazione dei propri turni</a>, <a href="UC.html#UC-04">UC-04 Consultare i propri elementi conservati</a>, <a href="UC.html#UC-05">UC-05 Eliminare propri elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a>, <a href="RVO.html#RVO-4">RVO-4</a></p>
 <table>
 <thead>
 <tr>
@@ -1073,7 +1074,7 @@
 </table>
 <h2 id="BIS-028">1.28 Vincoli dell'ambiente Anthropic <small>(BIS-028)</small></h2>
 <p>Nei modelli Claude attuali un blocco di ragionamento è legato a tutto ciò che lo precede: istruzioni di sistema, strumenti e messaggi. Se cambia, il blocco non è più valido. Il prompt caching di Anthropic riconosce solo prefissi identici.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a>, <a href="RVO.html#RVO-3">RVO-3</a></p>
 <table>
 <thead>
 <tr>
@@ -1094,6 +1095,7 @@
 </table>
 <h2 id="BIS-029">1.29 Qualità contrattuale <small>(BIS-029)</small></h2>
 <p>Il capitolato richiede test con copertura del codice di almeno il 70% e la separazione tra test deterministici e valutazione probabilistica.</p>
+<p><em>Child links:</em> <a href="RVO.html#RVO-6">RVO-6</a></p>
 <table>
 <thead>
 <tr>
@@ -1114,6 +1116,7 @@
 </table>
 <h2 id="BIS-030">1.30 Logica originale <small>(BIS-030)</small></h2>
 <p>Il capitolato richiede logica originale sostanziale su cache semantica e FinOps.</p>
+<p><em>Child links:</em> <a href="RVO.html#RVO-7">RVO-7</a></p>
 <table>
 <thead>
 <tr>
@@ -1134,6 +1137,7 @@
 </table>
 <h2 id="BIS-031">1.31 Dati nell'Unione Europea <small>(BIS-031)</small></h2>
 <p>Il capitolato presenta la conformità al GDPR come garantita dal fatto che tutto il flusso dei dati resta in regioni europee.</p>
+<p><em>Child links:</em> <a href="RVO.html#RVO-8">RVO-8</a></p>
 <table>
 <thead>
 <tr>
@@ -1154,7 +1158,7 @@
 </table>
 <h2 id="BIS-032">1.32 Dove si può ottimizzare il ragionamento <small>(BIS-032)</small></h2>
 <p>Var Group chiede di individuare dove si può ottimizzare il ragionamento nei prompt one-shot, con un elenco delle aree; indica le <a href="gls:skill">skill</a> e gli <a href="gls:strumento">strumenti</a> come aree candidate.</p>
-<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a></p>
+<p><em>Child links:</em> <a href="DP.html#DP-1">DP-1 Riuso a cascata su tre livelli</a>, <a href="UC.html#UC-01">UC-01 Ottenere la risposta finale del primo turno</a>, <a href="DP.html#DP-3">DP-3 Riuso di piano sul modello di APC</a>, <a href="RVD.html#RVD-1">RVD-1</a></p>
 <table>
 <thead>
 <tr>
@@ -1233,7 +1237,7 @@
 </table>
 <h2 id="BIS-035">1.35 Gestione nella dashboard di LiteLLM <small>(BIS-035)</small></h2>
 <p>Opzionale: integrare la gestione della cache nella dashboard di LiteLLM, così che l'amministratore della cache coincida con l'amministratore di LiteLLM e i controlli di accesso esistano già.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-07">UC-07 Impostare il riuso per un team o un utente</a>, <a href="UC.html#UC-08">UC-08 Impostare la conservazione per un team o un utente</a>, <a href="UC.html#UC-10">UC-10 Impostare la retention predefinita</a>, <a href="UC.html#UC-11">UC-11 Consultare gli elementi conservati</a>, <a href="UC.html#UC-12">UC-12 Far scadere elementi conservati</a>, <a href="UC.html#UC-13">UC-13 Prolungare la retention di elementi conservati</a>, <a href="UC.html#UC-14">UC-14 Attivare il lettore in ombra</a>, <a href="UC.html#UC-15">UC-15 Giudicare le coppie registrate dal lettore in ombra</a>, <a href="UC.html#UC-16">UC-16 Regolare il compromesso tra costo evitato e correttezza</a>, <a href="RVZ.html#RVZ-1">RVZ-1</a></p>
 <table>
 <thead>
 <tr>
@@ -1254,7 +1258,7 @@
 </table>
 <h2 id="BIS-036">1.36 FinOps in LiteLLM <small>(BIS-036)</small></h2>
 <p>Opzionale: integrare la dashboard FinOps in LiteLLM.</p>
-<p><em>Child links:</em> <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a>, <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a>, <a href="UC.html#UC-19">UC-19 Impostare un budget</a>, <a href="UC.html#UC-20">UC-20 Consultare la previsione di spesa</a></p>
+<p><em>Child links:</em> <a href="UC.html#UC-17">UC-17 Consultare costi e risparmio</a>, <a href="UC.html#UC-18">UC-18 Consultare l'efficacia del riuso</a>, <a href="UC.html#UC-19">UC-19 Impostare un budget</a>, <a href="UC.html#UC-20">UC-20 Consultare la previsione di spesa</a>, <a href="RVZ.html#RVZ-2">RVZ-2</a></p>
 <table>
 <thead>
 <tr>
