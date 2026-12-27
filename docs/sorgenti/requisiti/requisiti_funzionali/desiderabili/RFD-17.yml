@@ -1,0 +1,16 @@
+active: true
+decisione: V5D4
+derived: false
+header: ''
+level: 9.2
+links:
+- UC-09: mnvyk7NgV0OkHS9MYbElEDkRq3OM0scTEs3XGrJa668=
+normative: true
+note: |
+  La soglia è mostrata e configurabile dall'amministratore secondo RFD-26 (V5D4); il valore predefinito 0,2 è un'ipotesi da validare nel PoC.
+ref: ''
+reviewed: 9OnMBHtDluh2uFC2WTUpteI7bCQD8Ggb-Po29CXd_Ec=
+stato: ipotesi
+text: |
+  Quando l'ambito globale è consentito per un [team](gls:team), il sistema deve assegnare l'ambito globale ai nuovi [elementi conservati](gls:elemento-conservato) nati nel team la cui [confidenza di sensibilità](gls:confidenza-di-sensibilita) è inferiore alla soglia in vigore.
+verifica: test

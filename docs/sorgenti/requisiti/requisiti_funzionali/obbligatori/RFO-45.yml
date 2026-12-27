@@ -1,0 +1,33 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.26
+links:
+- UC-02: 2fI9SC4PXl7wgeLennY2EnDMvzN3Qju9kb-jdhH5-oI=
+- UC-03: wQY9B9n0AvOTI7bRf4yyLHpAOJAiE4LHqfbk10LDttc=
+- UC-04: 04ZqOonI2XZAxiztuqw5WzHt02HXZAKcGRzd5g999QM=
+- UC-05: d1MWnytWeRcAk-k253mTykpyl60E_a35yqHZS2QYmcI=
+- UC-07: R34pHFK3wPXUeSqWudcI6412FK8clQGcopLnyzP5dyc=
+- UC-08: EeRyR2kBolg_pkQsMSIWzZKtqG1iKw908_kfJxhY8NU=
+- UC-09: mnvyk7NgV0OkHS9MYbElEDkRq3OM0scTEs3XGrJa668=
+- UC-10: fNLdxKYGg-O1h5AbxaDCXWfmqhLobBUKo8qiARe85Lo=
+- UC-11: hZ5YmlZpRkbMuQaCiC_23K9bP9MqLXHLBR9b6qTNZws=
+- UC-12: lJ17KWAvlK3iOMleMkDL2BX3mhz3ts0lSSZRnk9iJIY=
+- UC-13: yJJARjb5HxuHJdovYv7C-6xf_fuoy4d1WxUkErMvdUU=
+- UC-14: 1yrIEv1jEqAEDpcqacYgd-m5UYj3RUfkYQRaDVyMRZQ=
+- UC-15: m6FvCS0JRUb_71iwtiqD5kKgboopZze6xSwZ8I2lLdM=
+- UC-16: -AJNXJPuvf_kNQ1jQov_NnfJAnrt6KCpWqU6neDkqvs=
+- UC-17: Hg6CP63-42AEEeLPvdyRFjkOf4tzOE4GiX2EDoO2Jq4=
+- UC-18: L4283yNX89gYuLCJZqSX1Vtlg7GumegzQXY8m0E_ZZE=
+- UC-19: 9fess7pQWU82bdhXYjy2buP52xqrnGRnaX0UIkDCtcI=
+- UC-20: A0RZ-KUOwISBq0gmm6vOqInVEQ0k2S5mEh_uDrrrprc=
+normative: true
+note: |
+  Traduce le precondizioni di autenticazione dei casi d'uso utente (UC-02..UC-05) e amministratore (UC-07..UC-20).
+ref: ''
+reviewed: BXOMDNbLrDS-rSfTGXopaHcexA3KpCieLVF_6814qxY=
+stato: dichiarato
+text: |
+  Il sistema deve consentire la gestione delle impostazioni personali e dei propri [elementi conservati](gls:elemento-conservato) esclusivamente al relativo [utente](gls:utente) autenticato e riservare le funzioni di configurazione, gestione della cache, calibrazione e monitoraggio [FinOps](gls:finops) al solo [amministratore LiteLLM](gls:amministratore-litellm) autenticato.
+verifica: test

@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 2.2
+links:
+- BIS-007: 7gXBU6MWY4Jqe5zDpCOhfP2--Jwyof4hMoCqrg7Z2Rk=
+- UC-02: 2fI9SC4PXl7wgeLennY2EnDMvzN3Qju9kb-jdhH5-oI=
+normative: true
+note: ''
+ref: ''
+reviewed: llmfzV7e5HL2eQPmwSYzLYpt7wGsJyQcjE50kOL6Kfs=
+stato: dichiarato
+text: |
+  L'[impostazione di riuso](gls:impostazione-di-riuso) di un utente che non l'ha mai modificata deve essere attiva.
+verifica: test

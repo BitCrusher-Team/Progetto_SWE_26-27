@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 19.1
+links:
+- BIS-004: WFUm6x1ZX_NZfzvxbEWePVY-cN1rw7zaz4Lez2rzkLc=
+- UC-19: 9fess7pQWU82bdhXYjy2buP52xqrnGRnaX0UIkDCtcI=
+normative: true
+note: ''
+ref: ''
+reviewed: WwFPH3Lp0Zl_FsZHS-_oI0jbBqBf7-X27mhoT4BHIaE=
+stato: confermato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di impostare un [budget](gls:budget) mensile positivo per un utente o per un [team](gls:team), rifiutando con segnalazione gli importi non positivi.
+verifica: test

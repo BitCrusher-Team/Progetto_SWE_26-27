@@ -1,0 +1,18 @@
+active: true
+decisione: V3D7; V3D12; V4D1
+derived: false
+header: ''
+level: 21.9
+links:
+- BIS-002: BJi_4Bdwbx84qK_bOGZ28u8-BEGFgHvVkmPKCEW3XXM=
+- UC-17: Hg6CP63-42AEEeLPvdyRFjkOf4tzOE4GiX2EDoO2Jq4=
+- UC-19: 9fess7pQWU82bdhXYjy2buP52xqrnGRnaX0UIkDCtcI=
+normative: true
+note: |
+  Modifica rispetto al capitolato emersa il 2026-11-23 e confermata in verbale esterno approvato (BIS-026, V3D7, V3D12, V4D1).
+ref: ''
+reviewed: lnfDdQ3ZJxWrmdFk3GkXt9yRq0sgKYpw4ZkKoLJuMDM=
+stato: confermato
+text: |
+  L'attribuzione di costi, consumi e [budget](gls:budget) deve limitarsi alle sole dimensioni [utente](gls:utente) e [team](gls:team), escludendo organizzazione e progetto nonché la classificazione dei dati nei livelli Gold, Silver e Bronze.
+verifica: revisione

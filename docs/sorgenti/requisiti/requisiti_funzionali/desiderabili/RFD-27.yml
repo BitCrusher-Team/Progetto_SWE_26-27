@@ -1,0 +1,17 @@
+active: true
+decisione: V4D1
+derived: false
+header: ''
+level: 1.6
+links:
+- BIS-010: hucrrdNtmHaAOEJzoYPTtcM-t4GhcJ6dyj8rHbMzkvU=
+- UC-01: LFa6uORWqHyy729NVidcNAIksItcTqS5m2F3ac8d_wQ=
+normative: true
+note: |
+  Copre il valore «ambito utente» previsto da V4D1 e BIS-010 (un utente può riusare i propri elementi, quelli del proprio team e quelli globali, mai quelli di un altro utente). Ipotesi da confermare con il gruppo e con Var Group in coordinamento con RVD-2 e RFO-8.
+ref: ''
+reviewed: 6zQBwV1KEVV92bG2Ih7WQWKw8AE4uR0wyiTaHZg2nBk=
+stato: ipotesi
+text: |
+  Quando per un [elemento conservato](gls:elemento-conservato) non è applicabile la condivisione a livello di [team](gls:team) — perché l'[utente](gls:utente) d'origine non appartiene a un team o perché la condivisione di team è disabilitata per quel team — il sistema deve assegnare all'elemento l'ambito utente, rendendolo riusabile dal solo utente d'origine.
+verifica: test

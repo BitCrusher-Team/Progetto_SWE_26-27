@@ -1,0 +1,16 @@
+active: true
+decisione: DP-4
+derived: true
+header: ''
+level: 1.23
+links:
+- DP-4: Xo5YD9Z-hPIpVzvHJ5oZobm8dvnI5_qs1nPW5X4mfSo=
+normative: true
+note: |
+  Il limite di tempo di ricerca per ciascuna forma di riuso è fissato in RPO-3.
+ref: ''
+reviewed: 04Mxlq6CIs2P3WYWCwPJJrc45HYlwhkl-dfumEHTyW4=
+stato: dichiarato
+text: |
+  Se il tempo già trascorso dalla ricezione della [richiesta d'apertura](gls:richiesta-d-apertura) non lascia a una forma di [riuso](gls:riuso) il [tempo di ricerca](gls:tempo-di-ricerca) fissato per essa dai requisiti prestazionali, il sistema deve saltarla.
+verifica: test

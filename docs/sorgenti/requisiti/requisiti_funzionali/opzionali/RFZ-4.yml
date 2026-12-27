@@ -1,0 +1,17 @@
+active: true
+decisione: V4D4
+derived: false
+header: ''
+level: 5.1
+links:
+- BIS-027: lLxNeHRXa9bt36J_PiCrgkhpL7hHUb_xDCRQw0gFYnQ=
+- UC-05: d1MWnytWeRcAk-k253mTykpyl60E_a35yqHZS2QYmcI=
+normative: true
+note: |
+  Riclassificato da RFD-15 a opzionale secondo V4D4.
+ref: ''
+reviewed: Bo4gL5OUvwSTL_54p5IgPv36T3M_meAievLEtOoHTJc=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'utente di selezionare uno o più [elementi conservati](gls:elemento-conservato) nati dai suoi turni e, previa conferma, eliminarli confermando l'esito, senza apportare modifiche in caso di annullamento.
+verifica: test

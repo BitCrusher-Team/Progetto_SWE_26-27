@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.11
+links:
+- BIS-007: 7gXBU6MWY4Jqe5zDpCOhfP2--Jwyof4hMoCqrg7Z2Rk=
+- UC-01: LFa6uORWqHyy729NVidcNAIksItcTqS5m2F3ac8d_wQ=
+normative: true
+note: ''
+ref: ''
+reviewed: tzxfhaVP5z5RAGavJfylpJknkgRzKdJGns0vU4hmvdc=
+stato: dichiarato
+text: |
+  Il sistema non deve usare alcuna forma di [riuso](gls:riuso) per le richieste di un utente la cui [impostazione effettiva](gls:impostazione-effettiva) di riuso è disattiva.
+verifica: test

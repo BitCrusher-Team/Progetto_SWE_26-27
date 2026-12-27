@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 9.1
+links:
+- BIS-010: hucrrdNtmHaAOEJzoYPTtcM-t4GhcJ6dyj8rHbMzkvU=
+- UC-09: mnvyk7NgV0OkHS9MYbElEDkRq3OM0scTEs3XGrJa668=
+normative: true
+note: ''
+ref: ''
+reviewed: 6FamcIHgOf_TONnmrYH_Ma_nMnj5omNPKGOdZ5mqcdo=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'[amministratore LiteLLM](gls:amministratore-litellm) di consentire o negare, per ciascun [team](gls:team), l'ambito globale agli elementi conservati nati nel team.
+verifica: test

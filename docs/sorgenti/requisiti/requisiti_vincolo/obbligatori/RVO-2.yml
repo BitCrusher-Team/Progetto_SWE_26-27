@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.2
+links:
+- BIS-024: ToqBLCw9zgY33aFwapwCmosEd9Zce-Oz5HVL9L1QPoM=
+- UC-01: LFa6uORWqHyy729NVidcNAIksItcTqS5m2F3ac8d_wQ=
+normative: true
+note: ''
+ref: ''
+reviewed: P5M5zQZynvK_KwHPQ1qw_vyN2GqFBjSBWuYU2EBeKF4=
+stato: dichiarato
+text: |
+  Il sistema deve servire le [richieste di generazione](gls:richiesta-di-generazione) che il [client Claude](gls:client-claude) invia attraverso gli endpoint di LiteLLM, nel formato in cui il client Claude le invia.
+verifica: revisione

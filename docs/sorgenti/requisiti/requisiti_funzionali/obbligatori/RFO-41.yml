@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 19.2
+links:
+- BIS-004: WFUm6x1ZX_NZfzvxbEWePVY-cN1rw7zaz4Lez2rzkLc=
+- UC-19: 9fess7pQWU82bdhXYjy2buP52xqrnGRnaX0UIkDCtcI=
+normative: true
+note: Il canale dell'avviso va concordato con Var Group.
+ref: ''
+reviewed: Idzm4JrGMdC_pl9eZv65-Ex_5f4jX2VjRg25R6IqU7o=
+stato: confermato
+text: |
+  Quando la spesa di un utente o di un [team](gls:team) nel mese supera il suo [budget](gls:budget), il sistema deve inviare un [alert](gls:alert) all'[amministratore LiteLLM](gls:amministratore-litellm) entro 24 ore dal superamento.
+verifica: test

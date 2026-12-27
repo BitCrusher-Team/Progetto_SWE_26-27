@@ -1,0 +1,16 @@
+active: true
+decisione: DP-3
+derived: true
+header: ''
+level: 1.5
+links:
+- DP-3: OJlEHvhdGkw7UyUkij7_tCiX1JV-dFvaNi0E8G2Jr_g=
+normative: true
+note: |
+  Applica RVO-3: se il piano cambiasse fra una richiesta e l'altra, i blocchi di ragionamento già prodotti non sarebbero più validi.
+ref: ''
+reviewed: S9-UU6YTiQTn4kqi2I7ibJPs22TM8-QeHiyWItcwk_0=
+stato: dichiarato
+text: |
+  In tutte le richieste del [ciclo dell'agente](gls:ciclo-dell-agente) di un turno con [riuso di piano](gls:riuso-di-piano), il sistema deve aggiungere lo stesso testo del [piano](gls:piano) nella stessa posizione.
+verifica: test

@@ -1,0 +1,17 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 15.1
+links:
+- BIS-020: R_FNsuPyf-0tiqulW24OHDMoPJP4O5yxi-1GgbFcmxk=
+- UC-15: m6FvCS0JRUb_71iwtiqD5kKgboopZze6xSwZ8I2lLdM=
+normative: true
+note: |
+  L'attività di valutazione delle coppie può essere limitata a un team piccolo.
+ref: ''
+reviewed: B1JEYShJXA8RBap8F5IDn_zJW_agmjZd99DO3xEnoQw=
+stato: dichiarato
+text: |
+  Il sistema deve mostrare all'[amministratore LiteLLM](gls:amministratore-litellm) le coppie non giudicate registrate dal [lettore in ombra](gls:lettore-in-ombra) (con richiesta, risposta o piano dell'[elemento conservato](gls:elemento-conservato) individuato e [risposta finale](gls:risposta-finale) generata dal provider), segnalando l'eventuale assenza di coppie da giudicare, e permettergli di giudicare adatta o non adatta ciascuna coppia.
+verifica: test
