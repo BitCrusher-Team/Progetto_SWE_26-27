@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 2.1
+links:
+- BIS-007: 7gXBU6MWY4Jqe5zDpCOhfP2--Jwyof4hMoCqrg7Z2Rk=
+- UC-02: 2fI9SC4PXl7wgeLennY2EnDMvzN3Qju9kb-jdhH5-oI=
+normative: true
+note: ''
+ref: ''
+reviewed: 3nMJhRELDf0uSXvnyVf5bnWPrbgwPiIPrycitvneItg=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'utente di attivare e disattivare la propria [impostazione di riuso](gls:impostazione-di-riuso).
+verifica: test

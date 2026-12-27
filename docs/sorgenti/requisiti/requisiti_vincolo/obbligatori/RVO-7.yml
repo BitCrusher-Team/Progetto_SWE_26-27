@@ -1,0 +1,19 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 21.7
+links:
+- BIS-030: 561k-yXRFE8H_6It31wbxTBqOR-7QsrFvDXKpPAGnZQ=
+- UC-01: LFa6uORWqHyy729NVidcNAIksItcTqS5m2F3ac8d_wQ=
+- UC-17: Hg6CP63-42AEEeLPvdyRFjkOf4tzOE4GiX2EDoO2Jq4=
+- UC-18: L4283yNX89gYuLCJZqSX1Vtlg7GumegzQXY8m0E_ZZE=
+- UC-20: A0RZ-KUOwISBq0gmm6vOqInVEQ0k2S5mEh_uDrrrprc=
+normative: true
+note: ''
+ref: ''
+reviewed: rZZLa1YAk0yRoV-AKuMJjf8mhgOP0TaaPxfhHWN3h9U=
+stato: confermato
+text: |
+  Il [riconoscimento di equivalenza](gls:riconoscimento-di-equivalenza), il [riuso di piano](gls:riuso-di-piano) e il calcolo di [costo evitato](gls:costo-evitato), [risparmio netto](gls:risparmio-netto) e previsione di spesa devono essere logica realizzata dal gruppo, non sola configurazione di funzioni esistenti di LiteLLM.
+verifica: revisione

@@ -1,0 +1,16 @@
+active: true
+decisione: DP-1
+derived: true
+header: ''
+level: 1.21
+links:
+- DP-1: uiF_6IDsjJyS_tY2ms9B_sAZA78DsxtKZv3kx94WdW0=
+normative: true
+note: |
+  Si verifica dal registro delle decisioni del sistema, con modelli ausiliari sostituiti da simulazioni.
+ref: ''
+reviewed: SeFbQL8Q2VG4nrT_XYwIRCJOuidRjBQ0Ru-8JtLUfZc=
+stato: dichiarato
+text: |
+  Il sistema deve tentare il [riconoscimento di equivalenza](gls:riconoscimento-di-equivalenza) solo per le richieste d'apertura senza una risposta conservata identica, e il [riuso di piano](gls:riuso-di-piano) solo per quelle senza [riuso integrale](gls:riuso-integrale).
+verifica: test

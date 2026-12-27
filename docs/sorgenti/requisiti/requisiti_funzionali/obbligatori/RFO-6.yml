@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 1.6
+links:
+- BIS-009: Jnh9DR_1PO-IRkuCKcI_ODekbXArKJZrxfnCdno6LOU=
+- UC-01: LFa6uORWqHyy729NVidcNAIksItcTqS5m2F3ac8d_wQ=
+normative: true
+note: ''
+ref: ''
+reviewed: S75SslAlRdd_rZsd0Is58wJ-SkcAmHv2Bh9Nioq7wl8=
+stato: dichiarato
+text: |
+  Il sistema non deve applicare né riuso né conservazione alle [richieste di generazione](gls:richiesta-di-generazione) che non sono [richieste del primo turno](gls:richiesta-di-primo-turno).
+verifica: test

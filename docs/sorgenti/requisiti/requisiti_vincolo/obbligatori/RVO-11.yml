@@ -1,0 +1,18 @@
+active: true
+decisione: V4D2
+derived: false
+header: ''
+level: 21.11
+links:
+- BIS-007: 7gXBU6MWY4Jqe5zDpCOhfP2--Jwyof4hMoCqrg7Z2Rk=
+- UC-02: 2fI9SC4PXl7wgeLennY2EnDMvzN3Qju9kb-jdhH5-oI=
+- UC-03: wQY9B9n0AvOTI7bRf4yyLHpAOJAiE4LHqfbk10LDttc=
+normative: true
+note: |
+  Formalizza V4D2: il canale concordato è una skill riconosciuta dal back-end, senza server MCP e senza delegare la decisione all'agente.
+ref: ''
+reviewed: BFV_KnYzX2hQriP0b1XFCdSUZaa8oSIEIFGmzDZkLoU=
+stato: dichiarato
+text: |
+  Il sistema deve cambiare le impostazioni di [riuso](gls:riuso) e di [conservazione](gls:conservazione) di un [utente](gls:utente) solo su sua richiesta esplicita, riconosciuta dal back-end tramite la skill concordata, e mai per decisione dell'agente.
+verifica: test

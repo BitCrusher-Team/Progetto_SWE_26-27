@@ -1,0 +1,16 @@
+active: false
+decisione: V4D4
+derived: false
+header: ''
+level: 5.1
+links:
+- BIS-027: lLxNeHRXa9bt36J_PiCrgkhpL7hHUb_xDCRQw0gFYnQ=
+- UC-05: d1MWnytWeRcAk-k253mTykpyl60E_a35yqHZS2QYmcI=
+normative: true
+note: Sostituito da RFZ-4 (V4D4).
+ref: ''
+reviewed: xd_fB2FnNqbGBPa83JHjMgNCrrW8Nrd_7NwuX4I5iYQ=
+stato: dichiarato
+text: |
+  Il sistema deve permettere all'utente di selezionare uno o più [elementi conservati](gls:elemento-conservato) nati dai suoi turni e, previa conferma, eliminarli confermando l'esito, senza apportare modifiche in caso di annullamento.
+verifica: test

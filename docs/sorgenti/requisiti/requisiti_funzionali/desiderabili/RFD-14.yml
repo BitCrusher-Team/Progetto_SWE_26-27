@@ -1,0 +1,16 @@
+active: false
+decisione: V4D4
+derived: false
+header: ''
+level: 4.1
+links:
+- BIS-027: lLxNeHRXa9bt36J_PiCrgkhpL7hHUb_xDCRQw0gFYnQ=
+- UC-04: 04ZqOonI2XZAxiztuqw5WzHt02HXZAKcGRzd5g999QM=
+normative: true
+note: Sostituito da RFZ-3 (V4D4).
+ref: ''
+reviewed: b_wB8_aLTt6psPn4LzZau39BCuLnU1FbSe2DE-WDbpQ=
+stato: dichiarato
+text: |
+  Il sistema deve mostrare all'utente l'elenco degli [elementi validi](gls:elemento-valido) nati dai suoi turni, con il tipo, la [richiesta d'origine](gls:richiesta-d-origine), l'istante di conservazione e la [scadenza](gls:scadenza) di ciascuno, segnalando l'eventuale assenza di elementi conservati.
+verifica: test

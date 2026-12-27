@@ -1,0 +1,16 @@
+active: true
+decisione: ''
+derived: false
+header: ''
+level: 14.3
+links:
+- BIS-020: R_FNsuPyf-0tiqulW24OHDMoPJP4O5yxi-1GgbFcmxk=
+- UC-14: 1yrIEv1jEqAEDpcqacYgd-m5UYj3RUfkYQRaDVyMRZQ=
+normative: true
+note: ''
+ref: ''
+reviewed: ejQ6uyTjRArvOfaUC-aEcadoX6PhEW8KMDjzUIm_mww=
+stato: dichiarato
+text: |
+  Finché il [lettore in ombra](gls:lettore-in-ombra) è attivo per un team, il sistema non deve usare alcuna forma di [riuso](gls:riuso) per le richieste degli utenti di quel team.
+verifica: test

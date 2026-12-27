@@ -1,0 +1,15 @@
+active: true
+decisione: DP-5
+derived: true
+header: ''
+level: 17.2
+links:
+- DP-5: Ur45mfY3fo_XCrdJ37OOwBOr3H8KUCUIww4-g2cURYM=
+normative: true
+note: ''
+ref: ''
+reviewed: WHN0ELdcQflASusvB7pkzaTcbJHXEJqgjnJTpjJVfN8=
+stato: ipotesi
+text: |
+  Il sistema deve stimare il [costo evitato](gls:costo-evitato) dal [riuso di piano](gls:riuso-di-piano) in un intervallo di date come differenza fra il costo medio per turno del [gruppo di controllo](gls:gruppo-di-controllo) e quello dei turni con piano, moltiplicata per il numero di turni con piano, e calcolarne l'[intervallo di confidenza](gls:intervallo-di-confidenza) al 95%.
+verifica: test

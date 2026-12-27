@@ -1,0 +1,16 @@
+active: true
+decisione: V5D4
+derived: false
+header: ''
+level: 9.3
+links:
+- BIS-010: hucrrdNtmHaAOEJzoYPTtcM-t4GhcJ6dyj8rHbMzkvU=
+- UC-09: mnvyk7NgV0OkHS9MYbElEDkRq3OM0scTEs3XGrJa668=
+normative: true
+note: ''
+ref: ''
+reviewed: h6eEmG-Xy26Rk0lUkh5MLjRaBGgMvZ-RuaXRt0SJ0YY=
+stato: dichiarato
+text: |
+  Il sistema deve mostrare all'[amministratore LiteLLM](gls:amministratore-litellm) la soglia di [confidenza di sensibilità](gls:confidenza-di-sensibilita) sotto cui un [elemento conservato](gls:elemento-conservato) può ricevere l'ambito globale, e permettergli di modificarla.
+verifica: test
