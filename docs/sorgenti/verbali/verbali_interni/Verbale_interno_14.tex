@@ -1,4 +1,4 @@
-% Titolo: Mosaico
+% Titolo: Avvio Sprint 3 e pianificazione attività
 % ==================================================================================================================
 % MODELLO DEL VERBALE INTERNO
 % - La riga «% Titolo:» qui sopra va completata: il sito e il README prendono da lì il titolo della riunione, e senza
@@ -118,9 +118,9 @@
         \large
         \textbf{Gruppo:} Bit Crusher \\
         \textbf{Email:} bitcrusherteam@gmail.com \\
-        \textbf{Versione:} v1.0.0 \\
+        \textbf{Versione:} v1.0.1 \\
         \textbf{Data della riunione:} 2026-12-14 \\
-        \textbf{Data ultima modifica:} 18 dicembre 2026
+        \textbf{Data ultima modifica:} 27 dicembre 2026
     \end{flushleft}
     \vfill
 \end{titlepage}
@@ -138,7 +138,8 @@
 \begin{tabularx}{\textwidth}{|l|l|l|l|X|}
 \hline
 \textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
-1.0.0 & 2026-12-18 & Riccardo Pozzato & - & Approvazione per il rilascio. \\ \hline
+1.0.1 & 2026-12-27 & Riccardo Pozzato & - & Sistemate decisioni, corroborazione decisionale, titolo e registro delle modifiche. \\ \hline
+1.0.0 & 2026-12-18 & Pietro L. Acampora & - & Approvazione per il rilascio. \\ \hline
 0.1.0 & 2026-12-17 & Riccardo Pozzato & Antonio Tufano & Prima stesura del verbale di riunione. \\ \hline
 \end{tabularx}
 \end{center}
@@ -208,11 +209,19 @@ Gli argomenti previsti per la riunione odierna sono:
 % ==========================================
 \newpage
 \section{Resoconto della Riunione}
-\subsection{Creazione delle carte per le azioni}
-Sono state create le 13 carte operative per lo Sprint 3 (OP\#97–OP\#109), per un totale di 26 ore stimate, distribuendole nei relativi bucket con le rispettive dipendenze (\RifDecisione{VI14D1}).
-\subsection{Inizio terzo sprint e relativa suddivisione dei ruoli}
-È iniziato ufficialmente lo Sprint 3 ed è stata definita la suddivisione dei ruoli. In particolare, è stato designato Pietro L. Acampora come Responsabile dello sprint (\RifDecisione{VI14D2}).
 
+\subsection{Creazione delle carte per le azioni}
+Durante la riunione sono state definite e create le 13 carte operative dello Sprint 3 (OP\#97--OP\#109), per un totale di 26 ore stimate, distribuendole nei relativi bucket con le rispettive dipendenze (\RifDecisione{VI14D1}).
+
+Nel definire le attività documentali e tecniche dello sprint, il gruppo ha inoltre stabilito:
+\begin{itemize}
+    \item l'adozione di Doorstop per gestire e versionare sia le scelte tecnologiche relative alla sperimentazione nel PoC, sia le prove del Piano di Qualifica (\RifDecisione{VI14D2});
+    \item l'inserimento della retrospettiva dello Sprint 2 nel Piano di Progetto e l'organizzazione di un confronto settimanale tra il Responsabile e i membri incaricati del Piano di Qualifica in merito a metriche e budget (\RifDecisione{VI14D3});
+    \item l'aggiornamento e l'integrazione dei requisiti a seguito dei chiarimenti emersi durante la riunione esterna con Var Group (\RifDecisione{VI14D5}).
+\end{itemize}
+
+\subsection{Inizio terzo sprint e relativa suddivisione dei ruoli}
+È stato avviato ufficialmente lo Sprint 3, con la designazione di Pietro L. Acampora come Responsabile di sprint e il conseguente aggiornamento del file \cod{CODEOWNERS}. Per migliorare l'organizzazione interna, il gruppo ha deciso di adottare un sistema di ruoli ibridi e di allineare i percorsi riportati nelle Norme di Progetto alla struttura effettiva della repository (\RifDecisione{VI14D4}).
 
 % ==========================================
 % 4. DECISIONI
@@ -233,14 +242,28 @@ Sono state create le 13 carte operative per lo Sprint 3 (OP\#97–OP\#109), per 
 \endhead
 
 \hypertarget{VI14D1}{VI14D1}
-& Composto lo sprint Sprint 3: 13 carte (OP\#97, OP\#98, OP\#99, OP\#100, OP\#101, OP\#102, OP\#103, OP\#104, OP\#105, OP\#106, OP\#107, OP\#108, OP\#109), 26 ore stimate.
-& Le carte pronte, distribuite nei bucket alla riunione «Mosaico» con le loro dipendenze; ognuna nasce dalla decisione che cita nella sua corroborazione decisionale. \\ \hline % mosaico
+& Composto lo Sprint 3: 13 carte (OP\#97, OP\#98, OP\#99, OP\#100, OP\#101, OP\#102, OP\#103, OP\#104, OP\#105, OP\#106, OP\#107, OP\#108, OP\#109), per un totale di 26 ore stimate.
+& Le carte sono pronte e distribuite nei rispettivi bucket con le relative dipendenze in occasione della riunione «Mosaico»; ciascuna trae origine dalla decisione indicata nella propria corroborazione decisionale. \\ \hline % mosaico
+
 \hypertarget{VI14D2}{VI14D2}
-& Pietro Leonardo Acampora è il Responsabile dello sprint Sprint 3.
-& Ha il Responsabile come ruolo dominante: il ruolo con più ore stimate fra le sue carte dello sprint. \\ \hline % mosaico
+& Adottare Doorstop per la gestione delle specifiche tecniche relative al PoC e delle prove del Piano di Qualifica.
+& Garantire il versionamento strutturato e la tracciabilità sia delle scelte tecnologiche adottate per la sperimentazione nel PoC, sia delle prove di verifica associate ai requisiti nel Piano di Qualifica. \\ \hline
+
+\hypertarget{VI14D3}{VI14D3}
+& Includere nel Piano di Progetto la retrospettiva dello Sprint 2 e prevedere un confronto settimanale tra il Responsabile e i membri incaricati del Piano di Qualifica su metriche e budget.
+& Documentare in modo trasparente l'andamento e le lezioni apprese nello Sprint 2 e assicurare un monitoraggio costante e coerente tra avanzamento progettuale, consumo del budget e metriche di qualità. \\ \hline
+
+\hypertarget{VI14D4}{VI14D4}
+& Adottare un sistema di ruoli ibridi e aggiornare i percorsi indicati nelle Norme di Progetto per adeguarli alla struttura della repository.
+& Rendere più flessibile la distribuzione delle attività operative durante gli sprint e mantenere la documentazione normativa coerente con l'organizzazione effettiva dei file nella repository, evitando riferimenti obsoleti. \\ \hline
+
+\hypertarget{VI14D5}{VI14D5}
+& Aggiornare e integrare i requisiti chiariti nel corso della riunione esterna con Var Group.
+& Recepire tempestivamente le risposte fornite dalla proponente ai dubbi sollevati, assicurando che la documentazione dei requisiti rifletta fedelmente le aspettative del committente prima di procedere con le attività successive. \\ \hline
+
 \end{longtable}
 
-% ==========================================
+%% ==========================================
 % 5. AZIONI DA SVOLGERE (TO-DO)
 % (una riga per azione; «Codice Rif.» è la carta in OpenProject, OP\#n, o «da creare» finche' non c'è:
 % la carta si crea entro 24 ore, Norma bur:decisioni)
@@ -260,19 +283,19 @@ Sono state create le 13 carte operative per lo Sprint 3 (OP\#97–OP\#109), per 
 \hline
 \textbf{Codice Rif.} & \textbf{Descrizione Task} & \textbf{Assegnatario} & \textbf{Scadenza} & \textbf{Corroborazione decisionale} \\ \hline
 \endhead
-OP\#97 & Modifica al file CODEOWNERS per il passaggio di testimone a responsabile & Pietro L. Acampora & 2026-12-14 & \cod{org:fatto} \\ \hline 
-OP\#98 & Dichiarazione della specifica tecnica in Doorstop & Alexandru Mitu & 2026-12-23 & \RifDecisione{VI14D1} \\ \hline 
-OP\#99 & Inserire le prove del Piano di Qualifica per i requisiti & Alex Singh & 2026-12-21 & \RifDecisione{VI14D1} \\ \hline % mosaico
-OP\#100 & Continuazione del Piano di Progetto & Pietro L. Acampora & 2026-12-21 & \RifDecisione{VI14D1} \\ \hline % mosaico
-OP\#101 & Verifica del Verbale Interno \#13 & Riccardo Pozzato & 2026-12-21 & \RifDecisione{VI14D1} \\ \hline % mosaico
-OP\#102 & Verifica delle Norme di Progetto & Riccardo Pozzato & 2026-12-22 & \RifDecisione{VI14D1} \\ \hline % mosaico
-OP\#103 & Redazione del Verbale Interno \#13 & Erik Giuliano & 2026-12-17 & \RifDecisione{VI14D1} \\ \hline % mosaico
-OP\#104 & Redazione del Verbale Interno \#14 & Riccardo Pozzato & 2026-12-18 & bur:verbale \\ \hline
-OP\#105 & Verifica del Verbale Interno \#14 & Antonio Tufano & 2026-12-21 & org:indipendenza \\ \hline
-OP\#106 & Redazione del Diario di Bordo \#7 & Pietro L. Acampora & 2026-12-14 & \RifDecisione{VI14D1} \\ \hline
-OP\#107 & Allineare i requisiti ed integrare & Riccardo Pozzato & 2026-12-21 & \RifDecisione{VI14D1}\\ \hline % mosaico
-OP\#108 & Redazione del Verbale Esterno \#5 & Marco Bollettin & 2026-12-18 & \RifDecisione{VI14D1} \\ \hline % mosaico
-OP\#109 & Verifica del Verbale Esterno \#5 & Antonio Tufano & 2026-12-21 & \RifDecisione{VI14D1} \\ \hline % mosaico
+OP\#97 & Modifica al file \cod{CODEOWNERS} per il passaggio di testimone a Responsabile & Pietro L. Acampora & 2026-12-14 & \cod{org:responsabile} \\ \hline
+OP\#98 & Dichiarazione della specifica tecnica in Doorstop & Alexandru Mitu & 2026-12-23 & \RifDecisione{VI14D2} \\ \hline
+OP\#99 & Inserire le prove del Piano di Qualifica per i requisiti & Alex Singh & 2026-12-21 & \RifDecisione{VI14D2} \\ \hline % mosaico
+OP\#100 & Continuazione del Piano di Progetto & Pietro L. Acampora & 2026-12-21 & \RifDecisione{VI14D3} \\ \hline % mosaico
+OP\#101 & Verifica del Verbale Interno \#13 & Riccardo Pozzato & 2026-12-21 & \cod{org:indipendenza} \\ \hline % mosaico
+OP\#102 & Verifica delle Norme di Progetto & Riccardo Pozzato & 2026-12-22 & \RifDecisione{VI14D4} \\ \hline % mosaico
+OP\#103 & Redazione del Verbale Interno \#13 & Erik Giuliano & 2026-12-17 & \cod{bur:verbale} \\ \hline % mosaico
+OP\#104 & Redazione del Verbale Interno \#14 & Riccardo Pozzato & 2026-12-18 & \cod{bur:verbale} \\ \hline
+OP\#105 & Verifica del Verbale Interno \#14 & Antonio Tufano & 2026-12-21 & \cod{org:indipendenza} \\ \hline
+OP\#106 & Redazione del Diario di Bordo \#7 & Pietro L. Acampora & 2026-12-14 & \cod{crt:diario} \\ \hline
+OP\#107 & Allineare e integrare i requisiti & Riccardo Pozzato & 2026-12-21 & \RifDecisione{VI14D5} \\ \hline % mosaico
+OP\#108 & Redazione del Verbale Esterno \#5 & Marco Bollettin & 2026-12-18 & \cod{bur:verbale} \\ \hline % mosaico
+OP\#109 & Verifica del Verbale Esterno \#5 & Antonio Tufano & 2026-12-21 & \cod{org:indipendenza} \\ \hline % mosaico
 \end{longtable}
 
 % ==========================================
