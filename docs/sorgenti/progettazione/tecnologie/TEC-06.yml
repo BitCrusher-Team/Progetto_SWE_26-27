@@ -1,0 +1,19 @@
+active: true
+alternative: "text-embedding-3-small di OpenAI, suggerito dal capitolato: niente modelli da ospitare, ma ammesso solo se le richieste restano nell'Unione Europea (RVO-8)."
+derived: false
+fonte: "Glossario di progetto, voci Sentence-transformers e text-embedding-3-small; VE5, punto 3 (modelli in locale da Hugging Face)"
+header: "Sentence-transformers"
+level: '1.6'
+links:
+- DP-2: null
+- DP-3: null
+- DP-4: null
+- RVO-8: null
+motivazione: "Offre entrambi i tipi di modello con una sola libreria Python. L'esecuzione locale non invia le richieste a un altro fornitore."
+normative: true
+note: "I modelli si scelgono con ESP-04 ed ESP-05."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  La libreria sentence-transformers esegue in locale il bi-encoder e il cross-encoder.

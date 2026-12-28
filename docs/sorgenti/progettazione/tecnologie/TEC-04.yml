@@ -1,0 +1,17 @@
+active: true
+alternative: "Cache in memoria nel processo di LiteLLM: più semplice, ma non condivisa tra più istanze e persa al riavvio."
+derived: false
+fonte: "VE4, punto 3 (ipotesi)"
+header: "Redis"
+level: '1.4'
+links:
+- DP-1: null
+- DP-4: null
+motivazione: "Tiene i dati in memoria e gestisce la scadenza. È già supportato dallo strato di cache di LiteLLM."
+normative: true
+note: "Si conferma con ESP-03."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  Redis conserva gli elementi per la ricerca esatta, con scadenza automatica.

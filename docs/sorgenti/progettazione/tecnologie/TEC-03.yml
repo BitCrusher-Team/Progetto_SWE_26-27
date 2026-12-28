@@ -1,0 +1,21 @@
+active: true
+alternative: "Una base di dati separata per il FinOps."
+derived: false
+fonte: "Glossario di progetto, voce PostgreSQL (riporta il capitolato); V4D10; schema.prisma di LiteLLM v1.106.7"
+header: "PostgreSQL"
+level: '1.3'
+links:
+- BIS-002: null
+- BIS-003: null
+- BIS-006: null
+- DP-5: null
+- RFO-15: null
+- RVO-8: null
+motivazione: "LiteLLM v1.106.7 lo usa già: il registro delle spese contiene costo, utente, team, sessione ed esito della cache. Una sola base di dati evita di duplicare i costi."
+normative: true
+note: "Da decidere se aggiungere tabelle allo schema di LiteLLM o tenerle separate, per facilitare gli aggiornamenti del fork."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  PostgreSQL conserva i dati persistenti: costi sostenuti ed evitati, uso di ogni ottimizzazione, appartenenza al gruppo di controllo e giudizi del lettore in ombra.

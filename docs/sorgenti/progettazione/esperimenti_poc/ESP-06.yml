@@ -1,0 +1,23 @@
+active: true
+criterio: "Al più 200 ms per il riconoscimento e 250 ms per il piano (RPO-3); latenza aggiunta entro 500 ms nel 95% delle richieste (RPO-1)."
+derived: false
+fonte: "V4D11; VE5, punto 3"
+header: "Modelli ausiliari su CPU o su GPU"
+level: '1.6'
+links:
+- DP-4: null
+- RPO-1: null
+- RPO-3: null
+- TEC-06: null
+- TEC-08: null
+- TEC-11: null
+normative: true
+note: "Var Group ha chiarito che non serve un ambiente AWS con GPU per le prove. Resta da chiedere su quale macchina girerà il prodotto: i tempi misurati sui computer del gruppo valgono solo lì."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  **Domanda.** I modelli ausiliari rispettano i tempi su CPU, o serve una GPU?
+
+  **Da esplorare.** Bi-encoder, cross-encoder e modello generativo piccolo, su CPU e, se disponibile, su GPU, uno alla volta e con i due rami in parallelo di DP-4.
+verifica: "Benchmark ripetibile nel container, con la distribuzione dei tempi per modello e per l'intero percorso."

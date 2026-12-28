@@ -1,0 +1,27 @@
+active: true
+criterio: "La seconda risposta arriva senza chiamare il provider e il client la mostra senza errori; il piano rispetta RFD-4, RFD-5 e RVO-3; con la cache spenta tutte le richieste ricevono risposta (RQO-2)."
+derived: false
+fonte: "V3D7; V3D11; codice di LiteLLM v1.106.7"
+header: "Punto di innesto della cache in LiteLLM"
+level: '1.2'
+links:
+- DP-1: null
+- RFD-4: null
+- RFD-5: null
+- RQO-2: null
+- RVO-2: null
+- RVO-3: null
+- TEC-02: null
+normative: true
+note: "Letto nel codice della v1.106.7: se async_pre_call_hook restituisce un testo su un endpoint diverso dalle completion, il proxy risponde con un errore 400. Lo strato di cache invece gestisce /v1/messages. RFD-5 chiede di aggiungere lo stesso piano a tutte le richieste del ciclo dell'agente: il client non lo conosce, quindi va ricordato per l'intero turno."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  **Domanda.** In quale punto di LiteLLM si può restituire una risposta conservata sull'endpoint `/v1/messages`, anche in streaming, e aggiungere un piano a una richiesta?
+
+  **Da esplorare.**
+  - lo strato di cache di LiteLLM, esteso con una classe del gruppo;
+  - gli hook del proxy, eseguiti prima della chiamata al provider;
+  - una modifica diretta al fork.
+verifica: "Per ogni alternativa si invia dal client Claude la stessa richiesta due volte, con e senza streaming. Poi si ripete con la cache spenta. Con il piano si controlla che lo stesso testo sia aggiunto a tutte le richieste del turno."

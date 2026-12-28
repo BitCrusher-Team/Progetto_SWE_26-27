@@ -1,0 +1,20 @@
+active: true
+alternative: "pgvector: un servizio in meno, perché PostgreSQL c'è già. Redis con ricerca vettoriale: un solo servizio per ricerca esatta e per similarità."
+derived: false
+fonte: "VE4, punto 3 (ipotesi); Glossario di progetto, voci Qdrant e pgvector"
+header: "Qdrant"
+level: '1.5'
+links:
+- DP-1: null
+- DP-2: null
+- DP-3: null
+- RVO-7: null
+- RVO-8: null
+motivazione: "È un database vettoriale dedicato, open source, ed è già supportato dalla cache semantica di LiteLLM."
+normative: true
+note: "Si conferma con ESP-04. Il filtro per ambito va applicato durante la ricerca, non sui risultati. Usare la cache semantica di LiteLLM così com'è non basta: RVO-7 chiede logica realizzata dal gruppo."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  Qdrant conserva gli embedding delle richieste d'origine e dei piani e cerca i candidati più simili, filtrando per ambito di condivisione e scadenza.

@@ -1,0 +1,28 @@
+active: true
+criterio: "Un elenco di funzioni già presenti e mancanti rispetto a UC-17, UC-19, RFO-40 e RFO-41, e la scelta tra dashboard integrata e separata."
+derived: false
+fonte: "V3D8; V4D7"
+header: "Che cosa offre già LiteLLM per budget e dashboard"
+level: '1.10'
+links:
+- BIS-004: null
+- BIS-035: null
+- BIS-036: null
+- RFO-40: null
+- RFO-41: null
+- RVZ-1: null
+- RVZ-2: null
+- TEC-02: null
+- TEC-10: null
+normative: true
+note: "Il codice della v1.106.7 contiene già moduli per avvisi via mail e Slack: resta da provare come si comportano. Il canale dell'avviso va concordato con Var Group (RFO-41)."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  **Domanda.** Quali parti di budget, avvisi e dashboard esistono già in LiteLLM v1.106.7, e quali deve realizzare il gruppo?
+
+  **Da esplorare.**
+  - budget per utente e per team, con avvisi via mail;
+  - una pagina di prova aggiunta alla dashboard di LiteLLM.
+verifica: "Nell'istanza del PoC si imposta un budget basso, lo si supera e si osserva che cosa succede. Si aggiunge poi una pagina che legge i costi per team."

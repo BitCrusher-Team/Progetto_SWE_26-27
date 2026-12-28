@@ -1,0 +1,22 @@
+active: true
+criterio: "Da fissare nel gruppo prima della prova: i documenti non danno una soglia per questa fase."
+derived: false
+fonte: "VE4, punto 3 (primi 100 candidati, poi 3)"
+header: "Ricerca dei candidati in italiano"
+level: '1.4'
+links:
+- DP-2: null
+- TEC-05: null
+- TEC-06: null
+normative: true
+note: "Le coppie devono comprendere domande quasi uguali ma non equivalenti, per esempio con un numero, una data o un nome diversi."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  **Domanda.** Quale bi-encoder trova le richieste equivalenti in italiano, e quale database vettoriale conviene?
+
+  **Da esplorare.**
+  - almeno due bi-encoder multilingue;
+  - Qdrant e pgvector, con filtro per ambito e scadenza.
+verifica: "Su coppie di richieste giudicate dal gruppo si misura quante volte la richiesta equivalente è tra i primi 100 candidati e tra i primi 3. Si misura anche il tempo di ricerca."

@@ -1,0 +1,17 @@
+active: true
+alternative: "Una soglia sulla sola similarità, senza regressione: è il termine di confronto di ESP-05."
+derived: false
+fonte: "DP-2; Glossario di progetto, voce scikit-learn"
+header: "scikit-learn"
+level: '1.7'
+links:
+- DP-2: null
+- RFO-22: null
+motivazione: "DP-2 prevede una regressione logistica: la libreria la fornisce insieme agli strumenti per misurare la calibrazione."
+normative: true
+note: ""
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  scikit-learn addestra la regressione logistica che combina i punteggi dei due modelli in una probabilità di equivalenza, e ne misura la calibrazione.

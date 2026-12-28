@@ -1,0 +1,17 @@
+active: true
+alternative: "Nessuna valutata."
+derived: false
+fonte: "Glossario di progetto, voce Python (riporta il capitolato); pyproject.toml di LiteLLM v1.106.7"
+header: "Python"
+level: '1.1'
+links:
+- BIS-025: null
+- BIS-029: null
+motivazione: "È il linguaggio di LiteLLM, che il gruppo estende, e delle librerie per i modelli ausiliari."
+normative: true
+note: "LiteLLM v1.106.7 richiede una versione da 3.10 a 3.14: la versione esatta è da fissare nell'immagine Docker."
+ref: ''
+reviewed: null
+stato: "confermato"
+text: |
+  Il codice prodotto dal gruppo per la cache e per il FinOps è scritto in Python, versione 3.10 o successiva.

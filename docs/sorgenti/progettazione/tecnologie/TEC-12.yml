@@ -1,0 +1,18 @@
+active: true
+alternative: "Per il rapporto di copertura: SonarQube, ipotizzato con Var Group, oppure il solo pytest-cov."
+derived: false
+fonte: "VE4, punto 9; Glossario di progetto, voce pytest"
+header: "pytest e misura della copertura"
+level: '1.12'
+links:
+- BIS-029: null
+- RQO-3: null
+- RVO-6: null
+motivazione: "RQO-3 richiede almeno il 70% di copertura del codice del gruppo. I test deterministici restano separati dalla valutazione probabilistica."
+normative: true
+note: "Da coordinare con il Piano di Qualifica."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  I test automatici usano pytest. La copertura si misura nella CI a ogni integrazione sul ramo principale.

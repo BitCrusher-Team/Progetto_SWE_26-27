@@ -1,0 +1,26 @@
+active: true
+criterio: "Accuratezza del riuso secondo RQO-1, calibrazione secondo RQO-5, ricerca entro 200 ms (RPO-3). DP-2 si conferma solo se il secondo stadio riduce i falsi hit a parità di riusi."
+derived: false
+fonte: "V4D11; V4D12; VE4, punto 8"
+header: "Riconoscimento di equivalenza: uno o due stadi"
+level: '1.5'
+links:
+- DP-2: null
+- RFO-22: null
+- RPO-3: null
+- RQO-1: null
+- RQO-5: null
+- TEC-06: null
+- TEC-07: null
+normative: true
+note: "RQO-1 chiede almeno il 90% (V4D12). Se il massimo raggiungibile è inferiore, BIS-018 ammette di abbassare la soglia. Nel verbale esterno 4 un reranker generico già provato non ha dato risultati soddisfacenti."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  **Domanda.** Il cross-encoder e la regressione logistica migliorano davvero il riconoscimento rispetto al solo bi-encoder con una soglia?
+
+  **Da esplorare.**
+  - solo bi-encoder con soglia;
+  - bi-encoder e cross-encoder combinati dalla regressione logistica, come in DP-2.
+verifica: "Le due soluzioni si provano sulle stesse coppie giudicate da persone, diverse da quelle usate per l'addestramento. Si tracciano i riusi ottenuti e i falsi hit al variare della soglia."

@@ -1,0 +1,17 @@
+active: true
+alternative: "Nessuna valutata."
+derived: false
+fonte: "V4D9; VE5, punto 3"
+header: "Docker e Docker Compose"
+level: '1.11'
+links:
+- BIS-033: null
+- DP-4: null
+motivazione: "Var Group chiede un ambiente riproducibile tramite immagine Docker, definito dal gruppo."
+normative: true
+note: "È dichiarato l'uso di Docker; Compose e l'elenco dei servizi sono una proposta."
+ref: ''
+reviewed: null
+stato: "dichiarato"
+text: |
+  Il PoC si avvia con Docker Compose: LiteLLM, PostgreSQL, Redis, Qdrant e il servizio dei modelli ausiliari sono container.

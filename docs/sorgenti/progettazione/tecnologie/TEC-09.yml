@@ -1,0 +1,19 @@
+active: true
+alternative: "Un modello più economico per eseguire il piano, come in APC: escluso per ora (V5D8)."
+derived: false
+fonte: "V5D8; VE5, punto 3; VI15D5"
+header: "Modelli Claude tramite LiteLLM"
+level: '1.9'
+links:
+- BIS-024: null
+- BIS-031: null
+- DP-3: null
+- RFO-5: null
+motivazione: "Pianificatore e agente usano lo stesso modello scelto dall'utente (V5D8). Un modello economico per le prove minori contiene la spesa."
+normative: true
+note: "VI15D5 nomina Haiku 4.5 e Sonnet 4.6, non Opus. Da verificare se la chiave dà accesso a Opus."
+ref: ''
+reviewed: null
+stato: "dichiarato"
+text: |
+  Le richieste sono servite dal modello Claude scelto dall'utente. Per il PoC si usano Haiku 4.5 e Sonnet 4.6, in regione europea; Opus è riservato ai test critici.
