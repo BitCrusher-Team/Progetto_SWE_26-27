@@ -1,0 +1,4 @@
+[submodule "poc"]
+	path = poc
+	url = https://github.com/BitCrusher-Team/litellm-poc.git
+	branch = poc
