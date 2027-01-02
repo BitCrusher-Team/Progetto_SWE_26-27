@@ -1,0 +1,21 @@
+active: true
+criterio: "Nessuna ricerca supera 10 ms (RPO-3). A parità di esito si preferisce Redis se servono più istanze."
+derived: false
+fonte: "VE4, punti 3 e 8"
+header: "Ricerca esatta entro 10 ms"
+level: '1.3'
+links:
+- DP-1: null
+- DP-4: null
+- RPO-3: null
+- TEC-04: null
+normative: true
+note: "Da definire quali parti della richiesta entrano nella chiave: il client aggiunge testo proprio, che può variare tra utenti con la stessa domanda."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  **Domanda.** La ricerca di una richiesta identica rispetta i 10 ms?
+
+  **Da esplorare.** Redis e la cache in memoria di LiteLLM, con la stessa chiave.
+verifica: "Benchmark ripetibile su almeno 100 richieste consecutive, con la distribuzione dei tempi."

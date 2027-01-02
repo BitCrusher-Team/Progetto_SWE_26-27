@@ -1,0 +1,13 @@
+settings:
+  digits: 2
+  itemformat: yaml
+  parent: DP
+  prefix: ESP
+  sep: '-'
+attributes:
+  publish:
+  - verifica
+  - criterio
+  - fonte
+  - stato
+  - note

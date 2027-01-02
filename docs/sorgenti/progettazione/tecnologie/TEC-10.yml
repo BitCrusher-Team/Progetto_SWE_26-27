@@ -1,0 +1,20 @@
+active: true
+alternative: "Un'applicazione React separata; Streamlit, più rapido ma da affiancare a LiteLLM. Per i grafici: Recharts, già usato da LiteLLM, oppure Chart.js, suggerito dal capitolato."
+derived: false
+fonte: "V3D8; V4D15; Glossario di progetto, voce Chart.js; package.json della dashboard di LiteLLM v1.106.7"
+header: "React per la dashboard"
+level: '1.10'
+links:
+- BIS-021: null
+- BIS-035: null
+- BIS-036: null
+- RVZ-1: null
+- RVZ-2: null
+motivazione: "La dashboard di LiteLLM v1.106.7 è già in React, con Next.js e TypeScript. Integrandosi si riusano accessi e ruoli, soluzione che Var Group indica come ideale."
+normative: true
+note: "L'integrazione è opzionale (BIS-035, BIS-036). Si decide con ESP-10."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  La gestione della cache e la dashboard FinOps sono pagine React, preferibilmente dentro la dashboard di LiteLLM.

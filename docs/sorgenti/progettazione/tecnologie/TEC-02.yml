@@ -1,0 +1,20 @@
+active: true
+alternative: "Un gateway diverso, solo se LiteLLM impone limiti strutturali al progetto (BIS-025)."
+derived: false
+fonte: "V3D7; V3D11"
+header: "LiteLLM, fork alla versione 1.106.7"
+level: '1.2'
+links:
+- BIS-024: null
+- BIS-025: null
+- DP-1: null
+- RVO-1: null
+- RVO-2: null
+motivazione: "Var Group lo usa già e preferisce mantenerlo. Offre già instradamento, team, utenti, budget e registro delle spese."
+normative: true
+note: "Il punto di innesto della cache si decide con ESP-02."
+ref: ''
+reviewed: null
+stato: "dichiarato"
+text: |
+  Il sistema estende il fork di LiteLLM alla versione 1.106.7, il gateway da cui passano tutte le richieste del client Claude.

@@ -1,0 +1,13 @@
+settings:
+  digits: 2
+  itemformat: yaml
+  parent: DP
+  prefix: TEC
+  sep: '-'
+attributes:
+  publish:
+  - motivazione
+  - alternative
+  - fonte
+  - stato
+  - note

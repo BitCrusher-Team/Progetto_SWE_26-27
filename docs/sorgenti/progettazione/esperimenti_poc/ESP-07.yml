@@ -1,0 +1,25 @@
+active: true
+criterio: "Ricerca entro 250 ms (RPO-3). La quota di piani sbagliati accettabile è da fissare nel gruppo prima della prova."
+derived: false
+fonte: "V4D9; VE4, punti 5 e 8"
+header: "Ricerca di un piano riusabile"
+level: '1.7'
+links:
+- DP-3: null
+- RFO-37: null
+- RPO-3: null
+- TEC-05: null
+- TEC-06: null
+- TEC-08: null
+normative: true
+note: "La severità del riuso di piano si imposta separatamente (RFO-37): serve una soglia propria. Si svolge solo se ESP-01 mostra che i primi turni con strumenti pesano abbastanza."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  **Domanda.** Per trovare il piano giusto serve un modello generativo durante la richiesta?
+
+  **Da esplorare.**
+  - etichette generate da un modello piccolo, come in DP-3;
+  - confronto tra l'embedding della richiesta e gli intenti salvati con i piani, senza modello generativo.
+verifica: "Su richieste per cui il gruppo ha indicato il piano corretto si misurano i piani giusti, quelli sbagliati e il tempo di ricerca."

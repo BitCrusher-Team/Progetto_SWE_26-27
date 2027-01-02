@@ -1,0 +1,18 @@
+active: true
+alternative: "Nessun modello generativo durante la richiesta: si confronta l'embedding della richiesta con gli intenti salvati insieme ai piani."
+derived: false
+fonte: "VE4, punto 8"
+header: "Modello generativo piccolo per l'intento"
+level: '1.8'
+links:
+- DP-3: null
+- DP-4: null
+- RVO-8: null
+motivazione: "DP-3 prevede un estrattore di parole chiave zero-shot."
+normative: true
+note: "Il verbale riporta circa 136 ms per Gemma 2B, ma non su CPU. Si decide con ESP-06 ed ESP-07."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  Un modello generativo piccolo, ad esempio Gemma 2B, ricava dalla richiesta le etichette con cui si cerca un piano riusabile.

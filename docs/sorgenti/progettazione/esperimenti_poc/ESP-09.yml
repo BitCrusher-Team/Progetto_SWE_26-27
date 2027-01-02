@@ -1,0 +1,28 @@
+active: true
+criterio: "Almeno il 95% dei casi riconosciuti in entrambi gli insiemi (RQD-3, RQO-4). Si riportano anche i falsi allarmi e gli elementi sensibili che resterebbero sotto la soglia 0,2 di RFD-17."
+derived: false
+fonte: "V3D3; V5D4"
+header: "Dati sensibili e richieste non permanenti"
+level: '1.9'
+links:
+- BIS-013: null
+- BIS-014: null
+- DP-1: null
+- RFD-17: null
+- RFO-10: null
+- RFO-44: null
+- RQD-3: null
+- RQO-4: null
+normative: true
+note: "Nessun documento indica ancora una tecnologia: le alternative sono una proposta. Per questo manca una voce TEC, da aggiungere dopo la prova."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  **Domanda.** Con quale tecnica si stimano la confidenza di sensibilità e la natura non permanente di una richiesta?
+
+  **Da esplorare.**
+  - regole ed espressioni regolari;
+  - uno strumento per i dati personali, ad esempio Microsoft Presidio;
+  - un classificatore basato sugli embedding già calcolati.
+verifica: "Valutazione su due insiemi di esempi in italiano giudicati dal gruppo, uno per i dati sensibili e uno per le richieste non permanenti."

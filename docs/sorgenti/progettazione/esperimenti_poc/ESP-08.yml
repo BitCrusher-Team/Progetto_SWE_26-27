@@ -1,0 +1,25 @@
+active: true
+criterio: "Costo medio inferiore di almeno il 20% (RQD-2) e nessun dato sensibile nei piani esaminati (RQO-6)."
+derived: false
+fonte: "V4D9; V5D7; V5D8; V5D13"
+header: "Risparmio e sicurezza del riuso del piano"
+level: '1.8'
+links:
+- DP-3: null
+- DP-5: null
+- RFD-4: null
+- RFD-6: null
+- RQD-2: null
+- RQO-6: null
+- TEC-03: null
+- TEC-09: null
+normative: true
+note: "Il confronto sulle stesse richieste vale per il PoC. Il gruppo di controllo di DP-5, al 10% secondo RFD-6, serve in esercizio, dove la stessa richiesta non si può servire in entrambi i modi."
+ref: ''
+reviewed: null
+stato: "ipotesi"
+text: |
+  **Domanda.** L'agente segue il piano aggiunto alla richiesta e spende meno? Il piano è privo di dati sensibili?
+
+  **Da esplorare.** L'aggiunta del piano come testo in coda all'ultimo messaggio dell'utente (RFD-4), con lo stesso modello scelto dall'utente.
+verifica: "Le stesse richieste si servono con e senza piano: si confrontano costo medio e numero di iterazioni, con intervallo di confidenza. Persone diverse da chi ha scritto l'estrattore esaminano almeno 200 piani consecutivi."

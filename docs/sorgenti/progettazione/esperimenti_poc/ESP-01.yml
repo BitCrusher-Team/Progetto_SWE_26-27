@@ -1,0 +1,20 @@
+active: true
+criterio: "Non è una soglia: il risultato decide se vale la pena proseguire con ESP-07 ed ESP-08."
+derived: false
+fonte: "VI15D4"
+header: "Passo 0: quanto pesano i primi turni con strumenti"
+level: '1.1'
+links:
+- DP-3: null
+- TEC-02: null
+- TEC-03: null
+normative: true
+note: "È la carta OP#115. Servono richieste rappresentative: con dati costruiti dal gruppo si prova il metodo, non la spesa reale."
+ref: ''
+reviewed: null
+stato: "dichiarato"
+text: |
+  **Domanda.** Quanta parte della spesa viene dai primi turni in cui l'agente usa strumenti, e quante iterazioni fanno?
+
+  **Da esplorare.** Il registro delle spese di LiteLLM, raggruppato per sessione.
+verifica: "Dal registro si calcolano il costo netto dei primi turni con strumenti e la distribuzione del numero di iterazioni."
