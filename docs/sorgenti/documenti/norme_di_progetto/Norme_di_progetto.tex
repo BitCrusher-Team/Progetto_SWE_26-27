@@ -2,7 +2,7 @@
 
 % --- PACCHETTI ---
 % Si compila con pdfLaTeX e i soli pacchetti di TeX Live latex base, recommended,
-% extra, italiano e cm-super: gli stessi del runner e di Mosaico (Norma CNV-06).
+% extra, italiano e cm-super: gli stessi del runner e di Mosaico (norma cnv:compilatore).
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[italian]{babel}
@@ -18,10 +18,10 @@
 \usepackage[hypertexnames=false]{hyperref}
 
 % --- METADATI ---
-\newcommand{\VersioneDocumento}{1.0.2}
-\newcommand{\DataDocumento}{2026-11-30}
+\newcommand{\VersioneDocumento}{1.0.3}
+\newcommand{\DataDocumento}{2026-12-19}
 \newcommand{\RedattoriDocumento}{Alexandru Mitu, Alex Singh}
-\newcommand{\VerificatoriDocumento}{[Alex Singh]}
+\newcommand{\VerificatoriDocumento}{[Alex Singh, Riccardo Pozzato]}
 \newcommand{\ApprovatoreDocumento}{[Erik Giuliano]}
 
 \hypersetup{
@@ -160,6 +160,7 @@
     \begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
         \hline
         \textbf{Versione} & \textbf{Data} & \textbf{Autore} & \textbf{Verificatore} & \textbf{Descrizione} \\ \hline
+        1.0.3 & 2026-12-19 & Marco Bollettin & Riccardo Pozzato & Inserite le regole dei ruoli ibridi ed aggiornati i percorsi secondo il layout della directory di repository; inserita la decisione sull'approvazione del Responsabile. \\ \hline
         1.0.2 & 2026-11-30 & Alex Singh & Alexandru Mitu & Corretti alcuni campi "dacompletare" ed inserito il verificatore. \\ \hline
         1.0.1 & 2026-11-28 & Alex Singh & Alexandru Mitu & Codici e ancore delle decisioni dei verbali (\cod{V<M>D<N>}, \cod{VI<M>D<N>}); corroborazione decisionale delle carte e sua colonna nei verbali interni; norme citabili per etichetta; \adr{0032}. \\ \hline
         1.0.0 & 2026-11-22 & Erik Giuliano & - & Approvazione per il primo rilascio delle Norme di Progetto. \\ \hline
@@ -234,16 +235,16 @@ Interazione con il CVS & CVS & Repository, ramo principale, stack, commit, pull 
 \end{table}
 
 \subsection{Evoluzione delle norme}
-Le norme crescono con il progetto: un'attività si norma prima di essere avviata, non dopo. Le attività non ancora avviate sono segnalate con "Nuova" o "Pronta", nel momento in cui le attività sono avviate passano a "In Corso", una volta concluse e aperta la PR per le integrazioni sono "In Verifica", una volta accettata l'attività rimane "In Attesa delle ore" fino ad inserimento nel Mosaico, dopodichè risulta come "Chiusa".. La procedura di modifica delle norme è nella Sezione~\ref{sec:miglioramento}.
+Le norme crescono con il progetto: un'attività si norma prima di essere avviata, non dopo. Lo stato di un'attività si legge sulla sua carta: «Nuova» o «Pronta» finché non comincia, «In corso» mentre ci si lavora, «In verifica interna» con la PR aperta, «In attesa delle ore» dopo il merge, finché chi ha lavorato non registra le ore in OpenProject, poi «Chiusa» (Tabella~\ref{tab:stati}). La procedura di modifica delle norme è nella Sezione~\ref{sec:miglioramento}.
 
 \subsection{Glossario}
-I termini tecnici, le sigle e i termini ambigui sono definiti nel documento \emph{Glossario}. La prima comparsa di ogni termine in ogni documento è collegata alla sua voce in automatico, alla compilazione (Sezione~\ref{sec:glossario}).
+I termini tecnici, le sigle e i termini ambigui sono definiti nei glossari: il \emph{Glossario} di progetto e quello dei casi d'uso. La prima comparsa di ogni termine in ogni documento è collegata alla sua voce in automatico, alla compilazione (Sezione~\ref{sec:glossario}).
 
 \subsection{Riferimenti}
 \subsubsection*{Riferimenti normativi}
 \begin{itemize}
     \item Regolamento del Progetto Didattico, Ingegneria del Software, A.A.~2026/2027: \href{https://www.math.unipd.it/~tullio/IS-1/2025/Dispense/PD1.pdf}{https://www.math.unipd.it/~tullio/IS-1/2025/Dispense/PD1.pdf};
-    \item Capitolato C6, \emph{Sviluppare un Sistema IA di Caching Semantico e Dashboard FinOps}, Var Group S.p.A.: \percorso{docs/capitolati/C6/C6-SCSDF.pdf} nel repository;
+    \item Capitolato C6, \emph{Sviluppare un Sistema IA di Caching Semantico e Dashboard FinOps}, Var Group S.p.A.: dalla pagina del Progetto Didattico del corso (nel repository andrà in \percorso{docs/riferimenti/capitolati/}, decisione \cod{VI11D4});
     \item \emph{Dichiarazione degli impegni} v1.2.0: preventivo, impegno orario e principio di corroborazione.
 \end{itemize}
 \subsubsection*{Riferimenti informativi}
@@ -252,6 +253,7 @@ I termini tecnici, le sigle e i termini ambigui sono definiti nel documento \emp
     \item Conventional Commits 1.0.0: \url{https://www.conventionalcommits.org/it/v1.0.0/};
     \item ISO 8601, \emph{Date and time format};
     \item spr, pull request impilate: \url{https://github.com/ejoffe/spr};
+    \item Doorstop, requisiti come file nel repository: \url{https://github.com/doorstop-dev/doorstop};
     \item documentazione di OpenProject: \url{https://www.openproject.org/docs/};
     \item \emph{Proposta per il workflow}, guida discorsiva al giro quotidiano, nel wiki di OpenProject.
 \end{itemize}
@@ -291,7 +293,7 @@ Proponente & Per C6 (Var Group): medesima stringa, tutti i referenti in copia, r
 \norma[crt:silenzio]{CRT}{Il silenzio non è assenso. Una carta che dipende da una risposta o da un'approvazione esterna resta in «In attesa esterna» finché la risposta non arriva per iscritto o dai canali ufficiali del corso. Un sollecito è ammesso solo dopo 5 giorni lavorativi, con un solo messaggio del Responsabile preparato secondo la Norma~\ref{crt:preinvio}.}{lo stato della carta; la risposta riportata nella carta.}
 \norma[crt:incontri]{CRT}{Ogni incontro esterno ha un ordine del giorno inviato alla controparte almeno 2 giorni lavorativi prima. Durante l'incontro lo scriba raccoglie le note; il verbale esterno è scritto entro 48 ore, approvato (Sezione~\ref{sec:verbali}) e inviato alla controparte per la firma. Le decisioni di un verbale esterno valgono come corroborate solo quando nel repository c'è il PDF firmato.}{\percorso{Verbale_esterno_NN_firmato.pdf} accanto al PDF compilato.}
 \norma[crt:revisioni]{CRT}{La candidatura a una revisione di avanzamento (RTB, PB, CA) avviene per posta elettronica, senza allegati, con la lettera di presentazione e il puntatore alla sezione del repository con i documenti. Prima dell'invio valgono tutte queste condizioni: ogni documento consegnato è approvato (versione $\geq$ 1.0.0 nel suo registro) e il suo PDF compilato è nel repository; il tag della revisione esiste; registri delle modifiche e Glossario sono coerenti fra i documenti; ogni collegamento è verificato secondo la Norma~\ref{crt:preinvio}.}{lista di controllo completata sulla carta della candidatura e verificata da un membro diverso dal Responsabile.}
-\norma[crt:diario]{CRT}{Il diario di bordo si prepara ogni settimana, come carta di tipo «Diario di bordo», dal modello di presentazione del gruppo in \percorso{assets/pptx_templates/}, con il nome \percorso{Diario_di_Bordo_NN.pptx}. Riporta attività svolte, attività pianificate, difficoltà incontrate e domande aperte. }{bozza verificata da un secondo membro prima della presentazione.}
+\norma[crt:diario]{CRT}{Il diario di bordo si prepara ogni settimana, come carta di tipo «Diario di bordo», dal modello \percorso{assets/templates/diario_di_bordo/DdB_Template.pptx}, con il nome \percorso{Diario_di_Bordo_NN.pptx}, in \percorso{docs/sorgenti/diario_di_bordo/}. Riporta attività svolte, attività pianificate, difficoltà incontrate e domande aperte. Redazione e verifica sono ore di orologio, di una persona e non di un ruolo (Norma~\ref{bur:orologio}). }{bozza verificata da un secondo membro prima della presentazione.}
 \end{norme}
 
 \subsubsection{Ciò che vede il committente: lo specchio su GitHub}\label{sec:specchio}
@@ -299,6 +301,7 @@ Lo specchio copia carte e sprint da OpenProject a GitHub, a senso unico, ogni 15
 \begin{itemize}
     \item \textbf{Si copia}: una issue per carta, con titolo, etichette (tipo, ruolo, categoria, documento, stato di lavoro, «rifiutata», priorità se non è quella predefinita), assegnatario e milestone dello sprint; aperta o chiusa come la carta, e chiusa come «non pianificata» se la carta è rifiutata. Nel corpo: una tabella con tipo, ruolo, priorità, stima, avanzamento, inizio, fine, sprint e stato; obiettivo e criteri, artefatti, corroborazione ed evidenza; tutti i legami fra carte, ciascuna come \cod{\#n (OP\#x)}. Una milestone per sprint, con l'obiettivo dello sprint e le date.
     \item \textbf{Non si copia}: il consuntivo (ore spese, costi, budget), le riunioni, le notizie, le discussioni sulle carte, l'indirizzo di OpenProject.
+    \item \textbf{Lo stato}: una issue è solo aperta o chiusa; lo stato della carta lo specchio lo scrive nella colonna «Status» del Project del gruppo su GitHub, che ha le colonne di OpenProject una a una (\adr{0032}).
 \end{itemize}
 \begin{norme}
 \norma[cvs:specchio]{CVS}{Carte e sprint si modificano solo in OpenProject. Le issue e le milestone di GitHub sono la loro copia: in cima a ogni issue c'è scritto di quale carta è copia, e una modifica fatta su GitHub torna com'era al giro successivo. I commenti scritti su GitHub restano.}{workflow «Mosaico, specchio» (Tabella~\ref{tab:workflow}).}
@@ -306,7 +309,7 @@ Lo specchio copia carte e sprint da OpenProject a GitHub, a senso unico, ogni 15
 \end{norme}
 
 \subsubsection{Preventivo, ore e consuntivo}\label{sec:impegni}
-Il preventivo è quello della \emph{Dichiarazione degli impegni} v1.2.0 (Tabella~\ref{tab:preventivo}): 644 ore e 12.740 \texteuro, con un impegno di 92 ore a persona e la stessa esposizione ai ruoli per tutti. Il file \percorso{.github/mosaico/preventivo.yml} ne riporta i numeri, e Mosaico e l'installazione li rileggono da lì.
+Il preventivo è quello della \emph{Dichiarazione degli impegni} v1.2.0 (Tabella~\ref{tab:preventivo}): 644 ore e 12.740 \texteuro, con un impegno di 92 ore a persona e la stessa esposizione ai ruoli per tutti. I numeri stanno nella configurazione di Mosaico (\percorso{preventivo.yml}, non nel repository): l'installazione li rilegge e li confronta con le tariffe del budget di OpenProject.
 
 \begin{table}[htbp]
 \centering
@@ -330,7 +333,8 @@ Verificatore & 15 & 165 & 2.475 \\
 \end{table}
 
 \begin{norme}
-\norma[bur:ore]{BUR}{Chi ha lavorato a una carta registra il tempo sulla carta, in OpenProject («Registra tempo»): le ore spese davvero, non la stima, con l'attività del ruolo in cui ha lavorato. Se non sceglie l'attività, vale il Ruolo della carta; chi ha lavorato in un altro ruolo la sceglie a mano. Le ore si registrano a lavoro approvato, prima o subito dopo il merge. Un timer ancora acceso non è un'ora dichiarata.}{regola «Senza ore non si chiude» (Norma~\ref{org:senzaore}); il cruscotto elenca le carte chiuse senza ore e le ore con un ruolo diverso da quello della carta.}
+\norma[bur:ore]{BUR}{Chi ha lavorato a una carta registra il tempo sulla carta, in OpenProject («Registra tempo»): le ore spese davvero, non la stima, con l'attività del ruolo in cui ha lavorato. Se non sceglie l'attività, vale il Ruolo della carta; chi ha lavorato in un altro ruolo la sceglie a mano. Le ore si registrano a lavoro approvato, prima o subito dopo il merge. Un timer ancora acceso non è un'ora dichiarata. Fanno eccezione verbali e diari di bordo (Norma~\ref{bur:orologio}).}{regola «Senza ore non si chiude» (Norma~\ref{org:senzaore}); il cruscotto elenca le carte chiuse senza ore e le ore con un ruolo diverso da quello della carta.}
+\norma[bur:orologio]{BUR}{Le ore spese a redigere, verificare e approvare verbali e diari di bordo sono ore \emph{di orologio}, non ore produttive: lo ha indicato il docente, ed è per questo che pesano quasi niente. Il gruppo applica lo stesso criterio alle riunioni interne di formazione e di condivisione. Le carte di queste attività hanno stima 0,01~h, e chi ci lavora registra 0,01~h, qualunque sia il tempo speso. Così non pesano sul consuntivo né sui costi, nel ruolo dominante decidono al più una parità (Norma~\ref{org:dominante}), e la carta si può chiudere (Norma~\ref{org:senzaore}). Il campo Ruolo resta compilato perché la Conferma lo chiede (Norma~\ref{org:ruoli}), ma su queste carte non dice chi può farle: il lavoro è di una persona (Norma~\ref{bur:redattori}).}{la composizione alla riunione «Mosaico»; la verifica del Piano di Progetto (Norma~\ref{bur:consuntivo}).}
 \norma[bur:costo]{BUR}{Il costo di una registrazione è ore $\times$ tariffa del ruolo dell'attività (Tabella~\ref{tab:preventivo}), non la tariffa della persona. Ogni carta appartiene al budget «Preventivo C6». Importo, tabella e tariffe si cambiano nel preventivo del repository, mai a mano in OpenProject.}{regole 3, 4 e 5 di OpenProject (Tabella~\ref{tab:regoleop}); l'installazione riscrive il budget e controlla che le tariffe coincidano (\adr{0024}).}
 \norma[org:stime]{ORG}{Le ore delle carte sono stime: nessuno dichiara una capacità e non esiste un tetto di ore, né per persona né per sprint. Uno squilibrio di carico si legge e si discute, non si blocca. La ripartizione per persona e per ruolo della Dichiarazione è un obiettivo verso cui tendere, non un vincolo.}{avviso \cod{carico-sbilanciato} del lunedì (\adr{0009}).}
 \norma[bur:consuntivo]{BUR}{Nella riunione «Verifica» si legge il cruscotto del consuntivo. Al termine di ogni sprint il Responsabile aggiorna nel Piano di Progetto il consuntivo di periodo e il preventivo a finire. Uno scostamento superiore al 10\% sul costo di un ruolo si discute e si verbalizza; il costo complessivo accettato all'aggiudicazione non si supera.}{verifica del Piano di Progetto da parte di un membro diverso dal Responsabile.}
@@ -341,8 +345,9 @@ Il \textbf{cruscotto del consuntivo} (\percorso{/mosaico/consuntivo}, \adr{0015}
 \subsection{Sviluppo}
 \subsubsection{Analisi dei requisiti}\label{sec:analisi}
 \begin{norme}
-\norma[cnv:uc]{CNV}{I casi d'uso sono identificati come \cod{UC<n>} e i sotto-casi come \cod{UC<n>.<m>}. I requisiti sono identificati come \cod{R<Tipo><Importanza>-<n>}, dove \cod{Tipo} è \cod{F} (funzionale), \cod{Q} (di qualità), \cod{V} (di vincolo) o \cod{P} (prestazionale) e \cod{Importanza} è \cod{O} (obbligatorio), \cod{D} (desiderabile) o \cod{Z} (opzionale). Un identificativo assegnato non si riusa mai, nemmeno se il requisito è rimosso.}{verifica dell'\emph{Analisi dei Requisiti}.}
+\norma[cnv:uc]{CNV}{Bisogni e casi d'uso sono elementi di Doorstop (Norma~\ref{cnv:doorstop}), e il loro identificativo è il nome del file: \cod{BIS-<nnn>} per i bisogni, con tre cifre, e \cod{UC-<nn>} per i casi d'uso, con due cifre, ciascuno collegato ai bisogni da cui discende. La posizione di un caso d'uso fra gli altri, sotto-casi compresi, la dà il suo livello (\cod{level}, es.\ \cod{1.1}), non l'identificativo. I requisiti sono identificati come \cod{R<Tipo><Importanza>-<n>}, dove \cod{Tipo} è \cod{F} (funzionale), \cod{Q} (di qualità), \cod{V} (di vincolo) o \cod{P} (prestazionale) e \cod{Importanza} è \cod{O} (obbligatorio), \cod{D} (desiderabile) o \cod{Z} (opzionale). Un identificativo assegnato non si riusa mai, nemmeno se l'elemento è rimosso.}{validazione di Doorstop nel controllo «Mosaico, documenti»; verifica dell'\emph{Analisi dei Requisiti}.}
 \norma[bur:tracciamento]{BUR}{Ogni requisito riporta la propria fonte: sezione del capitolato, decisione di un verbale esterno (codice \cod{V<M>D<N>}, Norma~\ref{bur:decisioni}) o caso d'uso. Il tracciamento garantisce necessità (nessun requisito è superfluo) e sufficienza (ogni bisogno rilevante ha almeno un requisito). L'importanza dei requisiti è concordata con la proponente e registrata in un verbale esterno.}{tabelle di tracciamento verificate a ogni modifica dell'\emph{Analisi dei Requisiti}.}
+\norma[cnv:doorstop]{CNV}{I requisiti si scrivono con Doorstop, un file YAML per elemento, in \percorso{docs/sorgenti/requisiti/}: una cartella per documento (\percorso{bisogni/}, \percorso{casi_d_uso/}, \dots), ciascuna con il suo \percorso{.doorstop.yml}. Il campo \cod{fonte} di un bisogno comincia con uno degli identificativi di \percorso{fonti.yml}; nel testo i termini si collegano con \cod{gls:<id>} alle voci del glossario del proprio livello o dei livelli da cui discende, secondo \percorso{glossari.yml}. L'HTML dei requisiti lo pubblica il runner in \percorso{docs/compilati/requisiti/}, e non si scrive a mano (\adr{0033}).}{il controllo «Mosaico, documenti» valida i requisiti in ogni PR che li tocca: un \cod{ERROR} di Doorstop lo fa fallire, gli avvisi si stampano soltanto.}
 \end{norme}
 
 \subsubsection{Progettazione}
@@ -360,29 +365,29 @@ Il \textbf{cruscotto del consuntivo} (\percorso{/mosaico/consuntivo}, \adr{0015}
 
 \subsubsection{Documenti e posizione dei file}
 \begin{norme}
-\norma[cnv:documento]{CNV}{Un documento è un file \percorso{.tex} sotto \percorso{docs/tex/} con \cmd{documentclass} fuori dai commenti. Il suo PDF sta in \percorso{docs/compiled/}, allo stesso percorso: \percorso{docs/tex/a/b/X.tex} ha il PDF \percorso{docs/compiled/a/b/X.pdf}. Sorgente e PDF hanno lo stesso nome, senza la versione, che sta nel registro delle modifiche (\adr{0029}).}{controllo «Mosaico, documenti».}
+\norma[cnv:documento]{CNV}{Un documento è un file \percorso{.tex} sotto \percorso{docs/sorgenti/} con \cmd{documentclass} fuori dai commenti: i documenti in \percorso{documenti/<documento>/}, i verbali in \percorso{verbali/}. I suoi compilati stanno in \percorso{docs/compilati/}, allo stesso percorso: \percorso{docs/sorgenti/a/b/X.tex} ha il PDF \percorso{docs/compilati/a/b/X.pdf} e la pagina HTML \percorso{docs/compilati/a/b/X/index.html}. Sorgente, PDF e pagina hanno lo stesso nome, senza la versione, che sta nel registro delle modifiche (\adr{0029}, \adr{0033}, \adr{0038}).}{controllo «Mosaico, documenti».}
 \norma[cnv:parti]{CNV}{Le parti incluse e le figure di un documento stanno nella sua cartella, o in una sua sottocartella, e non hanno un PDF. Un file fuori dalla cartella non entra nell'impronta del documento, e cambiarlo non rifarebbe il PDF. Non si usano collegamenti simbolici. I loghi stanno in \percorso{assets/images/LogoVerbali/}.}{la compilazione rifiuta i collegamenti simbolici; review della PR.}
-\norma[cvs:compilati]{CVS}{I PDF di \percorso{docs/compiled/} li scrive solo il runner dei documenti: non si scrivono né si correggono a mano. Fanno eccezione i PDF messi a mano (il firmato di un verbale esterno, un documento senza sorgente), che il runner non tocca mai.}{l'elenco \percorso{docs/compiled/.compilati.json} (PDF, sorgente, impronta); review della PR.}
+\norma[cvs:compilati]{CVS}{I file di \percorso{docs/compilati/} (PDF e pagine HTML dei documenti, HTML dei requisiti) li scrive solo il runner dei documenti: non si scrivono né si correggono a mano. Fanno eccezione i file messi a mano, che il runner non tocca mai: il firmato di un verbale esterno, un documento senza sorgente, le copie di ciò che si è consegnato, in \percorso{docs/compilati/consegne/<consegna>/}.}{l'elenco \percorso{docs/compilati/.compilati.json} (compilato, sorgente, impronta); review della PR.}
 \norma[cnv:compilatore]{CNV}{I documenti si compilano con pdfLaTeX e con i soli pacchetti di TeX Live latex base, recommended, extra, italiano e cm-super, gli stessi sul server di Mosaico e sul runner. Un pacchetto che non sta lì non si usa.}{controllo «Mosaico, documenti», che nella PR compila tutto ciò che il ramo principale compilerebbe.}
 \end{norme}
 
-Il runner dei documenti (Sezione~\ref{sec:automazioni}) compila un documento quando manca il PDF o quando cambia l'\emph{impronta} dei suoi ingressi: il \percorso{.tex}; i file della sua cartella che non sono altri documenti; i loghi; i termini del Glossario e l'indirizzo del sito. Cambiare un verbale non rifà gli altri; cambiare una parte inclusa rifà il suo documento; cambiare un termine del Glossario rifà tutti i documenti, cambiare solo una definizione no.
+Il runner dei documenti (Sezione~\ref{sec:automazioni}) compila un documento quando manca il PDF o quando cambia l'\emph{impronta} dei suoi ingressi: il \percorso{.tex}; i file della sua cartella che non sono altri documenti; i loghi; i termini dei glossari e l'indirizzo del sito. Cambiare un verbale non rifà gli altri; cambiare una parte inclusa rifà il suo documento; cambiare un termine di un glossario rifà tutti i documenti, cambiare solo una definizione no. La pagina HTML si rifà anche quando cambia una definizione, che la pagina contiene, o la versione delle pagine del runner; un HTML che non si compila è un avviso, e il documento resta con il solo PDF fino al giro successivo (\adr{0038}).
 
 \subsubsection{Modelli e struttura dei documenti}
 \begin{norme}
-\norma[cnv:modello]{CNV}{Ogni documento nasce da un modello di \percorso{assets/latex_templates/}: in Mosaico, con «Nuovo da un modello del repo» (\adr{0023}). Il documento conserva frontespizio, registro delle modifiche e indice del modello. Un modello nuovo entra con una PR e arriva in Mosaico con l'installazione successiva; un modello sta sotto i 512 KiB, in UTF-8, e i modelli sono al più 40.}{review della PR; elenco dei modelli in Mosaico.}
+\norma[cnv:modello]{CNV}{Ogni documento nasce da un modello di \percorso{assets/templates/}: in Mosaico, con «Nuovo da un modello del repo» (\adr{0023}). I modelli dei verbali sono l'unico \percorso{.tex} di \percorso{assets/templates/verbali/verbali_interni/} e di \percorso{assets/templates/verbali/verbali_esterni/}, con il nome che sceglie il gruppo: con due \percorso{.tex} nella stessa cartella Mosaico non ne usa nessuno, e lo dice (\adr{0035}). Il documento conserva frontespizio, registro delle modifiche e indice del modello. Un modello nuovo entra con una PR e arriva in Mosaico con l'installazione successiva; un modello sta sotto i 512 KiB, in UTF-8, e i modelli sono al più 40.}{review della PR; elenco dei modelli in Mosaico.}
 \norma[cnv:registro]{CNV}{Il registro delle modifiche sta subito dopo il frontespizio, fuori dall'indice, ordinato dal più recente. Ogni voce ha versione, data, autore, verificatore e descrizione. La voce di approvazione non ha verificatore: l'approvazione è un atto del Responsabile, non una verifica.}{verifica del documento (Norma~\ref{bur:checklist}).}
 \norma[cnv:uso]{CNV}{Ogni documento dichiara il proprio uso: \emph{Interno} (destinato al gruppo) o \emph{Esterno} (destinato a committente o proponente). I verbali esterni sono sempre a uso esterno.}{verifica del documento.}
 \end{norme}
 
 \subsubsection{Ciclo di vita e versioni}\label{sec:ciclodoc}
-Un documento passa da questi momenti: \emph{bozza} in Mosaico; \emph{approvazione} del Responsabile, che lo chiude; \emph{pubblicazione}, con la PR del bot dei verbali; \emph{verifica}, nella review della PR; \emph{merge}; \emph{compilazione} del PDF da parte del runner.
+Un documento passa da questi momenti: \emph{bozza} in Mosaico; \emph{approvazione} del Responsabile, che lo chiude; \emph{pubblicazione}, con la PR del bot dei verbali; \emph{verifica}, nella review della PR; \emph{merge}; \emph{compilazione} del PDF e della pagina HTML da parte del runner.
 
 \begin{norme}
 \norma[bur:redazione]{BUR}{Un documento si redige in Mosaico, come bozza: uno nuovo da un modello del repository, uno già pubblicato con «Modifica dal repo». La bozza di un documento già pubblicato parte dalla versione del ramo principale, che diventa la sua \emph{base}, mai da una copia locale (\adr{0031}).}{la bozza ricorda la base e il suo commit.}
 \norma[bur:versione]{BUR}{La versione ha la forma \cod{X.Y.Z}. La prima stesura è 0.1.0. Ogni salvataggio che cambia il testo fuori dal registro produce la versione successiva: 0.1.1, 0.1.2, \dots; dopo un'approvazione, 1.0.1, 1.0.2, \dots. L'approvazione porta alla versione \cod{i+1.0.0}: da 0.x.y a 1.0.0, da 1.0.x a 2.0.0, e così via.}{Mosaico scrive la voce e aggiorna «Versione» e «Data ultima modifica» (\adr{0022}).}
 \norma[bur:voce]{BUR}{A ogni salvataggio Mosaico aggiunge la voce del registro con versione, data e autore; la descrizione la scrive chi ha fatto la modifica (lo scriba, per un verbale), e scriverla non genera un'altra voce. Una voce senza descrizione non passa la verifica.}{verifica del documento (Norma~\ref{bur:checklist}).}
-\norma[bur:approvazione]{BUR}{Approva un documento il Responsabile dello sprint in corso; un verbale, il Responsabile dello sprint della sua riunione. Mosaico lo legge da OpenProject al momento dell'approvazione, che richiede due clic entro cinque secondi. L'approvazione è la voce \cod{i+1.0.0} «Approvazione per il rilascio.», compila il PDF definitivo e chiude il documento: da quel momento ogni scrittura è rifiutata. Approvare non è verificare: la corroborazione interna di un documento è la review della sua PR (Norma~\ref{org:indipendenza}).}{Mosaico accetta l'approvazione solo dal Responsabile; registro delle modifiche.}
+\norma[bur:approvazione]{BUR}{Approva un documento il Responsabile dello sprint in corso; un verbale, il Responsabile dello sprint della sua riunione. Mosaico lo legge da OpenProject al momento dell'approvazione, che richiede due clic entro cinque secondi. L'approvazione è la voce \cod{i+1.0.0} «Approvazione per il rilascio.», compila il PDF definitivo e chiude il documento: da quel momento ogni scrittura è rifiutata. Un verbale si approva solo se le righe \cod{\% Commit:} in cima citano almeno una carta (Norma~\ref{cvs:prbot}). Il Responsabile dello sprint precedente approva il verbale quando quello corrente non ha ancora un Responsabile. Approvare non è verificare: la corroborazione interna di un documento è la review della sua PR (Norma~\ref{org:indipendenza}).}{Mosaico accetta l'approvazione solo dal Responsabile; registro delle modifiche.}
 \norma[bur:pubblicazione]{BUR}{Dopo l'approvazione il bot dei verbali porta il documento nel repository con una PR, uno alla volta per documento (per i verbali, uno alla volta per tipo). Se nel ramo principale il file è uguale alla base, il bot lo sostituisce; se è cambiato, unisce le due modifiche e, davanti a un conflitto, si ferma e lo dice; se è già uguale al nuovo, non apre nessuna PR. «Invia di nuovo» si usa solo dopo un errore del bot, e solo dal Responsabile.}{lo stato della pubblicazione in Mosaico (in coda, fatto con il link della PR, errore); la PR.}
 \norma[bur:bozze]{BUR}{Si elimina solo una bozza, mai un documento approvato, che può essere già nel repository. Può eliminarla chi l'ha creata o il Responsabile, con un secondo clic di conferma; la bozza va nel cestino, che entra nella copia di ogni sera.}{Mosaico rifiuta l'eliminazione negli altri casi.}
 \end{norme}
@@ -391,26 +396,27 @@ Due persone possono salvare la stessa bozza: chi salva dichiara la versione su c
 \subsubsection{Verbali}\label{sec:verbali}
 \begin{norme}
 \norma[bur:verbale]{BUR}{Ogni riunione ha un verbale, interno o esterno, scritto dallo scriba in Mosaico nella bozza della riunione di oggi (una bozza al giorno) entro 24 ore se interno, entro 48 ore se esterno, e poi approvato dal Responsabile. La struttura viene dal modello: informazioni generali (data, orari, scriba, presenti e assenti, Responsabile, versione, data dell'ultima modifica); registro delle modifiche; ordine del giorno; resoconto, con una sottosezione per punto; decisioni e azioni; prossima riunione.}{review della PR del bot da parte di un membro diverso dallo scriba.}
-\norma[cnv:verbale]{CNV}{I sorgenti dei verbali sono \percorso{docs/tex/verbali/verbali_interni/Verbale_interno_NN.tex} e \percorso{docs/tex/verbali/verbali_esterni/Verbale_esterno_NN.tex}, con \cod{NN} di almeno due cifre; i PDF stanno allo stesso percorso sotto \percorso{docs/compiled/}; il PDF firmato di un verbale esterno, \percorso{Verbale_esterno_NN_firmato.pdf}, sta accanto e lo mette una persona. Per ogni tipo i numeri vanno da 1 al massimo senza buchi, contando insieme sorgenti, PDF e firmati.}{controllo «Mosaico, documenti»: nomi e numeri.}
+\norma[bur:redattori]{BUR}{Redattore e verificatore di un verbale sono persone, non ruoli. Il redattore è lo scriba, assegnatario della carta della redazione; il verificatore è l'assegnatario della carta della verifica, un membro diverso dallo scriba qualunque sia il suo ruolo dominante (Norma~\ref{org:indipendenza}). Dove il verbale, il README o il sito nominano chi lo ha redatto o verificato, c'è il nome della persona, senza ruolo. Il motivo è che redigere e verificare un verbale non è il lavoro di uno dei sei ruoli: sono ore di orologio (Norma~\ref{bur:orologio}). Lo stesso vale per il diario di bordo.}{review della PR del bot da parte di un membro diverso dallo scriba.}
+\norma[cnv:verbale]{CNV}{I sorgenti dei verbali sono \percorso{docs/sorgenti/verbali/verbali_interni/Verbale_interno_NN.tex} e \percorso{docs/sorgenti/verbali/verbali_esterni/Verbale_esterno_NN.tex}, con \cod{NN} di almeno due cifre; PDF e pagine HTML stanno allo stesso percorso sotto \percorso{docs/compilati/}; il PDF firmato di un verbale esterno, \percorso{Verbale_esterno_NN_firmato.pdf}, sta accanto e lo mette una persona. Per ogni tipo i numeri vanno da 1 al massimo senza buchi, contando insieme sorgenti, PDF e firmati.}{controllo «Mosaico, documenti»: nomi e numeri.}
 \norma[cnv:verbaletex]{CNV}{Il \percorso{.tex} di un verbale dice il suo tipo e il suo numero come il suo nome: nell'intestazione «Verbale Interno N.~NN» e nel titolo «Riunione Interna \#NN» (per gli esterni «Verbale Esterno N.» e «Riunione Esterna \#»). Ha la riga \cod{\% Titolo: \dots} con il titolo per il sito, che l'approvazione esige.}{controllo «Mosaico, documenti»: coerenza e titolo.}
 \norma[bur:numero]{BUR}{Il numero di un verbale lo assegna la pubblicazione: in Mosaico è provvisorio; il bot prende l'ultimo numero del ramo principale per quel tipo, aggiunge uno e riscrive intestazione e titolo. Finché la PR di un verbale è aperta, il successivo dello stesso tipo aspetta.}{la PR del bot; controllo dei numeri senza buchi.}
-\norma[bur:decisioni]{BUR}{Decisioni e azioni stanno nelle loro tabelle del verbale. Ogni riga ha un codice. Una decisione scritta a mano ha un codice unico nel progetto: \cod{V<M>D<N>} in un verbale esterno, \cod{VI<M>D<N>} in un verbale interno, dove \cod{M} è il numero del verbale e \cod{N} il numero della decisione nel verbale, da 1 e senza zeri iniziali (es.\ \cod{V3D2}, \cod{VI10D1}). Il codice vale dalla pubblicazione, che fissa \cod{M} (Norma~\ref{bur:numero}). Un numero di decisione non si riusa e non si rinumera: una decisione revocata resta, con la nota «revocata da» e il codice della decisione che la revoca. Un'azione ha il numero della sua carta (\cod{OP\#n}); una deroga, le carte che nomina; la composizione dello sprint e il Responsabile, scritti dalla Conferma, hanno «---». Un'azione decisa in riunione che non ha ancora una carta la riceve entro 24 ore (\adr{0030}, \adr{0032}).}{collegamento fra la riga del verbale e la carta; codici unici e progressivi, controllati nella review della PR del verbale.}
-\norma[cnv:ancore]{CNV}{Nella tabella delle decisioni il codice di una decisione scritta a mano è anche un'ancora del PDF: si scrive \cod{\textbackslash hypertarget\{V3D2\}\{V3D2\}}. Così \cod{Verbale\_esterno\_03.pdf\#nameddest=V3D2} apre il verbale su quella decisione. I collegamenti puntano al PDF compilato in \percorso{docs/compiled/}, che conserva le ancore; il firmato, messo a mano, può non conservarle e prova soltanto la firma (Norma~\ref{crt:incontri}). Il verbale esterno 1 esiste solo firmato: le sue decisioni si citano \cod{V1D<N>}, nell'ordine in cui compaiono, e il collegamento apre il PDF senza ancora. Le decisioni dei verbali interni pubblicati prima di questa norma non hanno codice e non si riscrivono: chi ne parte cita il verbale (\cod{VI<M>}) e, se c'è, il codice di allora (\cod{V-n.k}) (\adr{0032}).}{la compilazione; nella review della PR si apre almeno un collegamento a una decisione.}
-\norma[bur:colonnadecisionale]{BUR}{Nei verbali interni la tabella delle azioni ha la colonna «Corroborazione decisionale», con i codici della corroborazione decisionale della carta (Norma~\ref{org:corrdecisionale}). Un codice di decisione si scrive \cod{\textbackslash RifDecisione\{V3D2\}}, il comando del modello del verbale interno che lo collega al PDF compilato del verbale e alla sua ancora; gli altri codici si scrivono come testo. Nelle righe scritte a mano la colonna la riempie lo scriba copiando dalla carta; nelle righe della Conferma la scriverà la Conferma, e fino ad allora la corroborazione si legge sulla carta.}{review della PR del verbale: ogni codice nella colonna coincide con il campo della carta.}
+\norma[bur:decisioni]{BUR}{Decisioni e azioni stanno nelle loro tabelle del verbale. Ogni riga ha un codice. Una decisione scritta a mano ha un codice unico nel progetto: \cod{V<M>D<N>} in un verbale esterno, \cod{VI<M>D<N>} in un verbale interno, dove \cod{M} è il numero del verbale e \cod{N} il numero della decisione nel verbale, da 1 e senza zeri iniziali (es.\ \cod{V3D2}, \cod{VI10D1}). Il codice vale dalla pubblicazione, che fissa \cod{M} (Norma~\ref{bur:numero}). Un numero di decisione non si riusa e non si rinumera: una decisione revocata resta, con la nota «revocata da» e il codice della decisione che la revoca. Un'azione ha il numero della sua carta (\cod{OP\#n}). Le decisioni che scrive la Conferma (composizione dello sprint, Responsabile, deroghe) prendono il primo \cod{VI<M>D<N>} libero, con l'ancora e la motivazione, come quelle scritte a mano; la composizione non vale come corroborazione decisionale di una carta. Un'azione decisa in riunione che non ha ancora una carta la riceve entro 24 ore (\adr{0030}, \adr{0035}).}{collegamento fra la riga del verbale e la carta; codici unici e progressivi, controllati nella review della PR del verbale.}
+\norma[cnv:ancore]{CNV}{Nella tabella delle decisioni il codice di una decisione scritta a mano è anche un'ancora del PDF: si scrive \cod{\textbackslash hypertarget\{V3D2\}\{V3D2\}}. Così \cod{Verbale\_esterno\_03.pdf\#nameddest=V3D2} apre il verbale su quella decisione, e \cod{Verbale\_esterno\_03/index.html\#V3D2} la sua pagina HTML. I collegamenti puntano al PDF compilato in \percorso{docs/compilati/}, che conserva le ancore, o alla sua pagina; il firmato, messo a mano, può non conservarle e prova soltanto la firma (Norma~\ref{crt:incontri}). Il verbale esterno 1 esiste solo firmato: le sue decisioni si citano \cod{V1D<N>}, nell'ordine in cui compaiono, e il collegamento apre il PDF senza ancora. Le decisioni dei verbali interni pubblicati prima di questa norma non hanno codice e non si riscrivono: chi ne parte cita il verbale (\cod{VI<M>}) e, se c'è, il codice di allora (\cod{V-n.k}) (\adr{0035}, \adr{0038}).}{la compilazione; nella review della PR si apre almeno un collegamento a una decisione.}
+\norma[bur:colonnadecisionale]{BUR}{Nei verbali interni la tabella delle azioni ha la colonna «Corroborazione decisionale», con i codici della corroborazione decisionale della carta (Norma~\ref{org:corrdecisionale}). Un codice di decisione si scrive \cod{\textbackslash RifDecisione\{V3D2\}}, il comando del modello del verbale interno che lo collega al PDF compilato del verbale e alla sua ancora; gli altri codici si scrivono come testo. Nelle righe scritte a mano la colonna la riempie lo scriba copiando dalla carta; nelle righe della Conferma la scrive la Conferma, dal campo della carta (\adr{0035}).}{review della PR del verbale: ogni codice nella colonna coincide con il campo della carta.}
 \norma[bur:righemosaico]{BUR}{Le righe che scrive la Conferma (decisioni: composizione, Responsabile, deroghe; azioni: le carte dello sprint, con assegnatario e fine dello sprint come scadenza) sono marcate \cod{\% mosaico} e stanno dopo quelle scritte a mano. Non si modificano a mano: una Conferma successiva le sostituisce e lascia com'erano quelle scritte a mano.}{la Conferma rileva e riscrive le proprie righe.}
 \norma[cvs:readme]{CVS}{Dopo il merge di un verbale il runner aggiorna la tabella del README, dal più recente, e l'elenco \cod{verbali} di \percorso{assets/js/content.js}, dal più vecchio. Una voce nuova la scrive intera dal \percorso{.tex} (data, titolo dalla riga \cod{\% Titolo:}, versione, redattore dallo scriba, verificatore dalla voce 1.0.0 del registro, collegamento al file o al firmato, se c'è); in una voce esistente corregge solo il collegamento. Queste voci non si scrivono a mano.}{il commit del runner (Tabella~\ref{tab:commitauto}).}
 \end{norme}
 
-Il controllo «Mosaico, documenti» verifica su ogni PR, e nella coda di merge: i \textbf{nomi} (ogni \percorso{.tex} sotto \percorso{docs/tex/verbali/} è un verbale nella cartella del suo tipo; il firmato esiste solo per gli esterni, e solo come PDF); i \textbf{numeri} (senza buchi, sullo stato del repository dopo la modifica: anche un buco già presente nel ramo principale rende rossa la PR); la \textbf{coerenza} fra nome e contenuto; la riga \cod{\% Titolo:}; la \textbf{compilazione} di tutto ciò che il ramo principale compilerebbe.
+Il controllo «Mosaico, documenti» verifica su ogni PR, e nella coda di merge: i \textbf{nomi} (ogni \percorso{.tex} sotto \percorso{docs/sorgenti/verbali/} è un verbale nella cartella del suo tipo; il firmato esiste solo per gli esterni, e solo come PDF); i \textbf{numeri} (senza buchi, sullo stato del repository dopo la modifica: anche un buco già presente nel ramo principale rende rossa la PR); la \textbf{coerenza} fra nome e contenuto; la riga \cod{\% Titolo:}; la \textbf{compilazione} in PDF di tutto ciò che il ramo principale compilerebbe (l'HTML lo fa solo la pubblicazione); i \textbf{requisiti}, con la validazione di Doorstop (Norma~\ref{cnv:doorstop}).
 
 \subsubsection{Glossario}\label{sec:glossario}
 \begin{norme}
-\norma[cnv:voce]{CNV}{Il Glossario è \percorso{docs/tex/glossario/Glossario.tex}, e ogni sua voce si scrive con il comando \cod{\textbackslash VoceGlossario}\allowbreak\cod{\{id\}\{nome\}\{definizione\}}, in ordine alfabetico sotto la sua lettera. L'\cod{id} (lettere minuscole ASCII, cifre e trattini) crea l'ancora \cod{gls-<id>} ed è l'indirizzo della voce nei PDF già pubblicati: una volta pubblicato non si cambia, anche se cambiano nome o definizione.}{un \cod{id} ripetuto è un errore di compilazione.}
+\norma[cnv:voce]{CNV}{I glossari stanno in \percorso{docs/sorgenti/documenti/glossario/}: il Glossario di progetto, \percorso{Glossario.tex}, e quello dei casi d'uso, \percorso{Glossario_Casi_d_uso.tex}, che eredita le voci del primo (i livelli sono in \percorso{docs/sorgenti/requisiti/glossari.yml}). Ogni voce si scrive con il comando \cod{\textbackslash VoceGlossario}\allowbreak\cod{\{id\}\{nome\}\{definizione\}}, in ordine alfabetico sotto la sua lettera. L'\cod{id} (lettere minuscole ASCII, cifre e trattini) crea l'ancora \cod{gls-<id>}, è unico fra tutti i glossari ed è l'indirizzo della voce nei documenti già pubblicati: una volta pubblicato non si cambia, anche se cambiano nome o definizione (\adr{0033}).}{un \cod{id} ripetuto nello stesso glossario è un errore di compilazione; fra due glossari vale il primo, e il collegamento va lì.}
 \norma[cnv:termini]{CNV}{Un termine tecnico, una sigla o un termine ambiguo usato in un documento ha la sua voce nel Glossario. Il termine di una voce è il suo nome senza la parte fra parentesi.}{verifica del documento (Norma~\ref{bur:checklist}).}
-\norma[cnv:collegamenti]{CNV}{I collegamenti al Glossario non si scrivono a mano: li aggiunge la compilazione, il runner per i PDF del repository e Mosaico per l'anteprima (\adr{0031}). Si collega solo la prima comparsa di ogni termine in ogni documento; solo nel testo, non nei titoli, nella copertina, nel registro, nei comandi che non formattano testo, nella matematica e nel verbatim; solo nei documenti che usano hyperref; mai il Glossario su se stesso. Si collegano parole intere; una sigla (un termine senza minuscole) solo scritta con le stesse maiuscole; fra due termini sovrapposti vince il più lungo; due voci con lo stesso termine non si collegano.}{la compilazione.}
-\norma[cnv:indirizzo]{CNV}{Il collegamento punta al PDF del Glossario sul sito GitHub Pages del gruppo, all'ancora della voce: \url{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compiled/glossario/Glossario.pdf\#nameddest=gls-<id>}. È un indirizzo assoluto: funziona nell'anteprima di Mosaico, sul sito e in un PDF scaricato.}{apertura di un collegamento a campione nella verifica del documento.}
+\norma[cnv:collegamenti]{CNV}{I collegamenti al Glossario non si scrivono a mano: li aggiunge la compilazione, il runner per i PDF e le pagine HTML del repository e Mosaico per l'anteprima (\adr{0031}, \adr{0038}). Si collega solo la prima comparsa di ogni termine in ogni documento; solo nel testo, non nei titoli, nella copertina, nel registro, nei comandi che non formattano testo, nella matematica e nel verbatim; solo nei documenti che usano hyperref; mai un glossario su se stesso. Si collegano parole intere; una sigla (un termine senza minuscole) solo scritta con le stesse maiuscole; fra due termini sovrapposti vince il più lungo; due voci con lo stesso termine, anche in due glossari diversi, non si collegano.}{la compilazione.}
+\norma[cnv:indirizzo]{CNV}{Nel PDF il collegamento punta al PDF del glossario della voce sul sito GitHub Pages del gruppo, all'ancora della voce, per esempio \url{https://bitcrusher-team.github.io/Progetto_SWE_26-27/docs/compilati/documenti/glossario/Glossario.pdf\#nameddest=gls-<id>}: è un indirizzo assoluto, e funziona nell'anteprima di Mosaico, sul sito e in un PDF scaricato. Nella pagina HTML punta alla pagina del Glossario del sito (\cod{glossario.html\#gls-<id>}), e il termine mostra la definizione al passaggio del mouse o con il fuoco da tastiera (\adr{0038}).}{apertura di un collegamento a campione nella verifica del documento.}
 \end{norme}
-Il Glossario si modifica come ogni altro documento: «Modifica dal repo», approvazione del Responsabile, PR del bot. Dopo il merge il runner ricompila il Glossario e, se sono cambiati dei termini, tutti i documenti.
+I glossari si modificano come ogni altro documento: «Modifica dal repo», approvazione del Responsabile, PR del bot. Dopo il merge il runner ricompila il glossario e, se sono cambiati dei termini, tutti i documenti; se è cambiata solo una definizione, le sole pagine HTML.
 
 \subsubsection{Convenzioni redazionali}
 \begin{norme}
@@ -424,7 +430,7 @@ Il Glossario si modifica come ogni altro documento: «Modifica dal repo», appro
 \subsubsection{Repository}
 \begin{norme}
 \norma[cvs:repo]{CVS}{Il repository \cod{BitCrusher-Team/Progetto\_SWE\_26-27}, pubblico, è l'unica fonte di verità per sorgenti, codice e documenti: ciò che non è nel repository non è un prodotto del progetto. Pianificazione, stato del lavoro, ore e costi stanno invece in OpenProject (Sezione~\ref{sec:principi}).}{presenza nel repository.}
-\norma[cvs:struttura]{CVS}{La struttura del repository è quella della Tabella~\ref{tab:struttura}. Una cartella nuova al primo livello di \percorso{docs/tex/} o di \percorso{assets/} si aggiunge con una modifica di queste norme.}{review della PR.}
+\norma[cvs:struttura]{CVS}{La struttura del repository è quella della Tabella~\ref{tab:struttura}. Una cartella nuova al primo livello di \percorso{docs/sorgenti/}, di \percorso{docs/compilati/} o di \percorso{assets/} si aggiunge con una modifica di queste norme.}{review della PR.}
 \end{norme}
 
 \begin{table}[htbp]
@@ -436,18 +442,20 @@ Il Glossario si modifica come ogni altro documento: «Modifica dal repo», appro
 \toprule
 \textbf{Percorso} & \textbf{Contenuto} \\
 \midrule
-\percorso{docs/tex/} & Sorgenti dei documenti, una cartella per documento o per famiglia (\percorso{verbali/}, \percorso{glossario/}, \dots) \\
-\percorso{docs/compiled/} & PDF compilati dal runner, allo stesso percorso dei sorgenti, e PDF messi a mano \\
-\percorso{docs/capitolati/} & Capitolati e loro presentazioni \\
-\percorso{assets/latex_templates/} & Modelli dei documenti \\
-\percorso{assets/pptx_templates/} & Modello di presentazione (diario di bordo) \\
-\percorso{assets/images/LogoVerbali/} & Loghi dei documenti \\
-\percorso{index.html}, \percorso{assets/js/}, \percorso{assets/css/} & Sito del gruppo su GitHub Pages; \percorso{assets/js/content.js} elenca verbali e documenti \\
-\percorso{.github/workflows/} & CI del gruppo e workflow di Mosaico \\
-\percorso{.github/mosaico/} & \percorso{membri.yml} (membri del gruppo), \percorso{preventivo.yml} (preventivo) \\
-\percorso{.github/CODEOWNERS} & Revisori obbligatori \\
-\percorso{cartone.yml} & Il cartone degli artefatti (Sezione~\ref{sec:artefatti}) \\
-\percorso{.gitconfig}, \percorso{.spr.yml} & Alias degli stack e configurazione di spr \\
+\percorso{docs/sorgenti/documenti/} & Sorgenti dei documenti, una cartella per documento (\percorso{norme_di_progetto/}, \percorso{glossario/}, \dots) \\
+\percorso{docs/sorgenti/verbali/} & Sorgenti dei verbali, in \percorso{verbali_interni/} e \percorso{verbali_esterni/} \\
+\percorso{docs/sorgenti/diario_di_bordo/} & Diari di bordo (\percorso{.pptx}) \\
+\percorso{docs/sorgenti/requisiti/} & Requisiti in Doorstop, una cartella per documento; \percorso{fonti.yml} (fonti dei bisogni) e \percorso{glossari.yml} (livelli dei glossari) \\
+\percorso{docs/compilati/} & Solo file generati dal runner, allo stesso percorso dei sorgenti: PDF e pagine HTML di documenti e verbali, HTML dei requisiti in \percorso{requisiti/}, l'elenco \percorso{.compilati.json}; e i file messi a mano: i firmati dei verbali esterni e le copie consegnate, in \percorso{consegne/<consegna>/} \\
+\percorso{docs/riferimenti/} & Documenti ricevuti da fuori, a partire dai capitolati (\cod{VI11D4}); la cartella nasce con il primo file \\
+\percorso{assets/templates/} & Modelli: \percorso{verbali/verbali_interni/}, \percorso{verbali/verbali_esterni/}, \percorso{diario_di_bordo/} \\
+\percorso{assets/images/} & Loghi dei documenti (\percorso{LogoVerbali/}) e del README (\percorso{ReadmeLogo/}) \\
+\percorso{assets/js/content.js} & Documenti e verbali per il sito; i file del sito stanno in un repository a parte, che \percorso{pages.yml} unisce a questo \\
+\percorso{.github/workflows/} & CI del gruppo, workflow di Mosaico e del sito (Tabella~\ref{tab:workflow}) \\
+\percorso{.github/ISSUE_TEMPLATE/} & Modelli delle issue \\
+\percorso{.github/mosaico/membri.yml} & Membri del gruppo (Norma~\ref{org:membri}) \\
+\percorso{.github/CODEOWNERS} & Revisori obbligatori (Norma~\ref{cvs:codeowners}) \\
+\percorso{.gitconfig}, \percorso{.spr.yml} & Alias degli stack (con \percorso{scripts/stack.sh}) e configurazione di spr \\
 \percorso{src/}, \percorso{tests/} & Codice e test del prodotto \\
 \bottomrule
 \end{tabularx}
@@ -457,6 +465,7 @@ Il Glossario si modifica come ogni altro documento: «Modifica dal repo», appro
 \begin{norme}
 \norma[cvs:main]{CVS}{Il ramo \cod{main} è protetto da un ruleset: nessun push diretto. Ogni modifica entra con una pull request, dalla coda di merge o con l'auto-merge, solo con i controlli richiesti verdi (Tabella~\ref{tab:controllipr}) e con l'approvazione di un membro diverso dall'autore, secondo \percorso{.github/CODEOWNERS}. L'unica identità che scrive sul ramo principale senza PR è quella del runner dei documenti, per il suo commit dei PDF.}{imposto dal ruleset di GitHub.}
 \norma[cvs:identita]{CVS}{Le scritture automatiche nel repository (commit del runner, PR del bot dei verbali) avvengono con l'identità di servizio del gruppo, una GitHub App, mai con l'account personale di un membro.}{l'autore dei commit e delle PR automatiche.}
+\norma[cvs:codeowners]{CVS}{Al cambio di Responsabile, chi ha condotto la Conferma dello sprint aggiorna \percorso{.github/CODEOWNERS} con una PR che tocca solo quel file. Il controllo del perimetro non le chiede una carta, perché CODEOWNERS è governo del repository e non lavoro di sprint (\adr{0037}).}{il controllo «Mosaico» esce verde senza interrogare OpenProject e lo scrive nel riepilogo; chi rivede la PR lo decidono il CODEOWNERS in vigore e le regole del ramo.}
 \end{norme}
 
 \begin{table}[htbp]
@@ -469,8 +478,8 @@ Il Glossario si modifica come ogni altro documento: «Modifica dal repo», appro
 \textbf{Controllo} & \textbf{Workflow} & \textbf{Che cosa verifica} \\
 \midrule
 CI del gruppo & \percorso{ci.yml} & Il titolo e le altre regole del gruppo (Norma~\ref{cvs:titolo}) \\
-«Mosaico» & \percorso{mosaico-perimetro.yml} & Il perimetro: i file della PR contro gli artefatti delle carte citate (Sezione~\ref{sec:perimetro}) \\
-«Mosaico, documenti» & \percorso{mosaico-documenti.yml} & Le regole dei verbali e la compilazione dei documenti (Sezione~\ref{sec:verbali}) \\
+«Mosaico» & \percorso{mosaico-perimetro.yml} & Il perimetro: i file della PR contro gli artefatti delle carte citate, e la corroborazione decisionale delle carte (Sezione~\ref{sec:perimetro}) \\
+«Mosaico, documenti» & \percorso{mosaico-documenti.yml} & Le regole dei verbali, la compilazione dei documenti e la validazione dei requisiti (Sezione~\ref{sec:verbali}, Norma~\ref{cnv:doorstop}) \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -491,9 +500,9 @@ Refs: OP#123
 
 \subsubsection{Il perimetro delle pull request}\label{sec:perimetro}
 \begin{norme}
-\norma[cvs:perimetro]{CVS}{I file che una PR cambia devono essere coperti dagli artefatti delle carte che cita (\adr{0018}). Un file è \emph{coperto} se una carta citata dichiara quel file, una sua parte \cod{\#} o una cartella che lo contiene; una radice \cod{@} non copre nessun file del repository; una promessa copre il file che la PR crea; un PDF di \percorso{docs/compiled/} è coperto da chi dichiara il suo sorgente in \percorso{docs/tex/}, o una sua parte. Per un file spostato conta anche il nome vecchio.}{controllo «Mosaico», richiesto sul ramo principale.}
+\norma[cvs:perimetro]{CVS}{I file che una PR cambia devono essere coperti dagli artefatti delle carte che cita (\adr{0018}), e ogni carta citata deve avere la corroborazione decisionale (Norma~\ref{org:corrdecisionale}). Un file è \emph{coperto} se una carta citata dichiara quel file, una sua parte \cod{\#} o una cartella che lo contiene; una radice \cod{@} non copre nessun file del repository; una promessa copre il file che la PR crea. Per un file spostato conta anche il nome vecchio. Non contano i file che toccano soltanto i commit del runner dei documenti, e solo fra quelli che il runner scrive: \percorso{docs/compilati/}, \percorso{README.md} e \percorso{assets/js/content.js} (\adr{0034}); non conta CODEOWNERS (Norma~\ref{cvs:codeowners}). Un file messo a mano in \percorso{docs/compilati/} si dichiara come ogni altro.}{controllo «Mosaico», richiesto sul ramo principale.}
 \norma[cvs:scoperto]{CVS}{Un file \emph{scoperto} fa fallire il controllo, e le uscite sono due: la PR tocca troppo, e quel file va in un'altra PR; oppure la carta dichiara troppo poco, e si aggiunge l'artefatto alla carta. Se lo dichiara già una carta di un'altra colonna è un arco tagliato: prima ci si parla. Un file \emph{conteso} (coperto, ma dichiarato anche da una carta di un'altra colonna nello sprint in corso) dà solo un avviso.}{annotazione del controllo «Mosaico» sul file.}
-\norma[cvs:prbot]{CVS}{Le PR del bot dei verbali, che non nascono da una carta:  il bot cita una carta dello sprint relativa all'assegnatario responsabile della redazione (scriba) e verificatore.}{corpo del commit, con il Co-authored-by e Closes OP\#N}
+\norma[cvs:prbot]{CVS}{Il messaggio del commit della PR del bot lo scrive chi redige il documento, in cima al sorgente in Mosaico, con una riga \cod{\% Commit:} per ogni sua riga: almeno \cod{Refs: OP\#n}, o \cod{Closes OP\#n}, con la carta della redazione, ed eventualmente \cod{Co-authored-by:} per i coautori. Il bot toglie queste righe dal file che pubblica e le porta nel corpo del commit. La carta deve dichiarare fra i suoi artefatti il file, o la sua cartella, altrimenti il perimetro ferma la PR: il pannello «Carta del commit» dell'editor segna le carte aperte che lo coprono e scrive la riga (\adr{0034}, \adr{0037}).}{Mosaico rifiuta l'approvazione di un verbale senza una carta nelle righe \cod{\% Commit:}; controllo «Mosaico» sulla PR del bot.}
 \end{norme}
 
 \subsubsection{Commit automatici}
@@ -512,7 +521,7 @@ Bot, documento ripreso & \cod{docs(<cartella>): <nome> <versione>.} (es.\ \cod{d
 \bottomrule
 \end{tabularx}
 \end{table}
-Il commit del bot porta nel corpo chi ha approvato il documento e quando. Il commit del runner non fa ripartire il runner. Per provare un ramo prima del merge, «Run workflow» su «Mosaico, documenti» fa sul ramo scelto ciò che farebbe sul principale: compila, aggiorna e fa il commit su quel ramo.
+Il commit del bot porta nel corpo le righe \cod{\% Commit:} del sorgente (Norma~\ref{cvs:prbot}) e chi ha approvato il documento, e quando. Il commit del runner non fa ripartire il runner. Per provare un ramo prima del merge, «Run workflow» su «Mosaico, documenti» fa sul ramo scelto ciò che farebbe sul principale: compila, aggiorna e fa il commit su quel ramo.
 
 \subsubsection{Revisioni}
 \begin{norme}
@@ -583,6 +592,10 @@ La carta non è nel calendario & Una carta senza date non va in nessun calendari
 Due persone sulla stessa parte del Glossario & È un arco tagliato vero: o una precede l'altra, o una delle due cede la parte. Un \cod{\#} diverso funziona solo se le parti sono davvero diverse. \\
 Una correzione fatta su GitHub è sparita & Lo specchio va in una sola direzione: si corregge in OpenProject. \\
 Un testo lungo scritto nel wiki è sparito & I testi lunghi si scrivono fuori dall'editor del browser e si incollano; dopo il salvataggio si controlla che ci siano. \\
+La Conferma dice \cod{codice-decisionale-non-valido} per una decisione appena presa & Alla Conferma vale già se è scritta nel verbale di oggi in Mosaico, e non come riga d'esempio; dal repository arriva dopo il merge del verbale e l'installazione successiva (\adr{0037}). \\
+Il perimetro ferma la PR del bot & La carta delle righe \cod{\% Commit:} non dichiara il file pubblicato: nel pannello «Carta del commit» se ne sceglie una che lo copre (Norma~\ref{cvs:prbot}). \\
+La PR che cambia CODEOWNERS non passa & Deve toccare solo CODEOWNERS (Norma~\ref{cvs:codeowners}). \\
+La pagina del lunedì dice che un altro ha salvato & La bozza è condivisa: si riprende quella salvata e si rifanno sopra le proprie modifiche (\adr{0036}). \\
 \bottomrule
 \end{xltabular}
 
@@ -624,11 +637,12 @@ Oltre ai ruoli, alcune responsabilità dipendono da ciò che si sta facendo (Tab
 \textbf{Chi} & \textbf{Che cosa} & \textbf{Dove} \\
 \midrule
 Ogni membro & Prepara la propria posta prima del lunedì; lavora alle carte, apre le PR citandole, registra le ore & OpenProject, GitHub \\
-Chi conduce la riunione «Mosaico» & Compone lo sprint e preme Conferma: ogni scrittura in OpenProject porta il suo nome & Mosaico \\
-Lo scriba & Redige il verbale e descrive ogni voce del registro delle modifiche & Mosaico \\
+Chi conduce la riunione «Mosaico» & Compone lo sprint e preme Conferma: ogni scrittura in OpenProject porta il suo nome. Al cambio di Responsabile aggiorna CODEOWNERS (Norma~\ref{cvs:codeowners}) & Mosaico, GitHub \\
+Lo scriba & Redige il verbale, con in cima la carta della redazione (Norma~\ref{cvs:prbot}), e descrive ogni voce del registro delle modifiche & Mosaico \\
+Chi verifica un verbale & Un membro diverso dallo scriba, scelto per nome e non per ruolo (Norma~\ref{bur:redattori}): rilegge il verbale e approva la PR del bot & GitHub \\
 Il Responsabile dello sprint & Approva i verbali delle riunioni del suo sprint e i documenti; rimanda al bot un lavoro finito in errore; può eliminare una bozza & Mosaico \\
 I revisori & Approvano le PR degli altri, mai le proprie & GitHub \\
-L'Amministratore & Installa e aggiorna Mosaico e la configurazione di OpenProject; gestisce segreti, account di servizio e copie & server, OpenProject \\
+L'Amministratore & Installa e aggiorna Mosaico e la configurazione di OpenProject, cartone compreso; gestisce segreti, account di servizio e copie & server, OpenProject \\
 Il gruppo, con decisione verbalizzata & Radici \cod{@} ammesse, punti caldi, deroghe, controlli richiesti sul ramo principale, modifiche al processo & riunione, verbale \\
 \bottomrule
 \end{tabularx}
@@ -641,12 +655,13 @@ Il gruppo, con decisione verbalizzata & Radici \cod{@} ammesse, punti caldi, der
 \end{norme}
 
 \subsubsection{Rotazione dei ruoli}\label{sec:rotazione}
-Le norme che seguono attuano i vincoli del regolamento: ogni membro ricopre tutti i ruoli, uno alla volta, e la rotazione garantisce una verifica indipendente. L'assegnazione concreta, sprint per sprint, sta nei verbali delle riunioni «Mosaico» e nel Piano di Progetto. I criteri sono volutamente pochi: la rotazione si decide il lunedì, sulle carte.
+Le norme che seguono attuano i vincoli del regolamento: ogni membro ricopre tutti i ruoli, uno alla volta come ruolo dominante, e la rotazione garantisce una verifica indipendente. Nello sprint i ruoli possono essere ibridi: il ruolo è della carta, e la persona ne ha uno dominante (\adr{0039}). L'assegnazione concreta, sprint per sprint, sta nei verbali delle riunioni «Mosaico» e nel Piano di Progetto. I criteri sono volutamente pochi: la rotazione si decide il lunedì, sulle carte.
 \begin{norme}
-\norma[org:unruolo]{ORG}{Un ruolo per persona per sprint. Nella composizione del lunedì una colonna è una persona in uno sprint e ha un solo ruolo; una carta che entra in una colonna ne prende il ruolo (\adr{0017}). Nella posta il ruolo di una carta è facoltativo, e cambiarle persona non le cambia il ruolo.}{bloccanti \cod{ruoli-misti} e \cod{ruolo-diverso-dal-bucket}.}
-\norma[org:responsabile]{ORG}{In ogni sprint c'è un Responsabile, uno solo: la persona della colonna con il ruolo Responsabile, detta Responsabile dello sprint. La Conferma lo scrive nel campo Responsabile di tutte le carte dello sprint.}{bloccante \cod{responsabili-multipli}; avviso \cod{responsabile-mancante}.}
-\norma[org:copertura]{ORG}{Nel corso del progetto ogni membro ricopre tutti e sei i ruoli, con un'esposizione ai ruoli simile per tutti. I ruoli ruotano da uno sprint all'altro: di norma nessuno ricopre lo stesso ruolo in due sprint consecutivi, e nessuno torna Responsabile prima che tutti lo siano stati una volta. Un'eccezione si motiva nel verbale della riunione «Mosaico».}{il cruscotto (ore di ciascuno per ruolo); i verbali delle riunioni «Mosaico».}
-\norma[org:fase]{ORG}{In ogni sprint c'è almeno un Verificatore. Con sette membri e sei ruoli almeno un ruolo è ricoperto da più persone: di preferenza quello che la fase chiede di più (Analista verso la RTB; Progettista e Programmatore verso la PB; Verificatore a ridosso di ogni revisione).}{verbale della riunione «Mosaico».}
+\norma[org:ruoli]{ORG}{Il ruolo è della carta: obbligatorio nello sprint, è quello con cui si registrano le sue ore e se ne calcola il costo (Norma~\ref{bur:costo}). Una carta che entra in una colonna tiene il suo ruolo; la colonna lo suggerisce soltanto a una carta nuova. Nella posta il ruolo è facoltativo, e cambiare persona a una carta non le cambia il ruolo (\adr{0039}). Sulle carte di verbali e diari di bordo il ruolo resta obbligatorio per la Conferma, ma non conta: quel lavoro è di una persona, in ore di orologio (Norma~\ref{bur:orologio}).}{bloccante \cod{ruolo-mancante}.}
+\norma[org:dominante]{ORG}{Il \emph{ruolo dominante} di una persona nello sprint è il ruolo con più ore stimate fra le carte che le sono assegnate nello sprint, concluse comprese (quelle in ore di orologio pesano 0,01~h e decidono al più una parità: Norma~\ref{bur:orologio}): la colonna lo mostra in testa, e la scheda dice quanta parte delle ore gli spetta (es.\ «analista 80\%»). I ruoli possono essere \emph{ibridi}: chi ha finito le proprie carte prende dalla posta anche lavori di un altro ruolo, e quelle carte restano del loro ruolo. Se due ruoli hanno in testa le stesse ore, nessuno è dominante e la colonna mostra «ruoli ibridi»; con una pianificazione coerente non succede (\adr{0039}).}{avvisi \cod{ruolo-diverso-dal-dominante}, per una carta aperta d'altro ruolo, e \cod{ruoli-ibridi}, per una persona senza ruolo dominante; non bloccano.}
+\norma[org:responsabile]{ORG}{In ogni sprint c'è un Responsabile, uno solo: la persona il cui ruolo dominante è Responsabile, detta Responsabile dello sprint. Contano anche le sue carte già finite; una carta da Responsabile presa dalla posta da chi ha un altro ruolo dominante non fa un secondo Responsabile. La Conferma lo scrive nel campo Responsabile di tutte le carte dello sprint.}{bloccante \cod{responsabili-multipli}, che nomina le loro carte; avviso \cod{responsabile-mancante}.}
+\norma[org:copertura]{ORG}{Nel corso del progetto ogni membro ricopre tutti e sei i ruoli, con un'esposizione ai ruoli simile per tutti. I ruoli ruotano da uno sprint all'altro: di norma nessuno ha lo stesso ruolo dominante in due sprint consecutivi, e nessuno torna Responsabile prima che tutti lo siano stati una volta. Un'eccezione si motiva nel verbale della riunione «Mosaico».}{il cruscotto (ore di ciascuno per ruolo); i verbali delle riunioni «Mosaico».}
+\norma[org:fase]{ORG}{In ogni sprint almeno una persona ha il Verificatore come ruolo dominante. Con sette membri e sei ruoli almeno un ruolo è il dominante di più persone: di preferenza quello che la fase chiede di più (Analista verso la RTB; Progettista e Programmatore verso la PB; Verificatore a ridosso di ogni revisione).}{verbale della riunione «Mosaico».}
 \norma[org:consegne]{ORG}{Chi lascia un ruolo con carte aperte scrive su ciascuna, prima della riunione «Mosaico», una nota di passaggio: stato del lavoro, problemi aperti, decisioni in sospeso.}{i commenti sulle carte che passano di mano.}
 \norma[org:indisponibilita]{ORG}{Un'indisponibilità prevista (esami, impegni personali) si dice alla riunione «Mosaico»; una imprevista, appena è nota. Le carte si riassegnano alla Conferma successiva, e il verbale lo registra.}{verbale della riunione «Mosaico».}
 \end{norme}
@@ -692,7 +707,7 @@ Milestone & Un traguardo: niente stima, niente ore \\
 Titolo & nativo & sì & Che cosa si fa, in una riga. È il titolo della issue dello specchio \\
 Assegnatario & nativo & sì & Chi la fa: dà la colonna \\
 Stima & nativo, ore & sì & Le ore previste: carico della colonna e date dello sprint \\
-Ruolo & lista dei sei ruoli & sì & Nello sprint lo dà la colonna; nella posta è facoltativo \\
+Ruolo & lista dei sei ruoli & sì & Il ruolo del lavoro: con questo si registrano le ore e se ne fa il costo. La carta lo tiene anche cambiando colonna; la colonna lo suggerisce a una carta nuova; nella posta è facoltativo \\
 Artefatti & testo, un percorso per riga & sì & Ciò che la carta tocca (Sezione~\ref{sec:artefatti}) \\
 Corroborazione & Interna, Documentale, Esterna (anche più d'una) & sì & Come sapremo che il lavoro è fatto bene \\
 Evidenza attesa & testo & sì & Che cosa dimostrerà che è fatta («PR approvata», «verbale firmato dalla proponente») \\
@@ -706,33 +721,34 @@ Budget & nativo & --- & Assegnato da solo: «Preventivo C6» \\
 \bottomrule
 \end{xltabular}
 
-\begin{xltabular}{\textwidth}{@{} >{\raggedright\arraybackslash}p{0.2\textwidth} c X >{\raggedright\arraybackslash}p{0.25\textwidth} @{}}
+\begin{xltabular}{\textwidth}{@{} >{\raggedright\arraybackslash}p{0.2\textwidth} c r X >{\raggedright\arraybackslash}p{0.23\textwidth} @{}}
 \caption{Stati della carta}\label{tab:stati}\\
 \toprule
-\textbf{Stato} & \textbf{Chiuso} & \textbf{Significato} & \textbf{Chi lo imposta} \\
+\textbf{Stato} & \textbf{Chiuso} & \textbf{\%} & \textbf{Significato} & \textbf{Chi lo imposta} \\
 \midrule
 \endfirsthead
 \toprule
-\textbf{Stato} & \textbf{Chiuso} & \textbf{Significato} & \textbf{Chi lo imposta} \\
+\textbf{Stato} & \textbf{Chiuso} & \textbf{\%} & \textbf{Significato} & \textbf{Chi lo imposta} \\
 \midrule
 \endhead
-Nuova & no & Appena creata & chi la crea \\
-Pronta & no & Ha tutti i campi che servono per entrare in uno sprint & chi la cura \\
-In corso & no & Qualcuno ci lavora & chi lavora \\
-In verifica & no & C'è una PR aperta che la cita & automatico, o chi lavora \\
-In attesa esterna & no & Aspetta qualcuno fuori dal gruppo & chi lavora \\
-In attesa delle ore & no & Il lavoro è nel ramo principale, mancano le ore. Per Mosaico è lavoro finito & automatico, al merge \\
-Chiusa & sì & Fatta, con le ore registrate & automatico alla registrazione delle ore, o a mano con le ore \\
-Rifiutata & sì & Non si fa più & a mano, o la Conferma per le carte eliminate \\
+Nuova & no & 0 & Appena creata & chi la crea \\
+Pronta & no & 0 & Ha tutti i campi che servono per entrare in uno sprint & chi la cura \\
+In corso & no & 30 & Qualcuno ci lavora & chi lavora \\
+In verifica interna & no & 70 & C'è una PR aperta che la cita & automatico, o chi lavora \\
+In attesa esterna & no & 30 & Aspetta qualcuno fuori dal gruppo & chi lavora \\
+In attesa delle ore & no & 90 & Il lavoro è nel ramo principale, mancano le ore. Per Mosaico è lavoro finito & automatico, al merge \\
+Chiusa & sì & 100 & Fatta, con le ore registrate & automatico alla registrazione delle ore, o a mano con le ore \\
+Rifiutata & sì & 0 & Non si fa più; fuori dai totali dell'avanzamento & a mano, o la Conferma per le carte eliminate \\
 \bottomrule
 \end{xltabular}
+L'avanzamento di una carta (colonna \%) lo dà il suo stato, e non si scrive a mano: OpenProject è nel modo «basato sullo stato» e ne ricava il lavoro residuo, che il cruscotto legge (\adr{0032}).
 
 \begin{norme}
-\norma[org:cartaprima]{ORG}{Ogni lavoro esiste come carta in OpenProject prima di cominciare. Nella posta una carta può restare incompleta; per entrare in uno sprint servono titolo, assegnatario, stima, ruolo, artefatti, corroborazione, evidenza attesa, corroborazione decisionale e, per le Attività, la categoria.}{bloccanti \cod{stima-mancante}, \cod{assegnatario-mancante}, \cod{ruolo-mancante}, \cod{artefatti-mancanti}, \cod{corroborazione-mancante}, \cod{evidenza-mancante}, \cod{categoria-mancante}.}
+\norma[org:cartaprima]{ORG}{Ogni lavoro esiste come carta in OpenProject prima di cominciare. Nella posta una carta può restare incompleta; per entrare in uno sprint servono titolo, assegnatario, stima, ruolo, artefatti, corroborazione, evidenza attesa, corroborazione decisionale e, per le Attività, la categoria.}{bloccanti \cod{stima-mancante}, \cod{assegnatario-mancante}, \cod{ruolo-mancante}, \cod{artefatti-mancanti}, \cod{corroborazione-mancante}, \cod{evidenza-mancante}, \cod{corroborazione-decisionale-mancante}, \cod{categoria-mancante}.}
 \norma[org:pronta]{ORG}{Chi cura una carta la porta in «Pronta» quando ha tutti i campi che servono per entrare in uno sprint, prima del lunedì in cui la propone.}{una carta «Pronta» che entra nello sprint non fa scattare nessun bloccante di campo mancante: se lo fa, non era pronta.}
-\norma[org:statimanuali]{ORG}{«In corso» e «In attesa esterna» li aggiorna chi lavora alla carta; «In verifica», «In attesa delle ore» e «Chiusa» seguono il lavoro su GitHub da soli (Sezione~\ref{sec:ciclo}). Il giovedì gli stati servono a sapere a che punto siamo senza chiederlo a ciascuno.}{lo stato delle carte nella riunione «Verifica».}
+\norma[org:statimanuali]{ORG}{«In corso» e «In attesa esterna» li aggiorna chi lavora alla carta; «In verifica interna», «In attesa delle ore» e «Chiusa» seguono il lavoro su GitHub da soli (Sezione~\ref{sec:ciclo}). Il giovedì gli stati servono a sapere a che punto siamo senza chiederlo a ciascuno.}{lo stato delle carte nella riunione «Verifica».}
 \norma[org:rifiutata]{ORG}{Una carta non si cancella: si mette «Rifiutata». Le carte rifiutate non devono ore.}{in OpenProject non si cancella niente: anche le carte eliminate nella bozza del lunedì diventano «Rifiutata».}
-\norma[org:corrdecisionale]{ORG}{Ogni carta ha la sua \emph{corroborazione decisionale}: la decisione, la norma o il requisito da cui nasce. Non va confusa con il campo Corroborazione, che dice come si verificherà il lavoro: la prima risponde a «perché si fa», il secondo a «come sapremo che è fatto bene». Si scrive nel campo «Corroborazione decisionale» con uno o più codici della Tabella~\ref{tab:corrdecisionale}, separati da virgole. Una decisione di un verbale esterno si cita dalla pubblicazione del verbale, ma corrobora solo quando c'è il firmato (Norma~\ref{crt:incontri}) (\adr{0032}).}{la colonna del verbale interno (Norma~\ref{bur:colonnadecisionale}) e la sua review; bloccante per carte nel Mosaico  con corroborazione decisionale mancante.}
+\norma[org:corrdecisionale]{ORG}{Ogni carta ha la sua \emph{corroborazione decisionale}: la decisione, la norma o il requisito da cui nasce. Non va confusa con il campo Corroborazione, che dice come si verificherà il lavoro: la prima risponde a «perché si fa», il secondo a «come sapremo che è fatto bene». Si scrive nel campo «Corroborazione decisionale» con uno o più codici della Tabella~\ref{tab:corrdecisionale}, separati da virgole o da un a capo. Valgono le ancore delle decisioni dei verbali, le etichette delle norme e gli identificativi degli elementi di Doorstop, come l'installazione li legge dal repository; alla Conferma valgono anche le decisioni già scritte nei verbali di Mosaico non ancora pubblicati, ma non le righe d'esempio del modello. Un ADR non vale: si cita la decisione del verbale da cui l'ADR nasce. Una decisione di un verbale esterno si cita dalla pubblicazione del verbale, ma corrobora solo quando c'è il firmato (Norma~\ref{crt:incontri}) (\adr{0035}, \adr{0037}).}{bloccanti \cod{corroborazione-decisionale-mancante} e \cod{codice-decisionale-non-valido} alla Conferma, per le carte aperte dello sprint; il controllo «Mosaico» ferma una PR che cita una carta senza corroborazione decisionale; la colonna del verbale interno (Norma~\ref{bur:colonnadecisionale}) e la sua review.}
 \end{norme}
 
 \begin{xltabular}{\textwidth}{@{} >{\raggedright\arraybackslash}p{0.24\textwidth} >{\raggedright\arraybackslash}p{0.2\textwidth} l X @{}}
@@ -745,21 +761,20 @@ Rifiutata & sì & Non si fa più & a mano, o la Conferma per le carte eliminate 
 \textbf{Origine} & \textbf{Codice} & \textbf{Esempio} & \textbf{Dove porta} \\
 \midrule
 \endhead
-Decisione di un verbale esterno & \cod{V<M>D<N>} & \cod{V3D2} & Il PDF compilato del verbale esterno, all'ancora della decisione \\
-Decisione di un verbale interno & \cod{VI<M>D<N>} & \cod{VI10D1} & Il PDF compilato del verbale interno, all'ancora della decisione \\
-Decisione sul processo o sugli strumenti & \cod{ADR <nnnn>} & \cod{ADR 0032} & L'Appendice~\ref{app:adr} \\
-Norma & etichetta della norma & \cod{org:fatto} & Le Norme di Progetto, all'ancora della norma \\
-Requisito & identificativo (Norma~\ref{cnv:uc}) & \cod{RFO-3} & L'\emph{Analisi dei Requisiti} \\
+Decisione di un verbale esterno & \cod{V<M>D<N>} & \cod{V3D2} & Il verbale esterno compilato, PDF o pagina HTML, all'ancora della decisione \\
+Decisione di un verbale interno & \cod{VI<M>D<N>} & \cod{VI11D4} & Il verbale interno compilato, PDF o pagina HTML, all'ancora della decisione \\
+Norma & etichetta della norma & \cod{org:fatto} & Le Norme di Progetto, PDF o pagina HTML, all'ancora della norma \\
+Requisito & identificativo di Doorstop (Norma~\ref{cnv:uc}) & \cod{BIS-001} & La pagina HTML del suo documento di Doorstop \\
 \bottomrule
 \end{xltabular}
 
 \subsubsection{Ciclo di vita automatico e regole di chiusura}\label{sec:ciclo}
 \begin{center}
 \small
-Nuova / Pronta $\rightarrow$ In corso $\rightarrow$ In verifica (PR aperta) $\rightarrow$ In attesa delle ore (merge con \cod{Closes}) $\rightarrow$ Chiusa (ore registrate)
+Nuova / Pronta $\rightarrow$ In corso $\rightarrow$ In verifica interna (PR aperta) $\rightarrow$ In attesa delle ore (merge con \cod{Closes}) $\rightarrow$ Chiusa (ore registrate)
 \end{center}
 \begin{norme}
-\norma[org:ciclo]{ORG}{La carta avanza seguendo il lavoro su GitHub (\adr{0026}). Una PR aperta, non in bozza, che cita \cod{OP\#n} porta la carta in «In verifica», con il collegamento della PR in un commento. Un commit sul ramo principale con \cod{Closes OP\#n} la porta in «In attesa delle ore», o direttamente in «Chiusa» se le ore ci sono già: conta il push sul ramo principale, non la PR fusa. Le ore registrate su una carta in attesa, o su una sua figlia, la chiudono a nome di chi le registra. Una CI rossa su una PR lascia un commento sulle sue carte, con il collegamento all'esecuzione.}{workflow «Mosaico, eventi»: ogni azione avviene una volta sola; un passo che OpenProject rifiuta si dice sulla carta e nella PR.}
+\norma[org:ciclo]{ORG}{La carta avanza seguendo il lavoro su GitHub (\adr{0026}). Una PR aperta, non in bozza, che cita \cod{OP\#n} porta la carta in «In verifica interna», con il collegamento della PR in un commento. Un commit sul ramo principale con \cod{Closes OP\#n} la porta in «In attesa delle ore», o direttamente in «Chiusa» se le ore ci sono già: conta il push sul ramo principale, non la PR fusa. Le ore registrate su una carta in attesa, o su una sua figlia, la chiudono a nome di chi le registra. Una CI rossa su una PR lascia un commento sulle sue carte, con il collegamento all'esecuzione.}{workflow «Mosaico, eventi»: ogni azione avviene una volta sola; un passo che OpenProject rifiuta si dice sulla carta e nella PR.}
 \norma[org:senzaore]{ORG}{Senza ore non si chiude: passare da uno stato aperto a uno chiuso richiede ore registrate (più di zero) sulla carta o sulle sue figlie. Sono esenti «Rifiutata» e le milestone; ogni altro stato chiuso, anche uno futuro, le richiede.}{regola 1 dentro OpenProject, che vale per ogni via: interfaccia, API, modifiche in blocco, bot (\adr{0019}).}
 \norma[org:anticipo]{ORG}{Chi finisce prima libera chi aspetta: una carta chiusa prima della sua fine prevista (con qualunque stato chiuso) finisce quel giorno, o l'ultimo giorno lavorativo se si chiude in un giorno non lavorativo, e mai prima del suo inizio. Le carte che la seguono con una precedenza partono il giorno lavorativo dopo. La regola non tocca le carte madri, una chiusura che porta già le sue date, le milestone.}{regola 2 dentro OpenProject (\adr{0019}).}
 \end{norme}
@@ -777,9 +792,9 @@ Un \emph{artefatto} è ciò che una carta tocca, scritto come un percorso del re
 \toprule
 \textbf{Forma} & \textbf{Esempio} & \textbf{Note} \\
 \midrule
-File, con l'estensione & \percorso{docs/tex/glossario/Glossario.tex} & La forma preferita \\
-Parte di un file, dopo \cod{\#} & \cod{docs/tex/glossario/Glossario.tex\#caching} & Il nome della parte è libero: dice \emph{quale} pezzo si tocca \\
-Cartella, con la \cod{/} finale & \percorso{docs/tex/verbali/} & Ammessa, con un avviso che dice quanti file copre \\
+File, con l'estensione & \percorso{docs/sorgenti/documenti/glossario/Glossario.tex} & La forma preferita \\
+Parte di un file, dopo \cod{\#} & \cod{docs/sorgenti/documenti/glossario/Glossario.tex\#caching} & Il nome della parte è libero: dice \emph{quale} pezzo si tocca \\
+Cartella, con la \cod{/} finale & \percorso{docs/sorgenti/verbali/} & Ammessa, con un avviso che dice quanti file copre \\
 Fuori dal repository, sotto una radice \cod{@} & \cod{@openproject/flussi} & Per ciò che il repository non traccia \\
 \bottomrule
 \end{tabularx}
@@ -787,22 +802,22 @@ Fuori dal repository, sotto una radice \cod{@} & \cod{@openproject/flussi} & Per
 
 \begin{norme}
 \norma[cnv:grammatica]{CNV}{In un artefatto non sono ammessi: la virgola, \cod{\textbackslash}, \cod{*}, l'apice inverso, più di un \cod{\#}; una \cod{/} iniziale, \cod{.} e \cod{..}; nomi vuoti o con spazi ai bordi; la radice intera del repository; una parte data a una cartella. Non si possono dichiarare un file con \cod{\#} nel nome né una cartella del repository che comincia per \cod{@}.}{bloccante \cod{artefatto-malformato}.}
-\norma[cnv:identita]{CNV}{Maiuscole e \cod{/} finale non distinguono due artefatti: \cod{Docs/tex/glossario/glossario.tex} è \percorso{docs/tex/glossario/Glossario.tex}. Si scrive comunque con la grafia del repository.}{avviso \cod{artefatto-da-riscrivere}, con la grafia giusta.}
+\norma[cnv:identita]{CNV}{Maiuscole e \cod{/} finale non distinguono due artefatti: \cod{Docs/sorgenti/documenti/glossario/glossario.tex} è \percorso{docs/sorgenti/documenti/glossario/Glossario.tex}. Si scrive comunque con la grafia del repository.}{avviso \cod{artefatto-da-riscrivere}, con la grafia giusta.}
 \norma[cnv:promessa]{CNV}{Un percorso che il repository non ha ancora è una \emph{promessa}, e la mantiene la PR che crea il file. Un refuso è una promessa che nessuno manterrà: si controlla ogni promessa prima della Conferma.}{avviso \cod{artefatto-promesso}; il perimetro lascia scoperto il file vero.}
-\norma[cnv:sorgente]{CNV}{Di un documento si dichiara il sorgente, o una sua parte, mai il PDF: il PDF di \percorso{docs/compiled/} segue il suo sorgente di \percorso{docs/tex/}.}{avviso che rimanda dal PDF al sorgente; regola di copertura del perimetro (Norma~\ref{cvs:perimetro}).}
+\norma[cnv:sorgente]{CNV}{Di un documento si dichiara il sorgente in \percorso{docs/sorgenti/}, o una sua parte, mai i compilati: PDF e pagina HTML li scrive il runner (Norma~\ref{cvs:compilati}), e il perimetro non conta i file dei suoi soli commit.}{review della carta; regola del perimetro (Norma~\ref{cvs:perimetro}).}
 \norma[org:radici]{ORG}{Le radici \cod{@} ammesse sono \cod{@openproject}, \cod{@mosaico} e \cod{@organizzazione}. Una radice nuova la decide il gruppo, con decisione verbalizzata, e la aggiunge al cartone.}{bloccante \cod{radice-sconosciuta}.}
-\norma[org:cartone]{ORG}{Il \emph{cartone} (\percorso{cartone.yml}) contiene le note sui percorsi (descrizione, \cod{condiviso} per i punti caldi), le radici ammesse e le ore al giorno (\cod{ore\_al\_giorno}). Si cambia con una PR e diventa operativo con l'installazione successiva.}{l'installazione rilegge il cartone; review della PR.}
-\norma[org:puntocaldo]{ORG}{I \emph{punti caldi} sono file su cui passa quasi ogni lavoro: \percorso{docs/tex/glossario/Glossario.tex}, \percorso{assets/js/content.js} e \percorso{README.md}. Due persone sullo stesso file usano \cod{\#} diversi.}{avviso \cod{artefatto-condiviso} su ogni arco che tocca un punto caldo, anche nella stessa colonna.}
+\norma[org:cartone]{ORG}{Il \emph{cartone} contiene le note sui percorsi (descrizione, \cod{condiviso} per i punti caldi), le radici ammesse e le ore al giorno (\cod{ore\_al\_giorno}). Sta nella configurazione di Mosaico, non nel repository: lo cambia l'Amministratore, su decisione del gruppo, e diventa operativo con l'installazione successiva.}{l'installazione rilegge il cartone; il verbale della decisione.}
+\norma[org:puntocaldo]{ORG}{I \emph{punti caldi} sono file su cui passa quasi ogni lavoro: \percorso{docs/sorgenti/documenti/glossario/Glossario.tex}, \percorso{assets/js/content.js} e \percorso{README.md}. Due persone sullo stesso file usano \cod{\#} diversi.}{avviso \cod{artefatto-condiviso} su ogni arco che tocca un punto caldo, anche nella stessa colonna.}
 \end{norme}
 L'elenco dei file del ramo principale arriva a Mosaico con ogni installazione, da un clone fresco in sola lettura; senza, c'è l'avviso \cod{albero-mancante}.
 
 \subsubsection{La composizione del lunedì}\label{sec:lunedi}
 \begin{norme}
 \norma[org:primadellunedi]{ORG}{Prima della riunione «Mosaico» ognuno sistema la propria posta: le carte che pensa di fare, complete di stima, artefatti, corroborazione ed evidenza attesa.}{i bloccanti del lunedì.}
-\norma[org:conduzione]{ORG}{Nella riunione «Mosaico» chi conduce apre Mosaico (all'indirizzo di OpenProject, sotto \percorso{/mosaico/}) con il proprio account di OpenProject. Fino alla Conferma si lavora in bozza: si creano, modificano ed eliminano carte, le si sposta fra le colonne e dalla posta, si creano e tolgono precedenze; in OpenProject non si scrive niente (\adr{0010}).}{la bozza la tiene il server; la Conferma è l'unica scrittura.}
+\norma[org:conduzione]{ORG}{Nella riunione «Mosaico» chi conduce apre Mosaico (all'indirizzo di OpenProject, sotto \percorso{/mosaico/}) con il proprio account di OpenProject. Fino alla Conferma si lavora in bozza: si creano, modificano ed eliminano carte, le si sposta fra le colonne e dalla posta, si creano e tolgono precedenze; in OpenProject non si scrive niente (\adr{0010}). La bozza è una per sprint ed è condivisa: Mosaico la salva a ogni modifica, e finché il server non l'ha presa la tiene anche nel browser; chi rientra la ritrova, con la nota di ciò che OpenProject ha cambiato nel frattempo. Se un altro ha salvato prima, Mosaico non sovrascrive e lo dice; «Ricomincia» svuota la bozza per tutti; la Conferma riuscita la toglie (\adr{0036}).}{la bozza la tiene il server, con le versioni; la Conferma è l'unica scrittura.}
 \end{norme}
 
-La vista del lunedì è un grafo a sette colonne, una per membro (\adr{0008}): in testa a ogni colonna nome, ruolo, numero di carte e ore stimate; dall'alto in basso le carte seguono le precedenze; la posta sta sotto il grafo. I due tipi di dipendenza si distinguono anche senza colori:
+La vista del lunedì è un grafo a sette colonne, una per membro (\adr{0008}): in testa a ogni colonna nome, ruolo dominante (o «ruoli ibridi»), numero di carte e ore stimate; dall'alto in basso le carte seguono le precedenze; la posta sta sotto il grafo. I due tipi di dipendenza si distinguono anche senza colori:
 \begin{itemize}
     \item la \textbf{precedenza} («questa prima di quella», la relazione «precede / segue» di OpenProject) è una freccia dritta e scura, con la punta;
     \item l'\textbf{accoppiamento} (due carte che dichiarano artefatti in relazione) è un arco curvo senza punta: rosso se taglia due colonne ed è aperto, verde tratteggiato se è risolto, grigio punteggiato dentro la stessa colonna.
@@ -818,9 +833,9 @@ La vista del lunedì è un grafo a sette colonne, una per membro (\adr{0008}): i
 \textbf{Una colonna dichiara} & \textbf{L'altra dichiara} & \textbf{Esito} \\
 \midrule
 un percorso & lo stesso percorso & arco tagliato \\
-\cod{docs/tex/X.tex} (il file intero) & \cod{docs/tex/X.tex\#parte} & arco tagliato: chi ha il file intero può toccare anche la parte \\
-\cod{docs/tex/X.tex\#a} & \cod{docs/tex/X.tex\#b} & avviso \cod{parti-sorelle}: nella PR il file è uno solo \\
-\cod{docs/tex/cartella/} & \cod{docs/tex/cartella/Y.tex} & avviso \cod{cartella-e-contenuto} \\
+\cod{docs/sorgenti/X.tex} (il file intero) & \cod{docs/sorgenti/X.tex\#parte} & arco tagliato: chi ha il file intero può toccare anche la parte \\
+\cod{docs/sorgenti/X.tex\#a} & \cod{docs/sorgenti/X.tex\#b} & avviso \cod{parti-sorelle}: nella PR il file è uno solo \\
+\cod{docs/sorgenti/cartella/} & \cod{docs/sorgenti/cartella/Y.tex} & avviso \cod{cartella-e-contenuto} \\
 percorsi disgiunti & & niente \\
 \bottomrule
 \end{tabularx}
@@ -838,7 +853,7 @@ Nella stessa colonna non c'è mai un arco tagliato.
 **Decisione Mosaico** · 2026-11-16 · S1
 tipo: deroga
 carte: OP#12, OP#15
-artefatti: docs/tex/glossario/Glossario.tex#struttura
+artefatti: docs/sorgenti/documenti/glossario/Glossario.tex#struttura
 dettaglio: ...
 motivazione: ...
 id: ...
@@ -863,11 +878,11 @@ Ogni controllo dice la carta, o le carte, e il motivo, con un codice. La Conferm
 \cod{artefatti-mancanti} & una carta dello sprint senza artefatti: il grafo non la vedrebbe \\
 \cod{corroborazione-mancante} & una carta dello sprint senza corroborazione \\
 \cod{evidenza-mancante} & una carta dello sprint senza evidenza attesa \\
+\cod{corroborazione-decisionale-mancante} & una carta aperta dello sprint senza corroborazione decisionale \\
+\cod{codice-decisionale-non-valido} & un codice della corroborazione decisionale che non esiste (né nel repository né nei verbali di Mosaico), o un ADR \\
 \cod{categoria-mancante} & un'Attività dello sprint senza categoria \\
 \cod{assegnatario-non-membro} & un assegnatario che non è fra i sette membri \\
-\cod{ruoli-misti} & due ruoli nella stessa colonna \\
-\cod{ruolo-diverso-dal-bucket} & una carta con un ruolo diverso da quello della sua colonna \\
-\cod{responsabili-multipli} & due colonne con il ruolo di Responsabile \\
+\cod{responsabili-multipli} & due persone con il Responsabile come ruolo dominante \\
 \cod{ciclo} & un ciclo di precedenze \\
 \cod{predecessore-sprint-successivo} & una carta che segue una carta di uno sprint successivo \\
 \cod{arco-tagliato-non-risolto} & un accoppiamento fra colonne diverse ancora aperto \\
@@ -888,7 +903,9 @@ Ogni controllo dice la carta, o le carte, e il motivo, con un codice. La Conferm
 \endhead
 \cod{carico-sbilanciato} & una colonna oltre il 20\% dalla media, calcolata fra le colonne con carte \\
 \cod{bucket-vuoto} & una persona senza carte nello sprint \\
-\cod{responsabile-mancante} & nessuna colonna da Responsabile \\
+\cod{ruolo-diverso-dal-dominante} & una carta aperta di un ruolo diverso dal dominante della sua persona: va bene se la persona ha finito le proprie carte, e la carta tiene il suo ruolo \\
+\cod{ruoli-ibridi} & una persona senza ruolo dominante: due ruoli con le stesse ore stimate \\
+\cod{responsabile-mancante} & nessuno ha il Responsabile come ruolo dominante \\
 \cod{carta-bloccata} & un predecessore aperto o non visibile \\
 \cod{catena-oltre-lo-sprint} & una catena di precedenze che, con le stime, va oltre la fine dello sprint \\
 \cod{artefatto-condiviso} & un arco che tocca un punto caldo \\
@@ -904,9 +921,9 @@ Ogni controllo dice la carta, o le carte, e il motivo, con un codice. La Conferm
 
 \paragraph{La Conferma.}
 \begin{norme}
-\norma[org:conferma]{ORG}{La Conferma la preme chi conduce, e scrive con il suo nome. Prima rilegge OpenProject e rifà tutti i controlli: con un bloccante non scrive niente, e se intanto qualcuno ha cambiato una carta se ne accorge dalla versione e non sovrascrive. Poi scrive, nell'ordine: le carte nuove; per ogni carta sprint, assegnatario, ruolo, artefatti, priorità, Responsabile dello sprint e date; lo stato «Rifiutata» per le carte eliminate in bozza; il bucket della persona per le carte che restano nella posta; le precedenze nuove e quelle tolte; le decisioni, come commenti. Infine scrive le carte nel verbale della riunione di oggi (Norma~\ref{bur:righemosaico}).}{la Conferma rieseguita dopo un'interruzione non crea doppioni (giornale delle carte create, chiave di bozza nella descrizione); un campo che OpenProject vuole pieno si segnala prima di scrivere.}
+\norma[org:conferma]{ORG}{La Conferma la preme chi conduce, e scrive con il suo nome. Prima rilegge OpenProject e rifà tutti i controlli: con un bloccante non scrive niente, e se intanto qualcuno ha cambiato una carta se ne accorge dalla versione e non sovrascrive. Poi scrive, nell'ordine: le carte nuove; per ogni carta sprint, assegnatario, ruolo, artefatti, corroborazione decisionale, priorità, Responsabile dello sprint e date; lo stato «Rifiutata» per le carte eliminate in bozza; il bucket della persona per le carte che restano nella posta; le precedenze nuove e quelle tolte; le decisioni, come commenti. Infine scrive le carte nel verbale della riunione di oggi (Norma~\ref{bur:righemosaico}).}{la Conferma rieseguita dopo un'interruzione non crea doppioni (giornale delle carte create, chiave di bozza nella descrizione); un campo che OpenProject vuole pieno si segnala prima di scrivere.}
 \norma[org:date]{ORG}{Le date le mette la Conferma (\adr{0021}). Una carta dello sprint senza inizio né fine riceve una durata di $\lceil$stima / ore al giorno$\rceil$ giorni lavorativi, almeno 1 (le ore al giorno stanno nel cartone; il valore predefinito è 1). Se non ha predecessori riceve anche l'inizio, uguale all'inizio dello sprint; se li ha, l'inizio lo calcola OpenProject, il giorno lavorativo dopo la fine del predecessore. La fine la calcola sempre OpenProject, con i suoi giorni lavorativi e le sue festività. Una carta che ha già una data la tiene; una carta senza stima, o che segue un predecessore senza date, resta senza date.}{avviso \cod{catena-oltre-lo-sprint}, proiezione dal lunedì al venerdì senza festività.}
-\norma[org:carico]{ORG}{Il carico di una colonna è la somma delle stime delle sue carte, senza tetto. Le carte «In attesa delle ore» sono lavoro finito: non stanno nel lunedì e non contano nei carichi (\adr{0031}). Le milestone stanno fuori dalle colonne, perché non hanno titolare né stima, ma restano nel grafo delle precedenze.}{intestazione delle colonne; avviso \cod{carico-sbilanciato}.}
+\norma[org:carico]{ORG}{Il carico di una colonna è la somma delle stime delle sue carte, senza tetto. Le carte finite (Chiusa, Rifiutata, «In attesa delle ore») non stanno nel lunedì e non contano nei carichi; il ruolo delle finite non rifiutate resta alla persona per tutto lo sprint, e conta per il ruolo dominante e per il Responsabile (\adr{0031}, \adr{0032}). Le milestone stanno fuori dalle colonne, perché non hanno titolare né stima, ma restano nel grafo delle precedenze.}{intestazione delle colonne; avviso \cod{carico-sbilanciato}.}
 \end{norme}
 
 \subsubsection{Comunicazioni interne, riunioni e calendari}
@@ -937,12 +954,16 @@ Gli strumenti del gruppo sono nella Tabella~\ref{tab:strumenti}.
 \midrule
 OpenProject 17.9 (edizione Community, ospitato dal gruppo) & Carte, sprint, backlog bucket, riunioni, ore, budget, wiki, Gantt, calendari \\
 Mosaico (servizio del gruppo, sotto \percorso{/mosaico/} all'indirizzo di OpenProject) & Composizione dello sprint e Conferma; verbali e documenti in redazione, con editor \LaTeX{} e PDF; cruscotto del consuntivo \\
-Repository di progetto su GitHub (pubblico) & Sorgenti, documenti, sito GitHub Pages, CI, issue e milestone dello specchio \\
+Repository di progetto su GitHub (pubblico) & Sorgenti, documenti, requisiti, CI, issue e milestone dello specchio \\
+Repository del sito (privato) & I file del sito, che \percorso{pages.yml} unisce a quelli del ramo principale \\
 Repository «strumenti» (privato) & Il codice di Mosaico, che i workflow installano sul runner \\
-GitHub Actions & CI del gruppo e workflow di Mosaico (Tabella~\ref{tab:workflow}) \\
+GitHub Actions & CI del gruppo, workflow di Mosaico e del sito (Tabella~\ref{tab:workflow}) \\
+GitHub Project del gruppo & Lo stato delle carte, una colonna per stato di OpenProject, scritto dallo specchio \\
 spr & Stack di commit: una PR per commit \\
 \LaTeX{} (pdfLaTeX, TeX Live) & Compilazione dei documenti, con gli stessi pacchetti sul server e sul runner (Norma~\ref{cnv:compilatore}) \\
-GitHub Pages & Il sito del gruppo e i PDF compilati, Glossario compreso \\
+TeX4ht (\cod{make4ht}) & Le pagine HTML dei documenti, sul runner (\adr{0038}) \\
+Doorstop 3.2 & Requisiti come file YAML: validazione e pagine HTML (Norma~\ref{cnv:doorstop}) \\
+GitHub Pages & Il sito del gruppo: documenti in HTML e PDF, verbali, glossari, requisiti e casi d'uso \\
 Google Calendar & Abbonamento ai feed personali di OpenProject (carte e riunioni) \\
 Discord & Riunioni interne \\
 Posta elettronica del gruppo & Comunicazioni esterne (Sezione~\ref{sec:esterne}) \\
@@ -967,9 +988,10 @@ Microsoft Teams & Incontri con la proponente \\
 \textbf{Account} & \textbf{Dove} & \textbf{Permessi} & \textbf{Chi lo usa} \\
 \midrule
 \cod{mosaico-bot} & OpenProject & sola lettura & specchio, perimetro, doctor \\
-\cod{github-bot} & OpenProject & ruolo «Bot GitHub»: modifica delle carte e transizioni verso «In verifica», «In attesa delle ore», «Chiusa» & workflow degli eventi \\
+\cod{github-bot} & OpenProject & ruolo «Bot GitHub»: modifica delle carte e transizioni verso «In verifica interna», «In attesa delle ore», «Chiusa» & workflow degli eventi \\
 GitHub App del gruppo & GitHub & contenuti e pull request in scrittura, sul solo repository di progetto & runner dei documenti, bot dei verbali \\
 Deploy key & repository «strumenti» & sola lettura & i workflow di Mosaico \\
+Deploy key & repository del sito & sola lettura & \percorso{pages.yml} \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -991,6 +1013,10 @@ Deploy key & repository «strumenti» & sola lettura & i workflow di Mosaico \\
 \cod{MOSAICO\_TOKEN} & segreto & credenziale di scrittura dell'identità di servizio: runner dei documenti \\
 \cod{MOSAICO\_PROGETTO} & variabile & identificativo del progetto in OpenProject: specchio, perimetro \\
 \cod{MOSAICO\_ACCESO\_DA}, \cod{MOSAICO\_ACCESO\_A} & variabili & fascia di servizio (HHMM, ora italiana), predefinite 0530 e 2215 \\
+\cod{MOSAICO\_BOARD\_TOKEN} & segreto & token che scrive nel Project del gruppo: specchio \\
+\cod{MOSAICO\_BOARD} & variabile & il Project del gruppo: specchio \\
+\cod{SITO\_SSH\_KEY} & segreto & chiave privata della deploy key del repository del sito: \percorso{pages.yml} \\
+\cod{SITO\_REPO} & variabile & il repository del sito: \percorso{pages.yml} \\
 \bottomrule
 \end{xltabular}
 
@@ -1000,7 +1026,7 @@ Deploy key & repository «strumenti» & sola lettura & i workflow di Mosaico \\
 \end{norme}
 
 \subsubsection{Catalogo delle automazioni}\label{sec:automazioni}
-Specchio, eventi, perimetro e documenti scaricano il codice di Mosaico dal repository «strumenti» con la deploy key; il mattino usa solo l'API di GitHub.
+Specchio, eventi, perimetro e documenti scaricano il codice di Mosaico dal repository «strumenti» con la deploy key; il mattino usa solo l'API di GitHub; il sito prende i suoi file dal repository del sito, con la sua deploy key.
 
 \begin{xltabular}{\textwidth}{@{} >{\raggedright\arraybackslash}p{0.2\textwidth} >{\raggedright\arraybackslash}p{0.27\textwidth} X @{}}
 \caption{Workflow di GitHub Actions}\label{tab:workflow}\\
@@ -1012,11 +1038,12 @@ Specchio, eventi, perimetro e documenti scaricano il codice di Mosaico dal repos
 \textbf{Workflow} & \textbf{Quando} & \textbf{Che cosa fa} \\
 \midrule
 \endhead
-«Mosaico, specchio» & Ogni 15 minuti, e a mano (anche «solo prova») & Riallinea issue, etichette, milestone e assegnatari a OpenProject (Sezione~\ref{sec:specchio}); un giro alla volta; due giri di fila senza modifiche non scrivono niente \\
+«Mosaico, specchio» & Ogni 15 minuti, e a mano (anche «solo prova») & Riallinea a OpenProject issue, etichette, milestone, assegnatari e lo stato nel Project del gruppo (Sezione~\ref{sec:specchio}); un giro alla volta; due giri di fila senza modifiche non scrivono niente \\
 «Mosaico, eventi» & PR aperta, riaperta, pronta o modificata; push sul ramo principale; fine della CI & Porta le carte fra gli stati e commenta la CI rossa (Sezione~\ref{sec:ciclo}) \\
 «Mosaico, perimetro» & PR aperta, aggiornata, riaperta o modificata & Il controllo «Mosaico» (Sezione~\ref{sec:perimetro}) \\
-«Mosaico, documenti» & PR e coda di merge (controllo); push sul ramo principale che tocca i documenti, e a mano su un ramo (pubblicazione) & Regole dei verbali, compilazione, PDF, README e sito (Sezione~\ref{sec:documentazione}) \\
+«Mosaico, documenti» & PR e coda di merge (controllo); push sul ramo principale che tocca i documenti, e a mano su un ramo (pubblicazione) & Regole dei verbali, validazione dei requisiti, compilazione; sul ramo principale PDF, pagine HTML, HTML dei requisiti, README e \percorso{content.js} (Sezione~\ref{sec:documentazione}) \\
 «Mosaico, mattino» & Ogni giorno alle 04:45 UTC & Rilancia le esecuzioni fallite di eventi e perimetro delle ultime 12 ore, che rilanciate non fanno niente due volte \\
+«Sito (GitHub Pages)» & Push sul ramo principale, PR, a mano, e ogni giorno alle 04:45 UTC & Costruisce il sito dai file del ramo principale e da quelli del repository del sito (\percorso{pages.yml}); lo pubblica, tranne che nelle PR \\
 \bottomrule
 \end{xltabular}
 
@@ -1041,13 +1068,13 @@ Specchio, eventi, perimetro e documenti scaricano il codice di Mosaico dal repos
 \end{table}
 Le regole sono un modulo caricato da OpenProject, installato in un volume a parte e in sola lettura; ognuna è agganciata separatamente, e se una non si aggancia lo dice il registro mentre le altre restano. L'installazione controlla la sintassi e verifica in memoria, senza salvare niente, che le regole siano caricate e mordano.
 
-Dentro Mosaico, sul server, girano la Conferma (Sezione~\ref{sec:lunedi}), la scrittura del verbale alla Conferma, il registro delle modifiche automatico, la compilazione dei PDF in un ambiente isolato, il bot dei verbali e la copia di ogni sera.
+Dentro Mosaico, sul server, girano la Conferma (Sezione~\ref{sec:lunedi}), il salvataggio della bozza del lunedì, la scrittura del verbale alla Conferma, il registro delle modifiche automatico, la compilazione dei PDF in un ambiente isolato, il bot dei verbali e la copia di ogni sera.
 
 \subsubsection{Accessi, sicurezza, continuità}
 \begin{norme}
 \norma[org:accessi]{ORG}{A OpenProject si accede con l'account del gruppo; a Mosaico solo con il login di OpenProject (OAuth2 con PKCE). I token restano sul server, ogni scrittura in OpenProject porta il nome di chi agisce, e «Esci» revoca il token.}{l'autore di ogni modifica in OpenProject.}
 \norma[org:isolamento]{ORG}{Mosaico non ha accesso a internet; il bot dei verbali è un servizio a parte, l'unico che parla con GitHub, e custodisce lui solo la credenziale di scrittura. Le pagine di Mosaico non caricano librerie da reti esterne; la compilazione \LaTeX{} avviene senza rete, senza shell-escape, con tempi e dimensioni massimi, e ciò che produce si legge come dato non fidato.}{politica di sicurezza dei contenuti delle pagine; manifesto delle impronte dei file incorporati.}
-\norma[org:copie]{ORG}{Ogni sera alle 22:15 si copia il volume di Mosaico: verbali e documenti (bozze e approvati), cestino, giornali delle Conferme e configurazione. La copia si conserva 14 giorni ed è leggibile solo dall'Amministratore; una copia incompleta si scarta. OpenProject ha la sua copia serale, separata.}{il diario delle copie.}
+\norma[org:copie]{ORG}{Ogni sera alle 22:15 si copia il volume di Mosaico: verbali e documenti (bozze e approvati), cestino, bozze del lunedì, giornali delle Conferme e configurazione. La copia si conserva 14 giorni ed è leggibile solo dall'Amministratore; una copia incompleta si scarta. OpenProject ha la sua copia serale, separata.}{il diario delle copie.}
 \norma[org:guasti]{ORG}{Un guasto di Mosaico non ferma OpenProject, che è un servizio a parte. In caso di guasto il lavoro continua in OpenProject e su GitHub; ciò che Mosaico non ha potuto fare (Conferma, verbale, pubblicazione) si fa quando torna, non a mano altrove.}{la Conferma e il bot sono rieseguibili senza doppioni.}
 \norma[org:wiki]{ORG}{Nel wiki di OpenProject i testi lunghi si scrivono fuori dall'editor del browser e si incollano; dopo il salvataggio si controlla che ci siano.}{rilettura della pagina salvata.}
 \end{norme}
@@ -1098,7 +1125,7 @@ Ogni decisione sul processo e sugli strumenti ha un numero, e le norme la citano
 \rigaadr{0014} & 2026-11-10 & Lo specchio su GitHub: come riallinea & in vigore \\
 \rigaadr{0015} & 2026-11-10 & Il cruscotto del consuntivo, privato & in vigore \\
 \rigaadr{0016} & 2026-11-10 & Un backlog bucket per persona & in vigore \\
-\rigaadr{0017} & 2026-11-11 & Il ruolo lo dà il bucket; la posta si trascina nel grafo & in vigore \\
+\rigaadr{0017} & 2026-11-11 & Il ruolo lo dà il bucket; la posta si trascina nel grafo & il ruolo: sostituita da 0039 \\
 \rigaadr{0018} & 2026-11-11 & Gli artefatti sono percorsi; il controllo del perimetro delle PR & in vigore \\
 \rigaadr{0019} & 2026-11-13 & Le regole di chiusura vivono in OpenProject & in vigore \\
 \rigaadr{0020} & 2026-11-13 & Il verbale della riunione dal modello del gruppo & in vigore \\
@@ -1110,11 +1137,19 @@ Ogni decisione sul processo e sugli strumenti ha un numero, e le norme la citano
 \rigaadr{0026} & 2026-11-16 & Gli stati dalla PR; la carta si chiude quando arrivano le ore & in vigore \\
 \rigaadr{0027} & 2026-11-16 & L'editor dei verbali, tipo Overleaf & in vigore \\
 \rigaadr{0028} & 2026-11-17 & I verbali nel repository: sorgenti in \percorso{src/LaTEX} & sostituita da 0029 \\
-\rigaadr{0029} & 2026-11-21 & \percorso{docs/tex} e \percorso{docs/compiled} a specchio; il runner dei documenti & in vigore \\
+\rigaadr{0029} & 2026-11-21 & \percorso{docs/tex} e \percorso{docs/compiled} a specchio; il runner dei documenti & generalizzata da 0033 \\
 \rigaadr{0030} & 2026-11-21 & Il bot dei verbali; il codice delle righe dalla carta & in vigore \\
 \rigaadr{0031} & 2026-11-21 & Collegamenti al Glossario, documenti ripresi dal repository, versione i+1.0.0, eliminazione delle bozze, ricalcolo dei costi & in vigore \\
-\rigaadr{0032} & 2026-11-27 & Codici \cod{V<M>D<N>} e \cod{VI<M>D<N>} delle decisioni, con ancore nei PDF; corroborazione decisionale di ogni carta & in vigore \\
+\rigaadr{0032} & 2026-11-27 & Le carte finite fuori dal lunedì; il bot anche senza modello; l'avanzamento dallo stato e «In verifica interna» & in vigore \\
+\rigaadr{0033} & 2026-11-29 & I due layout di \percorso{docs/} (\percorso{sorgenti/} e \percorso{compilati/}), i glossari, i requisiti di Doorstop & in vigore \\
+\rigaadr{0034} & 2026-11-29 & Il perimetro e i commit del runner; il messaggio del commit in cima al verbale & in vigore \\
+\rigaadr{0035} & 2026-11-30 & Codici \cod{V<M>D<N>} e \cod{VI<M>D<N>} delle decisioni, con ancore; la corroborazione decisionale di ogni carta; il modello nuovo del verbale; i verbali esterni in Mosaico & in vigore \\
+\rigaadr{0036} & 2026-12-01 & La bozza del lunedì salvata, una per sprint e condivisa & in vigore \\
+\rigaadr{0037} & 2026-12-02 & CODEOWNERS fuori dal perimetro; alla Conferma valgono le decisioni dei verbali non ancora pubblicati; la carta del commit; il tema delle pagine di Doorstop & in vigore \\
+\rigaadr{0038} & 2026-12-02 & I documenti anche in HTML, accanto al PDF & in vigore \\
+\rigaadr{0039} & 2026-11-29 & I ruoli ibridi: il ruolo è della carta, il ruolo dominante viene dalle ore & in vigore \\
 \bottomrule
 \end{xltabular}
+Nelle versioni 1.0.1 e 1.0.2 di queste norme e nei verbali interni 11 e 12 ed esterni 2 e 3, «ADR 0032» indica le decisioni sui codici dei verbali e sulla corroborazione decisionale: sono la 0035 di questa tabella.
 
 \end{document}
