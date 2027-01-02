@@ -176,8 +176,6 @@ li p:first-child{ margin-top:0em; }
 li p:last-child, li div:last-child { margin-bottom:0.5em; }
 li p:first-child{ margin-bottom:0; }
 li p~ul:last-child, li p~ol:last-child{ margin-bottom:0.5em; }
-ul.itemize1,ol.enumerate1{padding-left: 0;}
-ul li.itemize,ol li.enumerate{margin-left: 1rem;}
 .enumerate1 {list-style-type:decimal;}
 .enumerate2 {list-style-type:lower-alpha;}
 .enumerate3 {list-style-type:lower-roman;}
@@ -209,7 +207,6 @@ div.flushleft {text-align: left;}
 .framebox-r {text-align:right;}
 span.thank-mark{ vertical-align: super }
 span.footnote-mark sup.textsuperscript, span.footnote-mark a sup.textsuperscript{ font-size:80%; }
-aside.footnote-text p{margin-top:0; margin-bottom:0;text-indent: 0;}
 code.verb{font-family:monospace,monospace;}
 div.tabular, div.center div.tabular {text-align: center; margin-top:0.5em; margin-bottom:0.5em; }
 table.tabular td p{margin-top:0em;}
@@ -255,9 +252,7 @@ table.pmatrix {width:100%;}
 span.bar-css {text-decoration:overline;}
 img.cdots{vertical-align:middle;}
 .partToc a, .partToc, .likepartToc a, .likepartToc {line-height: 200%; font-weight:bold; font-size:110%;}
-.theindex-letter{ margin-top: 1em;}
-.index-subitem{ margin-left: 2ch;}
-.index-subsubitem{ margin-left: 4ch;}
+.index-item, .index-subitem, .index-subsubitem {display:block}
 div.caption {text-indent:-2em; margin-left:3em; margin-right:1em; text-align:center; margin-top: 0.5rem;}
 div.caption span.id{font-weight: bold; white-space: nowrap; }
 h1.partHead{text-align: center}
@@ -268,7 +263,7 @@ p.bibitem-p { text-indent: 0em; margin-left: 2em; margin-top:0.6em; margin-botto
 .subparagraphHead, .likesubparagraphHead { font-weight: bold;}
 .verse{white-space:nowrap; margin-left:2em}
 div.maketitle {text-align:center;}
-h1.titleHead{text-align:center;}
+h2.titleHead{text-align:center;}
 div.maketitle{ margin-bottom: 2em; }
 div.author, div.date {text-align:center;}
 div.thanks{text-align:left; margin-left:10%; font-size:85%; font-style:italic; }
@@ -285,8 +280,6 @@ figure.figure {text-align:center;}
 figcaption.caption {text-indent:-2em; margin-left:3em; margin-right:1em; text-align:center;}
 figcaption.caption span.id{font-weight: bold; white-space: nowrap; }
 p + figcaption, img + figcaption{margin-top: 1em;}
-.thebibliography dl { display: grid; grid-auto-columns: min-content 1fr; grid-auto-flow: column; }
-.thebibliography dt { grid-column: 1; margin-bottom: 0.5em; }
 .abstract{margin:1em;}
 .rotatebox{display: inline-block;}
 div.tabular, div.center div.tabular {text-align: center; margin-top:0.5em; margin-bottom:0.5em; }
@@ -314,11 +307,8 @@ table[rules] {border-left:solid black 0.4pt; border-right:solid black 0.4pt; }
 table.longtable{border-collapse: collapse; border-spacing: 0;}
 div.longtable{text-align:center;}
 table.longtable{margin-left:auto; margin-right: auto;}
-table.longtable p{margin-top: 0; margin-bottom: 0;}
 caption.longtable .id{font-weight:bold;}
-dl.enumerate-enumitem{display:grid; grid-template-columns: min-content 1fr; align-items: top; row-gap:0ch;}
-dt.enumerate-enumitem{text-align: right;}
-dd.enumerate-enumitem{margin-left:1ch;}
+dl.enumerate-enumitem{display:grid; grid-template-columns: 3ch 1fr; align-items: top; row-gap:1ch;}
 #TBL-3-1{border-left: 1px solid black;}
 #TBL-3-1{border-right:1px solid black;}
 #TBL-3-2{border-right:1px solid black;}
@@ -331,72 +321,194 @@ tr#TBL-6-6- {border-bottom:0.12193em solid #000}
 tr#TBL-9-1- {border-top:0.12193em solid #000;} 
 tr#TBL-9-1- {border-bottom:0.07622em solid #000}
 tr#TBL-9-3- {border-bottom:0.12193em solid #000}
+span#textcolor1{color:#808080}
+span#textcolor2{color:#808080}
+span#textcolor3{color:#808080}
+span#textcolor4{color:#808080}
+span#textcolor5{color:#808080}
+span#textcolor6{color:#808080}
+span#textcolor7{color:#808080}
+span#textcolor8{color:#808080}
+span#textcolor9{color:#808080}
 tr#TBL-10-1- {border-top:0.12193em solid #000;} 
 tr#TBL-10-1- {border-bottom:0.07622em solid #000}
 tr#TBL-10-7- {border-bottom:0.07622em solid #000}
 tr#TBL-10-8- {border-bottom:0.12193em solid #000}
+span#textcolor10{color:#808080}
+span#textcolor11{color:#808080}
+span#textcolor12{color:#808080}
+span#textcolor13{color:#808080}
+span#textcolor14{color:#808080}
+span#textcolor15{color:#808080}
+span#textcolor16{color:#808080}
+span#textcolor17{color:#808080}
+span#textcolor18{color:#808080}
+span#textcolor19{color:#808080}
+span#textcolor20{color:#808080}
+span#textcolor21{color:#808080}
+span#textcolor22{color:#808080}
+span#textcolor23{color:#808080}
+span#textcolor24{color:#808080}
+span#textcolor25{color:#808080}
+span#textcolor26{color:#808080}
+span#textcolor27{color:#808080}
+span#textcolor28{color:#808080}
+span#textcolor29{color:#808080}
+span#textcolor30{color:#808080}
+span#textcolor31{color:#808080}
+span#textcolor32{color:#808080}
+span#textcolor33{color:#808080}
+span#textcolor34{color:#808080}
+span#textcolor35{color:#808080}
+span#textcolor36{color:#808080}
+span#textcolor37{color:#808080}
+span#textcolor38{color:#808080}
+span#textcolor39{color:#808080}
+span#textcolor40{color:#808080}
+span#textcolor41{color:#808080}
+span#textcolor42{color:#808080}
+span#textcolor43{color:#808080}
+span#textcolor44{color:#808080}
+span#textcolor45{color:#808080}
+span#textcolor46{color:#808080}
+span#textcolor47{color:#808080}
+span#textcolor48{color:#808080}
+span#textcolor49{color:#808080}
 tr#TBL-13-1- {border-top:0.12193em solid #000;} 
 tr#TBL-13-1- {border-bottom:0.07622em solid #000}
-tr#TBL-13-14- {border-bottom:0.12193em solid #000}
+tr#TBL-13-16- {border-bottom:0.12193em solid #000}
+span#textcolor50{color:#808080}
+span#textcolor51{color:#808080}
+span#textcolor52{color:#808080}
 tr#TBL-16-1- {border-top:0.12193em solid #000;} 
 tr#TBL-16-1- {border-bottom:0.07622em solid #000}
 tr#TBL-16-4- {border-bottom:0.12193em solid #000}
+span#textcolor53{color:#808080}
+span#textcolor54{color:#808080}
+span#textcolor55{color:#808080}
+span#textcolor56{color:#808080}
+span#textcolor57{color:#808080}
+span#textcolor58{color:#808080}
+span#textcolor59{color:#808080}
 tr#TBL-19-1- {border-top:0.12193em solid #000;} 
 tr#TBL-19-1- {border-bottom:0.07622em solid #000}
 tr#TBL-19-4- {border-bottom:0.12193em solid #000}
+span#textcolor60{color:#808080}
+span#textcolor61{color:#808080}
+span#textcolor62{color:#808080}
+span#textcolor63{color:#808080}
+span#textcolor64{color:#808080}
+span#textcolor65{color:#808080}
+span#textcolor66{color:#808080}
+span#textcolor67{color:#808080}
 tr#TBL-22-1- {border-top:0.12193em solid #000;} 
 tr#TBL-22-1- {border-bottom:0.07622em solid #000}
 tr#TBL-22-8- {border-bottom:0.12193em solid #000}
+span#textcolor68{color:#808080}
 td#TBL-23-2-1{border-bottom:0.12193em solid #000}
 td#TBL-23-4-1{border-bottom:0.07622em solid #000}
-td#TBL-23-19-1{border-bottom:0.12193em solid #000}
+td#TBL-23-23-1{border-bottom:0.12193em solid #000}
 tr#TBL-26-1- {border-top:0.12193em solid #000;} 
 tr#TBL-26-1- {border-bottom:0.07622em solid #000}
 tr#TBL-26-7- {border-bottom:0.12193em solid #000}
 tr#TBL-29-1- {border-top:0.12193em solid #000;} 
 tr#TBL-29-1- {border-bottom:0.07622em solid #000}
-tr#TBL-29-8- {border-bottom:0.12193em solid #000}
+tr#TBL-29-9- {border-bottom:0.12193em solid #000}
+span#textcolor69{color:#808080}
+span#textcolor70{color:#808080}
+span#textcolor71{color:#808080}
+span#textcolor72{color:#808080}
+span#textcolor73{color:#808080}
+span#textcolor74{color:#808080}
+span#textcolor75{color:#808080}
+span#textcolor76{color:#808080}
+span#textcolor77{color:#808080}
+span#textcolor78{color:#808080}
+span#textcolor79{color:#808080}
+span#textcolor80{color:#808080}
 tr#TBL-32-1- {border-top:0.12193em solid #000;} 
 tr#TBL-32-1- {border-bottom:0.07622em solid #000}
 tr#TBL-32-6- {border-bottom:0.12193em solid #000}
-td#TBL-33-2-1{border-bottom:0.12193em solid #000}
-td#TBL-33-4-1{border-bottom:0.07622em solid #000}
-td#TBL-33-26-1{border-bottom:0.12193em solid #000}
-td#TBL-34-2-1{border-bottom:0.12193em solid #000}
-td#TBL-34-4-1{border-bottom:0.07622em solid #000}
-td#TBL-34-20-1{border-bottom:0.12193em solid #000}
-td#TBL-35-2-1{border-bottom:0.12193em solid #000}
-td#TBL-35-4-1{border-bottom:0.07622em solid #000}
-td#TBL-35-17-1{border-bottom:0.12193em solid #000}
+td#TBL-33-2-4{border-bottom:0.12193em solid #000}
+td#TBL-33-4-4{border-bottom:0.07622em solid #000}
+td#TBL-33-26-4{border-bottom:0.12193em solid #000}
+td#TBL-34-2-5{border-bottom:0.12193em solid #000}
+td#TBL-34-4-5{border-bottom:0.07622em solid #000}
+td#TBL-34-20-5{border-bottom:0.12193em solid #000}
+span#textcolor81{color:#808080}
+span#textcolor82{color:#808080}
+span#textcolor83{color:#808080}
+span#textcolor84{color:#808080}
+span#textcolor85{color:#808080}
+td#TBL-35-2-4{border-bottom:0.12193em solid #000}
+td#TBL-35-4-4{border-bottom:0.07622em solid #000}
+td#TBL-35-16-4{border-bottom:0.12193em solid #000}
+span#textcolor86{color:#808080}
+span#textcolor87{color:#808080}
+span#textcolor88{color:#808080}
 tr#TBL-38-1- {border-top:0.12193em solid #000;} 
 tr#TBL-38-1- {border-bottom:0.07622em solid #000}
 tr#TBL-38-5- {border-bottom:0.12193em solid #000}
+span#textcolor89{color:#808080}
+span#textcolor90{color:#808080}
+span#textcolor91{color:#808080}
+span#textcolor92{color:#808080}
+span#textcolor93{color:#808080}
+span#textcolor94{color:#808080}
+span#textcolor95{color:#808080}
+span#textcolor96{color:#808080}
+span#textcolor97{color:#808080}
 tr#TBL-41-1- {border-top:0.12193em solid #000;} 
 tr#TBL-41-1- {border-bottom:0.07622em solid #000}
 tr#TBL-41-6- {border-bottom:0.12193em solid #000}
+span#textcolor98{color:#808080}
+span#textcolor99{color:#808080}
+span#textcolor100{color:#808080}
+span#textcolor101{color:#808080}
 td#TBL-42-2-1{border-bottom:0.12193em solid #000}
 td#TBL-42-4-1{border-bottom:0.07622em solid #000}
 td#TBL-42-28-1{border-bottom:0.12193em solid #000}
 td#TBL-43-2-1{border-bottom:0.12193em solid #000}
 td#TBL-43-4-1{border-bottom:0.07622em solid #000}
-td#TBL-43-25-1{border-bottom:0.12193em solid #000}
+td#TBL-43-27-1{border-bottom:0.12193em solid #000}
+span#textcolor102{color:#808080}
+span#textcolor103{color:#808080}
+span#textcolor104{color:#808080}
+span#textcolor105{color:#808080}
+span#textcolor106{color:#808080}
+span#textcolor107{color:#808080}
+span#textcolor108{color:#808080}
+span#textcolor109{color:#808080}
 tr#TBL-46-1- {border-top:0.12193em solid #000;} 
 tr#TBL-46-1- {border-bottom:0.07622em solid #000}
-tr#TBL-46-13- {border-bottom:0.12193em solid #000}
+tr#TBL-46-17- {border-bottom:0.12193em solid #000}
+span#textcolor110{color:#808080}
+span#textcolor111{color:#808080}
 tr#TBL-49-1- {border-top:0.12193em solid #000;} 
 tr#TBL-49-1- {border-bottom:0.07622em solid #000}
-tr#TBL-49-5- {border-bottom:0.12193em solid #000}
+tr#TBL-49-6- {border-bottom:0.12193em solid #000}
 td#TBL-50-2-1{border-bottom:0.12193em solid #000}
 td#TBL-50-4-1{border-bottom:0.07622em solid #000}
-td#TBL-50-19-1{border-bottom:0.12193em solid #000}
+td#TBL-50-23-1{border-bottom:0.12193em solid #000}
+span#textcolor112{color:#808080}
+span#textcolor113{color:#808080}
 td#TBL-51-2-1{border-bottom:0.12193em solid #000}
 td#TBL-51-4-1{border-bottom:0.07622em solid #000}
-td#TBL-51-17-1{border-bottom:0.12193em solid #000}
+td#TBL-51-18-1{border-bottom:0.12193em solid #000}
 tr#TBL-54-1- {border-top:0.12193em solid #000;} 
 tr#TBL-54-1- {border-bottom:0.07622em solid #000}
 tr#TBL-54-8- {border-bottom:0.12193em solid #000}
-td#TBL-55-2-1{border-bottom:0.12193em solid #000}
-td#TBL-55-4-1{border-bottom:0.07622em solid #000}
-td#TBL-55-44-1{border-bottom:0.12193em solid #000}
+span#textcolor114{color:#808080}
+span#textcolor115{color:#808080}
+span#textcolor116{color:#808080}
+span#textcolor117{color:#808080}
+span#textcolor118{color:#808080}
+span#textcolor119{color:#808080}
+span#textcolor120{color:#808080}
+span#textcolor121{color:#808080}
+span#textcolor122{color:#808080}
+td#TBL-55-2-4{border-bottom:0.12193em solid #000}
+td#TBL-55-4-4{border-bottom:0.07622em solid #000}
+td#TBL-55-51-4{border-bottom:0.12193em solid #000}
 /* end css.sty */
 
